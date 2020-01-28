@@ -2,10 +2,10 @@
 
 2. Verify the MD5 checksum:
 
-```bash
-$ md5sum Xilinx_ISE_DS_Lin_14.7_1015_1.tar
-# e8065b2ffb411bb74ae32efa475f9817
-```
+    ```bash
+    $ md5sum Xilinx_ISE_DS_Lin_14.7_1015_1.tar
+    # e8065b2ffb411bb74ae32efa475f9817
+    ```
 
 3. Untar archive file:
 
