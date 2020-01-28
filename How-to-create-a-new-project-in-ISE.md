@@ -53,4 +53,4 @@ begin
 end architecture Behavioral;
 ```
 
-Save all files in menu **File > Save All**.
+4. Save all files in menu **File > Save All**.
