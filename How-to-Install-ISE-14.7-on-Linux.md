@@ -9,20 +9,20 @@
 
 3. Untar archive file:
 
-```bash
-$ tar xvf Xilinx_ISE_DS_Lin_14.7_1015_1.tar
-$ cd Xilinx_ISE_DS_Lin_14.7_1015_1/
-```
+    ```bash
+    $ tar xvf Xilinx_ISE_DS_Lin_14.7_1015_1.tar
+    $ cd Xilinx_ISE_DS_Lin_14.7_1015_1/
+    ```
 
 4. Start the installation as super user:
 
-```bash
-$ sudo ./xsetup
-# Edition List: ISE WebPACK
-# Select Installation Options: Deselect All
-# Select the directory: /opt/Xilinx/
-# Uncheck Import tool preferences from previous version
-```
+    ```bash
+    $ sudo ./xsetup
+    # Edition List: ISE WebPACK
+    # Select Installation Options: Deselect All
+    # Select the directory: /opt/Xilinx/
+    # Uncheck Import tool preferences from previous version
+    ```
 
 5. Copy WebPACK [license file](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/Docs/Xilinx.lic) to `.Xilinx/` directory (create directory if necessary).
 
@@ -31,46 +31,48 @@ $ sudo ./xsetup
 
 1. Do **NOT** connect Xilinx Platform Cable USB II yet! Install the following tools:
 
-```bash
-$ sudo apt-get update
-$ sudo apt install gitk git-gui libusb-dev build-essential libc6-dev-i386 fxload
-```
+    ```bash
+    $ sudo apt-get update
+    $ sudo apt install gitk git-gui libusb-dev build-essential libc6-dev-i386 fxload
+    ```
 
 2. Download and install proper usb-driver:
 
-```bash
-$ cd /opt/Xilinx/
-$ sudo git clone git://git.zerfleddert.de/usb-driver
-$ cd usb-driver/
-$ sudo make
-$ sudo ./setup_pcusb /opt/Xilinx/14.7/ISE_DS/ISE/
-$ cd /opt/Xilinx/14.7/ISE_DS/
-$ bash ./settings64.sh
-$ sudo service udev restart
-$ sudo udevadm control --reload-rules
-```
+    ```bash
+    $ cd /opt/Xilinx/
+    $ sudo git clone git://git.zerfleddert.de/usb-driver
+
+    $ cd usb-driver/
+    $ sudo make
+    $ sudo ./setup_pcusb /opt/Xilinx/14.7/ISE_DS/ISE/
+
+    $ cd /opt/Xilinx/14.7/ISE_DS/
+    $ bash ./settings64.sh
+    $ sudo service udev restart
+    $ sudo udevadm control --reload-rules
+    ```
 
 3. CONNECT Xilinx Platform Cable USB II and check if Linux identified the programmer:
 
-```bash
-$ dmesg
-```
+    ```bash
+    $ dmesg
+    ```
 
 4. Add `ise` to `PATH` environment variable and make sure the proper usb driver is loaded while executing the application from the terminal:
 
-```bash
-$ echo "PATH=\$PATH:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/" >> ~/.bashrc
-$ echo "export PATH" >> ~/.bashrc
-$ echo "LD_PRELOAD=/opt/Xilinx/usb-driver/libusb-driver.so" >> ~/.bashrc
-$ echo "export LD_PRELOAD" >> ~/.bashrc
-$ source ~/.bashrc
-```
+    ```bash
+    $ echo "PATH=\$PATH:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/" >> ~/.bashrc
+    $ echo "export PATH" >> ~/.bashrc
+    $ echo "LD_PRELOAD=/opt/Xilinx/usb-driver/libusb-driver.so" >> ~/.bashrc
+    $ echo "export LD_PRELOAD" >> ~/.bashrc
+    $ source ~/.bashrc
+    ```
 
 5. Run the application from terminal:
 
-```bash
-$ ise
-```
+    ```bash
+    $ ise
+    ```
 
 6. Optionaly, set basic preferences in menu **Edit > Preferences...**
 * ISE General - Uncheck Always open last project
