@@ -20,7 +20,7 @@
 ```vhdl
 ------------------------------------------------------------------------
 --
--- Use push buttons and LEDs.
+-- VHDL template for combinational logic circuits.
 -- Xilinx XC2C256-TQ144 CPLD, ISE Design Suite 14.7
 --
 -- Copyright (c) 2018-2020 Tomas Fryza
@@ -36,8 +36,9 @@ use ieee.std_logic_1164.all;
 -- Entity declaration for top level
 ------------------------------------------------------------------------
 entity top is
-    port (btn_i: in  std_logic_vector(2-1 downto 0);
-          led_o: out std_logic_vector(4-1 downto 0));
+    port (BTN1, BTN0: in  std_logic;
+          LD3, LD2:   out std_logic;
+          LD1, LD0:   out std_logic);
 end entity top;
 
 ------------------------------------------------------------------------
@@ -45,9 +46,10 @@ end entity top;
 ------------------------------------------------------------------------
 architecture Behavioral of top is
 begin
-    led_o[3] <= '0';
-    led_o[2] <= btn_i[0] xor btn_i[1];
-    -- TODO: Define other LED values
+    LD3 <= '0';
+    LD2 <= '1';
+    LD1 <= BTN1 and BTN0;
+    LD0 <= (BTN1 and not(BTN0)) or (not(BTN1) and BTN0);
 end architecture Behavioral;
 ```
 
