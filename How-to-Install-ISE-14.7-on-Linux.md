@@ -1,21 +1,20 @@
-CoolRunner-II CPLD is supported only within ISE Design Suite. Download the Full installer for Linux of the latest version 14.7:  
-http://www.xilinx.com/support/download/index.html/
+1. CoolRunner-II CPLD is supported only within ISE Design Suite. Download the Full installer for Linux of the latest version 14.7: http://www.xilinx.com/support/download/index.html/
 
-Verify the MD5 checksum:
+2. Verify the MD5 checksum:
 
 ```bash
 $ md5sum Xilinx_ISE_DS_Lin_14.7_1015_1.tar
 # e8065b2ffb411bb74ae32efa475f9817
 ```
 
-Untar archive file:
+3. Untar archive file:
 
 ```bash
 $ tar xvf Xilinx_ISE_DS_Lin_14.7_1015_1.tar
 $ cd Xilinx_ISE_DS_Lin_14.7_1015_1/
 ```
 
-Start the installation as super user:
+4. Start the installation as super user:
 
 ```bash
 $ sudo ./xsetup
@@ -25,20 +24,19 @@ $ sudo ./xsetup
 # Uncheck Import tool preferences from previous version
 ```
 
-Copy WebPACK [license file](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/Docs/Xilinx.lic) to `.Xilinx/` directory (create directory if necessary).
+5. Copy WebPACK [license file](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/Docs/Xilinx.lic) to `.Xilinx/` directory (create directory if necessary).
 
 
 ## How to intall Xilinx Platform Cable USB II
-Do **NOT** connect Xilinx Platform Cable USB II now!
 
-Install the following tools:
+1. Do **NOT** connect Xilinx Platform Cable USB II yet! Install the following tools:
 
 ```bash
 $ sudo apt-get update
 $ sudo apt install gitk git-gui libusb-dev build-essential libc6-dev-i386 fxload
 ```
 
-Download and install proper usb-driver:
+2. Download and install proper usb-driver:
 
 ```bash
 $ cd /opt/Xilinx/
@@ -52,13 +50,13 @@ $ sudo service udev restart
 $ sudo udevadm control --reload-rules
 ```
 
-CONNECT Xilinx Platform Cable USB II and check if Linux identified the programmer:
+3. CONNECT Xilinx Platform Cable USB II and check if Linux identified the programmer:
 
 ```bash
 $ dmesg
 ```
 
-Add `ise` to `PATH` environment variable and make sure the proper usb driver is loaded while executing the application from the terminal:
+4. Add `ise` to `PATH` environment variable and make sure the proper usb driver is loaded while executing the application from the terminal:
 
 ```bash
 $ echo "PATH=\$PATH:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/" >> ~/.bashrc
@@ -68,13 +66,13 @@ $ echo "export LD_PRELOAD" >> ~/.bashrc
 $ source ~/.bashrc
 ```
 
-Run the application from terminal:
+5. Run the application from terminal:
 
 ```bash
 $ ise
 ```
 
-Optionaly, set basic preferences in menu **Edit > Preferences...**
+6. Optionaly, set basic preferences in menu **Edit > Preferences...**
 * ISE General - Uncheck Always open last project
 * ISE General - Uncheck Open Design Summary/Reports when project is opened
 * ISE Text Editor - Insert spaces, Tab width: 4, Text Editor font: Courier 10 Pitch, Normal, 11
@@ -86,7 +84,7 @@ Optionaly, set basic preferences in menu **Edit > Preferences...**
 | :-: | :-- | :-- | :-: |
 | Linux Mint | 18.3, Sylvia | OK (2019-02-03) | Laptop |
 | Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2019-01-20) | Office |
-| Xubuntu | 16.04, Xenial Xerus | OK (2018-09-30) Office |
+| Xubuntu | 16.04, Xenial Xerus | OK (2018-09-30) | Office |
 | Linux Mint | 18, Sarah | OK (2018-02-03) | Laptop |
 
 
