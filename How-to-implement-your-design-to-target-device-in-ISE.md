@@ -58,7 +58,7 @@
 #NET clk_i           LOC = P38;
 ```
 
-    Uncomment inputs/outputs you are using and save all files in menu **File > Save All**.
+Uncomment inputs/outputs you are using in your design and save all files in menu **File > Save All**.
 
 2. Connect CoolRunner-II CPLD starter board with computer via mini USB connector and Xilinx Platform Cable USB programmer via USB B connector. To generate programming file, select **Implementation** view, choose source file in Hierarchy part `top - Behavioral (top.vhd)`, and double click on **Generate Programming File** (part of **Implement Design** in Processes window).
 
