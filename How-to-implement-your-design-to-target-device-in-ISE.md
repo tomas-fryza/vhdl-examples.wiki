@@ -84,8 +84,8 @@ Save all files in menu **File > Save All**.
     **Do not close** ISE iMPACT window. If you want to reprogram target device, just right click on Xilinx package symbol (make it green) and select **Program**. There is no need to create a new Boundary Scan again. To erase configuration of target device, right click to Xilinx package, and select **Erase**.
 
 ### Useful tips
-Any time you modified your code, make sure you save all files and generate a new programming file.
+1. Any time you modified your code, make sure you save all files and generate a new programming file.
 
-It is useful to clean up all generated files in menu **Project > Cleanup Project Files...** before a new programming file generation.
+2. It is useful to clean up all generated files in menu **Project > Cleanup Project Files...** before a new programming file generation.
 
-To close the project, use **File > Close Project**.
+3. To close the project, use **File > Close Project**.
