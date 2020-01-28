@@ -7,3 +7,4 @@ Welcome to the Digital electronics 1 wiki!
 3. [How to Configure Target Device in ISE](How-to-Configure-Target-Device-in-ISE)
 4. [How to Install ISE 14.7 on Linux](How-to-Install-ISE-14.7-on-Linux)
 5. [How to Install Vivado on Linux](How-to-Install-Vivado-on-Linux)
+6. [VHDL cheat sheet](VHDL-cheat-sheet)
