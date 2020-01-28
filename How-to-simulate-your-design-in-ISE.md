@@ -7,8 +7,9 @@
 ```vhdl
 --line 58
 --   constant <clock>_period : time := 10 ns;
+```
 
-...
+```vhdl
 --lines 69 to 75
 --   -- Clock process definitions
 --   <clock>_process :process
@@ -18,8 +19,9 @@
 --		<clock> <= '1';
 --		wait for <clock>_period/2;
 --   end process;
+```
 
-...
+```vhdl
 --line 84
 --      wait for <clock>_period*10;
 ```
