@@ -83,7 +83,7 @@
 #### Tested on operating systems
 
 | **Name** | **Version** | **Result** | **Note** |
-| :-: | :-- | :-- | :-: |
+| :-: | :-- | :-: | :-: |
 | Linux Mint | 18.3, Sylvia | OK (2019-02-03) | Laptop |
 | Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2019-01-20) | Office |
 | Xubuntu | 16.04, Xenial Xerus | OK (2018-09-30) | Office |
