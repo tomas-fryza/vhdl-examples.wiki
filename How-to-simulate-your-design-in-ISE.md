@@ -26,7 +26,7 @@
 --      wait for <clock>_period*10;
 ```
 
-    In the last process `stim_proc` specify all test cases to simulate before final `wait;` statement. Basically, test case is a set of input values for your design, while simulator will generate proper outputs.
+In the last process `stim_proc` specify all test cases to simulate before final `wait;` statement. Basically, test case is a set of input values for your design, while simulator will generate proper outputs.
 
 ```vhdl
 -- Stimulus process
@@ -43,12 +43,12 @@ begin
 end process;
 ```
 
-    Note, one-bit values are specified by apostrophes. Do not forget to pause the simulator after each test case by `wait for` statement. Save all files in menu **File > Save All**.
+Note, one-bit values are specified by apostrophes. Do not forget to pause the simulator after each test case by `wait for` statement. Save all files in menu **File > Save All**.
 
 3. To run the simulation, switch **Simulation** view (above the Hierarchy part), choose `top_tb00 - behavior (top_tb00.vhd)` line in Hierarchy part, expand **ISim Simulator** in Processes window, and double click on **Simulate Behavioral Model**. The new window with all waveforms will appear.
 
     ![simulate](Images/ise_simulate.png)
 
-To zoom the view, choose command from menu **View > Zoom > To Full View F6**.
+    To zoom the view, choose command from menu **View > Zoom > To Full View F6**.
 
-![isim](Images/isim_org.png)
+    ![isim](Images/isim_org.png)
