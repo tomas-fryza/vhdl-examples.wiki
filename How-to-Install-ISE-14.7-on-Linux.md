@@ -87,7 +87,12 @@
 | Linux Mint | 18.3, Sylvia | OK (2019-02-03) | Laptop |
 | Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2019-01-20) | Office |
 | Xubuntu | 16.04, Xenial Xerus | OK (2018-09-30) | Office |
-| Linux Mint | 18, Sarah | OK (2018-02-03) | Laptop |
+| Linux Mint | 18, Sarah | OK (2018-02-03) | Lab SC 6.61 |
+
+```bash
+# FYI: How to check OS version in Linux
+cat /etc/os-release
+```
 
 
 #### TODO
