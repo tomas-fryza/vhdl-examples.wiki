@@ -20,7 +20,7 @@
 ```vhdl
 ------------------------------------------------------------------------
 --
--- Blink a LED with the delay function.
+-- Use push buttons and LEDs.
 -- Xilinx XC2C256-TQ144 CPLD, ISE Design Suite 14.7
 --
 -- Copyright (c) 2018-2020 Tomas Fryza
