@@ -32,14 +32,17 @@ In the last process `stim_proc` specify all test cases to simulate before final 
 -- Stimulus process
 stim_proc: process
 begin		
-   -- hold reset state for 100 ns.
-   wait for 100 ns;
+    -- hold reset state for 100 ns.
+    wait for 100 ns;
 
 --      wait for <clock>_period*10;
 
-   -- insert stimulus here
-   wait for 100 ns;
-   wait;
+    -- insert stimulus here
+    BTN1 <= '0'; BTN0 <= '0'; wait for 100 ns;
+    BTN1 <= '0'; BTN0 <= '1'; wait for 100 ns;
+    BTN1 <= '1'; BTN0 <= '0'; wait for 100 ns;
+    BTN1 <= '1'; BTN0 <= '1'; wait for 100 ns;
+    wait;
 end process;
 ```
 
