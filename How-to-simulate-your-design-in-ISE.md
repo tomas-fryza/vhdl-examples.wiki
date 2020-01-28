@@ -1,6 +1,6 @@
 1. To synthesize (compile) your design, select **Implementation** view, choose source file in Hierarchy part `top - Behavioral (top.vhd)`, expand **Implement Design** in Processes window, and double click on **Synthesize - XSL**.
 
-    ![synthesize](../../Images/ise_synthesize.png)
+    ![synthesize](Images/ise_synthesize.png)
 
 2. If process "Synthesize - XST" completed successfully, create a new source file to specify test cases **Project > New Source... > VHDL Test Bench** with file name `top_tb00`. In `top_tb00.vhd` template file comment all parts dealing with `<clock>_period`. (We are going to use synchronous clock processes later.)
 
@@ -47,8 +47,8 @@ Note, one-bit values are specified by apostrophes. Do not forget to pause the si
 
 3. To run the simulation, switch **Simulation** view (above the Hierarchy part), choose `top_tb00 - behavior (top_tb00.vhd)` line in Hierarchy part, expand **ISim Simulator** in Processes window, and double click on **Simulate Behavioral Model**. The new window with all waveforms will appear.
 
-    ![simulate](../../Images/ise_simulate.png)
+    ![simulate](Images/ise_simulate.png)
 
 To zoom the view, choose command from menu **View > Zoom > To Full View F6**.
 
-![isim](../../Images/isim_org.png)
+![isim](Images/isim_org.png)
