@@ -4,7 +4,7 @@
     $ ise
     ```
 
-2. Create a New project in menu **File > New Project...**, enter a name `comparator` (use letters, digits, and underscore only; first character can not be a digit), set location to your Documents folder (such as `/home/lab661/Documents/your-name/Digital-electronics-1/Labs/02-ise`), keep Top-level source type to `HDL`, and specify the following device and project properties:
+2. Create a New project in menu **File > New Project...**, enter a name `comparator` (use letters, digits, and underscore only; first character can not be a digit), set location to your Documents folder (such as `/home/lab661/Documents/your-name/Digital-electronics-1/Labs/02-ise`), keep Top-level source type to `HDL`, use `Next >` button, and specify the following device and project properties:
 
     | **Property Name** | **Value** |
     | --: | :-- |
