@@ -1,4 +1,4 @@
-1. Create a new porting file **Project > New Source... > Implementation Constraints File** with file name `coolrunner`, click on `Next >` and `Finish` buttons. Copy/paste the following code to your empty `coolrunner.ucf` file.
+1. Create a new porting file **Project > New Source... > Implementation Constraints File** with file name `coolrunner`, click on **Next >** and **Finish** buttons. Copy/paste the following code to your empty `coolrunner.ucf` file.
 
 ```bash
 #-----------------------------------------------------------------------
@@ -72,7 +72,7 @@ Uncomment inputs/outputs you are using in your design and save all files in menu
 
     ![boundary](Images/impact_boundary_org.png)
 
-    right click at Boundary Scan window and select **Initialize Chain Ctrl+I**. Choose **Yes** in Auto Assign Configuration Files Query Dialog, select `top.jed` from your current project folder, click on `Open` button, and confirm `OK` in Device Programming Properties dialog.
+    right click at Boundary Scan window and select **Initialize Chain Ctrl+I**. Choose **Yes** in Auto Assign Configuration Files Query Dialog, select `top.jed` from your current project folder, click on **Open** button, and confirm **OK** in Device Programming Properties dialog.
 
     ![chain](Images/impact_chain_org.png)
 
@@ -80,14 +80,9 @@ Uncomment inputs/outputs you are using in your design and save all files in menu
 
     ![program](Images/impact_program_org.png)
 
-    > **Note:** If configuration process seems to be successful, but application does not run, do not close programming ISE iMPACT window, go back to ISE Project Navigator, clean generated files in menu **Project > Cleanup Project Files...**, and double click on **Generate Programming File** again. Then in ISE iMPACT window right click on Xilinx package symbol (make it green) and select **Program**.
+    > **Note:** If configuration process seems to be successful, but application does not run, do not close programming ISE iMPACT window, switch window to ISE Project Navigator, clean generated files in menu **Project > Cleanup Project Files...**, and double click on **Generate Programming File** again. Then in ISE iMPACT window right click on Xilinx package symbol (make it green) and select **Program**.
     >
 
-    **Do not close** ISE iMPACT window. If you want to reprogram target device, just right click on Xilinx package symbol (make it green) and select **Program**. There is no need to create a new Boundary Scan again. To erase configuration of target device, right click to Xilinx package, and select **Erase**.
+    **Do not close** ISE iMPACT window. If you want to reprogram target device, make sure you save all files and generate a new programming file, right click on Xilinx package symbol (make it green) and select **Program**. There is no need to create a new Boundary Scan again. To erase configuration of target device, right click to Xilinx package, and select **Erase**.
 
-### Useful tips
-1. Any time you modified your code, make sure you save all files and generate a new programming file.
-
-2. It is useful to clean up all generated files in menu **Project > Cleanup Project Files...** before a new programming file generation.
-
-3. To close the project, use **File > Close Project**.
+    To close the project, use **File > Close Project**.
