@@ -83,6 +83,5 @@ Uncomment inputs/outputs you are using in your design and save all files in menu
     > **Note:** If configuration process seems to be successful, but application does not run, do not close programming ISE iMPACT window, switch window to ISE Project Navigator, clean generated files in menu **Project > Cleanup Project Files...**, and double click on **Generate Programming File** again. Then in ISE iMPACT window right click on Xilinx package symbol (make it green) and select **Program**.
     >
 
-    **Do not close** ISE iMPACT window. If you want to reprogram target device, make sure you save all files and generate a new programming file, right click on Xilinx package symbol (make it green) and select **Program**. There is no need to create a new Boundary Scan again. To erase configuration of target device, right click to Xilinx package, and select **Erase**.
-
-    To close the project, use **File > Close Project**.
+    > **Do not close** ISE iMPACT window. If you want to reprogram target device, make sure you save all files and generate a new programming file, right click on Xilinx package symbol (make it green) and select **Program**. There is no need to create a new Boundary Scan again. To erase the project, use File > Close configuration of target device, right click to Xilinx package, and select **Erase**.
+    >
