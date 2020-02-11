@@ -1,4 +1,4 @@
-1. Create a new porting file **Project > New Source... > Implementation Constraints File** with file name `coolrunner` and copy/paste the following code to `coolrunner.ucf` file.
+1. Create a new porting file **Project > New Source... > Implementation Constraints File** with file name `coolrunner`, click on `Next >` and `Finish` buttons. Copy/paste the following code to your empty `coolrunner.ucf` file.
 
 ```bash
 #-----------------------------------------------------------------------
