@@ -38,9 +38,8 @@ use ieee.std_logic_1164.all;
 -- Entity declaration for top level
 ------------------------------------------------------------------------
 entity top is
-    port (BTN1, BTN0: in  std_logic;
-          LD3, LD2:   out std_logic;
-          LD1, LD0:   out std_logic);
+    port (BTN1, BTN0:    in  std_logic;
+          LD2, LD1, LD0: out std_logic);
 end entity top;
 
 ------------------------------------------------------------------------
@@ -48,10 +47,9 @@ end entity top;
 ------------------------------------------------------------------------
 architecture Behavioral of top is
 begin
-    LD3 <= '0';
     LD2 <= '1';
-    LD1 <= BTN1 and BTN0;
-    LD0 <= (BTN1 and not(BTN0)) or (not(BTN1) and BTN0);
+    LD1 <= '0';
+    LD0 <= BTN1 and BTN0;
 end architecture Behavioral;
 ```
 
