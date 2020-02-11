@@ -2,15 +2,17 @@
 
     ![synthesize](Images/ise_synthesize.png)
 
-2. If process "Synthesize - XST" completed successfully, create a new source file to specify test cases **Project > New Source... > VHDL Test Bench** with file name `top_tb00`. In `top_tb00.vhd` template file comment all parts dealing with `<clock>_period`. (We are going to use synchronous clock processes later.)
+2. If process "Synthesize - XST" completed successfully, create a new source file to specify test cases **Project > New Source... > VHDL Test Bench** with file name `top_tb00`, and click on buttons `Next >`, `Next >`, `Finish`.
+
+    In `top_tb00.vhd` template file comment all parts dealing with `<clock>_period`. (We are going to use synchronous clock processes later.)
 
 ```vhdl
---line 58
+--line 66
 --   constant <clock>_period : time := 10 ns;
 ```
 
 ```vhdl
---lines 69 to 75
+--lines 81 to 87
 --   -- Clock process definitions
 --   <clock>_process :process
 --   begin
@@ -22,7 +24,7 @@
 ```
 
 ```vhdl
---line 84
+--line 96
 --      wait for <clock>_period*10;
 ```
 
