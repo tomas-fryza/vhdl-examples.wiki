@@ -72,7 +72,7 @@ Uncomment inputs/outputs you are using in your design and save all files in menu
 
     ![boundary](Images/impact_boundary_org.png)
 
-    right click at Boundary Scan window and select **Initialize Chain Ctrl+I**. Choose **Yes** in Auto Assign Configuration Files Query Dialog, select `top.jed` from your correct project folder, and confirm **OK** in Device Programming Properties dialog.
+    right click at Boundary Scan window and select **Initialize Chain Ctrl+I**. Choose **Yes** in Auto Assign Configuration Files Query Dialog, select `top.jed` from your current project folder, click on `Open` button, and confirm `OK` in Device Programming Properties dialog.
 
     ![chain](Images/impact_chain_org.png)
 
@@ -80,7 +80,7 @@ Uncomment inputs/outputs you are using in your design and save all files in menu
 
     ![program](Images/impact_program_org.png)
 
-    > **Note:** If configuration process seems to be successful, but application does not run, do not close programming ISE iMPACT window, go back to ISE Project Navigator, clean generated files in menu **Project > Cleanup Project Files...**, and generate programming file `top.jed` again.
+    > **Note:** If configuration process seems to be successful, but application does not run, do not close programming ISE iMPACT window, go back to ISE Project Navigator, clean generated files in menu **Project > Cleanup Project Files...**, and double click on **Generate Programming File** again. Then in ISE iMPACT window right click on Xilinx package symbol (make it green) and select **Program**.
     >
 
     **Do not close** ISE iMPACT window. If you want to reprogram target device, just right click on Xilinx package symbol (make it green) and select **Program**. There is no need to create a new Boundary Scan again. To erase configuration of target device, right click to Xilinx package, and select **Erase**.
