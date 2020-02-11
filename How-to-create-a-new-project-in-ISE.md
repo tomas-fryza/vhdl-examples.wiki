@@ -15,7 +15,9 @@
     | Simulator | ISim (VHDL/Verilog) |
     | Preferred Language | VHDL |
 
-3.  Create a new source file **Project > New Source... > VHDL Module** with file name `top`, do not specify any ports for module, copy the following code, and replace it in your source file `top.vhd`.
+    Click on button `Next >` and `Finish`.
+
+3.  Create a new source file **Project > New Source... > VHDL Module** with file name `top`, click on `Next >`, do not specify any ports for module and click on `Next >` and `Finish`. Replace the default `top.vhd` file by the following code.
 
 ```vhdl
 ------------------------------------------------------------------------
