@@ -7,12 +7,12 @@
     In `top_tb00.vhd` template file comment all parts dealing with `<clock>_period`. (We are going to use synchronous clock processes later.)
 
 ```vhdl
---line 66
+--line 64
 --   constant <clock>_period : time := 10 ns;
 ```
 
 ```vhdl
---lines 81 to 87
+--lines 78 to 84
 --   -- Clock process definitions
 --   <clock>_process :process
 --   begin
@@ -24,7 +24,7 @@
 ```
 
 ```vhdl
---line 96
+--line 93
 --      wait for <clock>_period*10;
 ```
 
