@@ -1,6 +1,6 @@
 Welcome to the Digital electronics 1 wiki!
 
-#### Table of contents
+#### Contents
 
 1. [How to create a new project in ISE](How-to-create-a-new-project-in-ISE)
 2. [How to simulate your design in ISE](How-to-Simulate-Your-Design-in-ISE)
