@@ -1,4 +1,4 @@
-#### Table of contents
+#### Contents
 
 1. [Library](#library)
 2. [Data types](#data-types)
