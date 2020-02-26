@@ -50,16 +50,16 @@ signal s_my_state: t_my_state;
 **Entity** defines an input/output interface for your module:
 
 ```vhdl
-entity identifier is
-    generic (generic_name: data type := default_value;
-             generic_name: data type := default_value;
-             ...
-             generic_name : data type := default_value);
-    port (port_name: mode data_type;
-          port_name: mode data_type;
-          ...
-          port_name: mode data_type);
-end entity identifier;
+entity <entity_name> is
+generic (
+   <generic_name> : <data_type> := <default_value>;
+   <other generics>...    
+);
+port (
+   <port_name> : <mode> <data_type>;
+   <other ports>...
+);
+end entity <entity_name>;
 ```
 
 The `mode` term can be `in` or `out`, which indicates that the corresponding signals flow "into" or "out" of the circuit. Example of simple entity can be:
@@ -69,11 +69,15 @@ The `mode` term can be `in` or `out`, which indicates that the corresponding sig
 -- Entity declaration for top level
 ------------------------------------------------------------------------
 entity top is
-    generic (g_LEDS: natural := 4);
-    port (a_i:   in  std_logic;
-          b_i:   in  std_logic;
-          c_o:   out std_logic;
-          dec_o: out std_logic_vector(g_LEDS-1 downto 0));
+generic (
+    g_LEDS : natural := 4
+);
+port (
+    a_i :   in  std_logic;
+    b_i :   in  std_logic;
+    c_o :   out std_logic;
+    dec_o : out std_logic_vector(g_LEDS-1 downto 0)
+);
 end entity top;
 ```
 
@@ -85,12 +89,12 @@ end entity top;
 **Architecture** describes operation of the circuit. The architecture body may include an optional declaration section, which specifies constants, internal signals, etc.
 
 ```vhdl
-architecture identifier of entity_name is
-    signal signal_name: data_type;
-    ...
+architecture <arch_name> of <entity_name> is
+    signal <signal_name> : <data_type>;
+    <other signals>
 begin
     <blah>
-end architecture identifier;
+end architecture <arch_name>;
 ```
 
 Example of simple architecture with two internal signals can be:
@@ -100,7 +104,7 @@ Example of simple architecture with two internal signals can be:
 -- Architecture declaration for top level
 ------------------------------------------------------------------------
 architecture Behavioral of top is
-    signal s_p0, s_p1: std_logic;
+    signal s_p0, s_p1 : std_logic;
 begin
     -- Product terms
     s_p0 <= not(a_i) and not(b_i);
@@ -108,7 +112,6 @@ begin
 
     -- Sum of two product terms
     c_o  <= s_p0 or s_p1;
-
 end architecture Behavioral;
 ```
 
@@ -138,12 +141,15 @@ y_o <= '0' & x_i(3 downto 0);   -- y_o = "0 x_i3 x_i2 x_i1 x_i0"
 A digital system is often composed of several smaller blocks. VHDL provides a mechanism how to build a larger system from simpler or predesigned components. It is called a **component instantiation**. The syntax is
 
 ```vhdl
-unit_label: entity lib_name.entity_name(arch_name)
-    generic map (generic_name => value)
-    port map (component_signal => actual_signal,
-              component_signal => actual_signal,
-              ...
-              component_signal => actual_signal);
+<unit_label> : entity <lib_name>.<entity_name>(<arch_name>)
+generic map (
+    generic_name => value
+)
+port map (
+        -- <component_signal> => <actual_signal>,
+        -- <component_signal> => <actual_signal>,
+        -- <other signals>...
+);
 ```
 
 where `unit_label` gives a unique ID for an instance, `lib_name` indicates in which library the component is defined, and `entity_name` and `arch_name` terms indicate names of entity and architecture. Note, architecture name is optional.
@@ -152,8 +158,10 @@ Let 1-of-4 decoder entity is defined in `one_of_four.vhd` source file as follows
 
 ```vhdl
 entity one_of_four is
-    port (a_i: in  std_logic_vector(2-1 downto 0);
-          y_o: out std_logic_vector(4-1 downto 0));
+port (
+    a_i : in  std_logic_vector(2-1 downto 0);
+    y_o : out std_logic_vector(4-1 downto 0)
+);
 end entity one_of_four;
 ```
 
@@ -161,9 +169,11 @@ Then the instance (sub-block) of such an entity could be used in `top.vhd` file 
 
 ```vhdl
 -- Sub-block of one_of_four entity
-ONEOFFOUR: entity work.one_of_four
-    port map (a_i => s_hex(3 downto 2),
-              y_o => disp_dig_o);
+ONE_OF_FOUR : entity work.one_of_four
+port map (
+    a_i => s_hex(3 downto 2),
+    y_o => disp_dig_o
+);
 ```
 
 where `work` library is the default library in which the compiled entity and architecture units are stored.
@@ -180,7 +190,7 @@ Combinational process is another way to describe combinational logic. A process 
 -- Read:  <input signals>
 -- Write: <output signals>
 -- R/W:   <modified signals>
-p_label: process (<sensitivity list>)
+p_label : process (<sensitivity list>)
 begin
     <blah>
 end process p_label;
@@ -189,7 +199,7 @@ end process p_label;
 Sequential processes describes sequential logic. A process is **sequential** if it infers at least one register:
 
 ```vhdl
-p_label: process (clk_i)
+p_label : process (clk_i)
 begin
     if rising_edge(clk_i) then
         <blah>
@@ -222,7 +232,7 @@ y_o <= a_i when (addr_i = "000" and en_i = '1') else
 The following two assignments can only be written **inside** a process. Assignment `If`-`Then`-`Else`:
 
 ```vhdl
-p_label: process (a)
+p_label : process (a)
 begin
     if a = '0' then
         q <= '0';
@@ -235,7 +245,7 @@ end process p_label;
 Assignment `Case`-`When`:
 
 ```vhdl
-p_label: process (a)
+p_label : process (a)
 begin
     case a is
     when '0' =>
