@@ -52,12 +52,12 @@ signal s_my_state: t_my_state;
 ```vhdl
 entity <entity_name> is
 generic (
-   <generic_name> : <data_type> := <default_value>;
-   <other generics>...    
+    <generic_name> : <data_type> := <default_value>;
+    <other generics>...    
 );
 port (
-   <port_name> : <mode> <data_type>;
-   <other ports>...
+    <port_name> : <mode> <data_type>;
+    <other ports>...
 );
 end entity <entity_name>;
 ```
@@ -91,9 +91,9 @@ end entity top;
 ```vhdl
 architecture <arch_name> of <entity_name> is
     signal <signal_name> : <data_type>;
-    <other signals>
+    <other signals>...
 begin
-    <blah>
+    -- Architecture body
 end architecture <arch_name>;
 ```
 
@@ -143,7 +143,8 @@ A digital system is often composed of several smaller blocks. VHDL provides a me
 ```vhdl
 <unit_label> : entity <lib_name>.<entity_name>(<arch_name>)
 generic map (
-    generic_name => value
+    <generic_name> : <data_type> := <default_value>;
+    <other generics>...    
 )
 port map (
         -- <component_signal> => <actual_signal>,
@@ -192,7 +193,7 @@ Combinational process is another way to describe combinational logic. A process 
 -- R/W:   <modified signals>
 p_label : process (<sensitivity list>)
 begin
-    <blah>
+    <statements>
 end process p_label;
 ```
 
@@ -202,7 +203,7 @@ Sequential processes describes sequential logic. A process is **sequential** if 
 p_label : process (clk_i)
 begin
     if rising_edge(clk_i) then
-        <blah>
+        <statements>
     end if;
 end process p_label;
 ```
