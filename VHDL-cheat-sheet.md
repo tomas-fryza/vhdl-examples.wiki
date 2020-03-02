@@ -73,9 +73,9 @@ generic (
     g_LEDS : natural := 4
 );
 port (
-    a_i :   in  std_logic;
-    b_i :   in  std_logic;
-    c_o :   out std_logic;
+    a_i   : in  std_logic;
+    b_i   : in  std_logic;
+    c_o   : out std_logic;
     dec_o : out std_logic_vector(g_LEDS-1 downto 0)
 );
 end entity top;
@@ -202,8 +202,12 @@ Sequential processes describes sequential logic. A process is **sequential** if 
 ```vhdl
 p_label : process (clk_i)
 begin
-    if rising_edge(clk_i) then
-        <statements>
+    if rising_edge(clk_i) then      -- Rising clock edge
+        if srst_i = '1' then        -- Synchronous reset (active high)
+            <statements>
+        else
+            <statements>
+        end if;
     end if;
 end process p_label;
 ```
