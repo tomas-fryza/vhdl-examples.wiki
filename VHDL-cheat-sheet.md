@@ -186,31 +186,52 @@ Combinational process is another way to describe combinational logic. A process 
 
 ```vhdl
 ------------------------------------------------------------------------
--- Begin of process_name
+-- p_label:
+-- A description of the process and what it accomplishes goes here.
 ------------------------------------------------------------------------
--- Read:  <input signals>
--- Write: <output signals>
--- R/W:   <modified signals>
 p_label : process (<sensitivity list>)
 begin
     <statements>
 end process p_label;
 ```
 
-Sequential processes describes sequential logic. A process is **sequential** if it infers at least one register:
+**Sensitivity list** contains all signals that the process is sensitive to. If any of the signals change, the process will wake up, and the code within it is executed. Sequential processes describes sequential logic. A process is **sequential** if it infers at least one register:
 
 ```vhdl
-p_label : process (clk_i)
+------------------------------------------------------------------------
+-- p_sync_reset:
+-- A sequential process with synchronous reset.
+------------------------------------------------------------------------
+p_sync_reset : process (clk_i)
 begin
     if rising_edge(clk_i) then      -- Rising clock edge
-        if srst_i = '1' then        -- Synchronous reset (active high)
-            <statements>
+        if srst_i = '1' then
+            <synchronous reset statements>
         else
-            <statements>
+            <normal operation statements>
         end if;
     end if;
-end process p_label;
+end process p_sync_reset;
 ```
+
+```vhdl
+------------------------------------------------------------------------
+-- p_sync_reset_enable:
+-- A sequential process with synchronous reset and clock enable.
+------------------------------------------------------------------------
+p_sync_reset_enable : process (clk_i)
+begin
+    if rising_edge(clk_i) then      -- Rising clock edge
+        if srst_i = '1' then
+            <synchronous reset statements>
+        elsif clock_enable_i = '1' then
+            <normal operation statements>
+        end if;
+    end if;
+end process p_sync_reset_enable;
+```
+
+For a combinatorial process, all signals that are read should be included in the sensitivity list. For a clocked process, you need only the clock and reset signals in the sensitivity list.
 
 
 ## Signal assignments
