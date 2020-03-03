@@ -189,7 +189,7 @@ generic map (
 )
 port map (
     clk_i => clk_i,     -- 10 kHz
-    rst_n_i => '1',     -- Inactive reset
+    rst_n_i => BTN0,    -- Synchronous reset
     cnt_o => hex_i      -- Output bits
 );
 ```
