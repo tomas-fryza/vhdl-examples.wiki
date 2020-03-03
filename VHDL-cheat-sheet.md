@@ -188,9 +188,9 @@ generic map (
     g_NBIT => 4
 )
 port map (
-    clk_i => clk_i,     -- 10 kHz
+    clk_i   => clk_i,   -- 10 kHz
     rst_n_i => BTN0,    -- Synchronous reset
-    cnt_o => hex_i      -- Output bits
+    cnt_o   => hex_i    -- Output bits
 );
 ```
 
