@@ -182,15 +182,17 @@ where `work` library is the default library in which the compiled entity and arc
 The entity definition could also contain a generic. The instance (sub-block) example of such an entity is as follows
 
 ```vhdl
--- Sub-block of binary counter
+--------------------------------------------------------------------
+-- Sub-block of binary_cnt entity
 BIN_CNT_0 : entity work.binary_cnt
 generic map (
     g_NBIT => 4
 )
 port map (
-    clk_i   => clk_i,   -- 10 kHz
-    rst_n_i => BTN0,    -- Synchronous reset
-    cnt_o   => hex_i    -- Output bits
+    clk_i    => clk_i,  -- 10 kHz
+    srst_n_i => BTN0,   -- Synchronous reset
+    en_i     => s_en,   -- Enable
+    cnt_o    => s_hex   -- Output bits
 );
 ```
 
