@@ -22,7 +22,7 @@ use ieee.std_logic_1164.all;
 If you need arithmetic operations add following line as well.
 
 ```vhdl
-use ieee.std_logic_unsigned.all;    -- For +/- arithmetic operations
+use ieee.std_logic_unsigned.all;    -- Provides unsigned numerical computation
 ```
 
 
