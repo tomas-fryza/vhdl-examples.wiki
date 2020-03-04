@@ -239,7 +239,7 @@ begin
     if rising_edge(clk_i) then      -- Rising clock edge
         if srst_i = '1' then
             <synchronous reset statements>
-        elsif clock_enable_i = '1' then
+        elsif en_i = '1' then
             <normal operation statements>
         end if;
     end if;
