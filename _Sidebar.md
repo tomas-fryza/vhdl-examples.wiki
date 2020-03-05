@@ -1,11 +1,5 @@
 [Home](https://github.com/tomas-fryza/Digital-electronics-1/wiki)
 
-* ISE
-  * [New project](How-to-create-a-new-project-in-ISE)
-  * [Simulation](How-to-Simulate-Your-Design-in-ISE)
-  * [Implementation](How-to-implement-your-design-to-target-device-in-ISE)
-  * [Install on Linux](How-to-Install-ISE-14.7-on-Linux)
-
 * VHDL
   * [Library](Library)
   * [Data types](Data-types)
@@ -15,6 +9,12 @@
   * [Structural description](Structural-description)
   * [Processes](Processes)
   * [Signal assignments](Signal-assignments)
+
+* ISE
+  * [New project](How-to-create-a-new-project-in-ISE)
+  * [Simulation](How-to-Simulate-Your-Design-in-ISE)
+  * [Implementation](How-to-implement-your-design-to-target-device-in-ISE)
+  * [Install on Linux](How-to-Install-ISE-14.7-on-Linux)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
