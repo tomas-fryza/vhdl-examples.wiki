@@ -14,6 +14,7 @@
   * [Logic operators](Logic-operators)
   * [Structural description](Structural-description)
   * [Processes](Processes)
+  * [Signal assignments](Signal-assignments)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
