@@ -8,6 +8,7 @@
 
 * VHDL
   * [Library](Library)
+  * [Data types](Data-types)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
