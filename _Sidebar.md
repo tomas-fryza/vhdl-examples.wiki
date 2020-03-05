@@ -9,7 +9,7 @@
 * VHDL
   * [Library](Library)
   * [Data types](Data-types)
-  * [Entity port generic](Entity-port-generic)
+  * [Entity](Entity)
   * [Architecture](Architecture)
   * [Logic operators](Logic-operators)
   * [Structural description](Structural-description)
