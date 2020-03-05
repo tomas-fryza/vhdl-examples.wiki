@@ -11,6 +11,7 @@
   * [Data types](Data-types)
   * [Entity port generic](Entity-port-generic)
   * [Architecture](Architecture)
+  * [Logic operators](Logic-operators)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
