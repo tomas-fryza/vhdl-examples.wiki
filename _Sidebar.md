@@ -10,6 +10,7 @@
   * [Library](Library)
   * [Data types](Data-types)
   * [Entity port generic](Entity-port-generic)
+  * [Architecture](Architecture)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
