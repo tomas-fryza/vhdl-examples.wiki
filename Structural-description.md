@@ -3,7 +3,7 @@ A digital system is often composed of several smaller blocks. VHDL provides a me
 ```vhdl
 <unit_label> : entity <lib_name>.<entity_name>(<arch_name>)
 generic map (
-    <generic_name> : <data_type> := <default_value>;
+    <generic_name> => <default_value>;
     <other generics>...    
 )
 port map (
