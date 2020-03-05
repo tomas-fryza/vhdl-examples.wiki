@@ -212,7 +212,23 @@ begin
 end process p_label;
 ```
 
-**Sensitivity list** contains all signals that the process is sensitive to. If any of the signals change, the process will wake up, and the code within it is executed. Sequential processes describes sequential logic. A process is **sequential** if it infers at least one register:
+**Sensitivity list** contains all signals that the process is sensitive to. If any of the signals change, the process will wake up, and the code within it is executed.
+
+```vhdl
+------------------------------------------------------------------------
+-- p_alarm:
+-- A combinational process of alarm clock.
+------------------------------------------------------------------------
+p_alarm : process (current_time, alarm_time)
+begin
+    if alarm_time = current_time then
+        sound_alarm <= '1';
+    else
+        sound_alarm <= '0';
+    end if;
+end process p_alarm;
+
+Sequential processes describes sequential logic. A process is **sequential** if it infers at least one register:
 
 ```vhdl
 ------------------------------------------------------------------------
