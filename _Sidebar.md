@@ -12,6 +12,7 @@
   * [Entity port generic](Entity-port-generic)
   * [Architecture](Architecture)
   * [Logic operators](Logic-operators)
+  * [Structural description](Structural-description)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
