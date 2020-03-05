@@ -13,6 +13,7 @@
   * [Architecture](Architecture)
   * [Logic operators](Logic-operators)
   * [Structural description](Structural-description)
+  * [Processes](Processes)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
