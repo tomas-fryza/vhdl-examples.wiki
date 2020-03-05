@@ -7,9 +7,9 @@ generic map (
     <other generics>...    
 )
 port map (
-        -- <component_signal> => <actual_signal>,
-        -- <component_signal> => <actual_signal>,
-        -- <other signals>...
+    <component_signal> => <actual_signal>,
+    <component_signal> => <actual_signal>,
+    <other signals>...
 );
 ```
 
