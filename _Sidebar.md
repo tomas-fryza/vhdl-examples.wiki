@@ -7,7 +7,7 @@
   * [Install on Linux](How-to-Install-ISE-14.7-on-Linux)
 
 * VHDL
-  * [VHDL cheat sheet](VHDL-cheat-sheet)
+  * [Library](Library)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
