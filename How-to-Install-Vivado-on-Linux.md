@@ -71,11 +71,11 @@ Run Vivado 2018.3 and in menu **Tools > Settings...** set default settings:
 
 ### Tested on operating systems
 
-**Name**   | **Version**                | **Result**
----------- | -------------------------- | ---------------
-Linux Mint | 18.3, Sylvia - Xfce        | OK (2019-04-03)
-Xubuntu    | 18.04.1 LTS, Bionic Beaver | OK (2019-03-26)
-Linux Mint | 18.2, Sonya - Xfce         | OK (2019-01-28)
+| **Name** | **Version** | **Result** | **Note** |
+| :-: | :-- | :-: | :-: |
+| Linux Mint | 18.3, Sylvia | OK (2019-04-03) | Laptop |
+| Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2019-03-26) | Office |
+| Linux Mint | 18.2, Sonya | OK (2019-01-28) | Laptop |
 
 ```bash
 # FYI: How to check OS version in Linux
