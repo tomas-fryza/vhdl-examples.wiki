@@ -9,6 +9,7 @@
 * VHDL
   * [Library](Library)
   * [Data types](Data-types)
+  * [Entity port generic](Entity-port-generic)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
