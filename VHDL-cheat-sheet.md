@@ -227,6 +227,7 @@ begin
         sound_alarm <= '0';
     end if;
 end process p_alarm;
+```
 
 Sequential processes describes sequential logic. A process is **sequential** if it infers at least one register:
 
