@@ -1,4 +1,4 @@
-Several logic operators are defined over the `std_logic` and `std_logic_vector` data type, such as `not`, `and`, `or`, `xor`, `nand`, etc.
+Several logic operators are defined over the `std_logic` and `std_logic_vector` data type, such as `not`, `and`, `or`, `nand`, `nor`, `xor`, and `xnor`.
 
 **Concurrent assignment**. Describes a wired connection:
 
