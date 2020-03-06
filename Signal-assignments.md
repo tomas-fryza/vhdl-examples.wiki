@@ -1,4 +1,6 @@
-The following two assignments can only be written **outside** a process. Assignment `With`-`Select` is so called **selected signal assignment**:
+### Outside process
+
+The following two assignments can only be written outside a process. Assignment `With`-`Select` is so called **selected signal assignment**:
 
 ```vhdl
 with addr_i select
@@ -17,7 +19,9 @@ y_o <= a_i when (addr_i = "000" and en_i = '1') else
        d_i;                 -- All other combinations
 ```
 
-The following two assignments can only be written **inside** a process. Assignment `If`-`Then`-`Else`:
+### Inside process
+
+The following two assignments can only be written inside a process. Assignment `If`-`Then`-`Else`:
 
 ```vhdl
 p_label : process (a)
