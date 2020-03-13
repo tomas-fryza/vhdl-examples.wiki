@@ -10,11 +10,12 @@
   * [Processes](Processes)
   * [Signal assignments](Signal-assignments)
 
-* ISE
+* ISE 14.7
   * [New project](How-to-create-a-new-project-in-ISE)
   * [Simulation](How-to-Simulate-Your-Design-in-ISE)
   * [Implementation](How-to-implement-your-design-to-target-device-in-ISE)
   * [Install on Linux](How-to-Install-ISE-14.7-on-Linux)
+  * [Install on Windows 10](https://www.youtube.com/watch?v=VMEIPCjqinA)
 
 * Vivado
   * [Install on Linux](How-to-Install-Vivado-on-Linux)
