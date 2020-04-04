@@ -10,6 +10,10 @@ VHDL
 * [Processes](Processes)
 * [Signal assignments](Signal-assignments)
 
+VHDL links
+* [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
+* [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
+
 ISE 14.7
 * [Create project](How-to-create-a-new-project-in-ISE)
 * [Simulation](How-to-Simulate-Your-Design-in-ISE)
@@ -27,5 +31,4 @@ Useful online tools
 * [LaTeX4technics](https://www.latex4technics.com/)
 * [Overleaf](https://www.overleaf.com/)
 * [Matcha](https://www.mathcha.io/)
-* []()
-* []()
+* [LaTeX equations](https://www.codecogs.com/latex/eqneditor.php)
