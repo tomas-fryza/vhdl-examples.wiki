@@ -1,18 +1,20 @@
 [Home](https://github.com/tomas-fryza/Digital-electronics-1/wiki)
-* VHDL
-  * [Library](Library)
-  * [Data types](Data-types)
-  * [Entity](Entity)
-  * [Architecture](Architecture)
-  * [Logic operators](Logic-operators)
-  * [Structural description](Structural-description)
-  * [Processes](Processes)
-  * [Signal assignments](Signal-assignments)
-* ISE 14.7
-  * [New project](How-to-create-a-new-project-in-ISE)
-  * [Simulation](How-to-Simulate-Your-Design-in-ISE)
-  * [Implementation](How-to-implement-your-design-to-target-device-in-ISE)
-  * [Install on Linux](How-to-Install-ISE-14.7-on-Linux)
-  * [Install on Windows 10](https://www.youtube.com/watch?v=VMEIPCjqinA)
-* Vivado
-  * [Install on Linux](How-to-Install-Vivado-on-Linux)
+VHDL
+* [Library](Library)
+* [Data types](Data-types)
+* [Entity](Entity)
+* [Architecture](Architecture)
+* [Logic operators](Logic-operators)
+* [Structural description](Structural-description)
+* [Processes](Processes)
+* [Signal assignments](Signal-assignments)
+ISE 14.7
+* [Create project](How-to-create-a-new-project-in-ISE)
+* [Simulation](How-to-Simulate-Your-Design-in-ISE)
+* [Implementation](How-to-implement-your-design-to-target-device-in-ISE)
+* [Install on Linux](How-to-Install-ISE-14.7-on-Linux)
+* [Install on Windows 10](https://www.youtube.com/watch?v=VMEIPCjqinA)
+Vivado
+* [Install on Linux](How-to-Install-Vivado-on-Linux)
+Useful tools
+*[EDA Playground](https://www.edaplayground.com/)
