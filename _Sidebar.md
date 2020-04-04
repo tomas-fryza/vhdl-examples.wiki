@@ -20,5 +20,12 @@ ISE 14.7
 Vivado
 * [Install on Linux](How-to-Install-Vivado-on-Linux)
 
-Useful tools
-*[EDA Playground](https://www.edaplayground.com/)
+Useful online tools
+* [EDA Playground](https://www.edaplayground.com/)
+* [CircuitVerse](https://circuitverse.org/simulator)
+* [diagrams.net](https://app.diagrams.net/)
+* [LaTeX4technics](https://www.latex4technics.com/)
+* [Overleaf](https://www.overleaf.com/)
+* [Matcha](https://www.mathcha.io/)
+* []()
+* []()
