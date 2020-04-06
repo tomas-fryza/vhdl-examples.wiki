@@ -6,8 +6,8 @@ VHDL
 * [Entity](Entity)
 * [Architecture](Architecture)
 * [Logic operators](Logic-operators)
-* [Structural description](Structural-description)
 * [Processes](Processes)
+* [Structural description](Structural-description)
 * [Signal assignments](Signal-assignments)
 
 VHDL links
