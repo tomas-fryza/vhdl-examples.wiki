@@ -11,5 +11,5 @@ Note, you can also define your own type:
 
 ```vhdl
 type t_my_states is (UP, RIGHT, DOWN, LEFT);
-signal s_my_state: t_my_state;
+signal s_state: t_my_state;
 ```
