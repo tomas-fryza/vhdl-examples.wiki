@@ -19,7 +19,7 @@ The `mode` term can be `in` or `out`, which indicates that the corresponding sig
 ------------------------------------------------------------------------
 -- Entity declaration for top level
 ------------------------------------------------------------------------
-entity top is
+entity top_level is
 generic (
     g_LEDS : natural := 4
 );
@@ -29,7 +29,7 @@ port (
     c_o   : out std_logic;
     dec_o : out std_logic_vector(g_LEDS-1 downto 0)
 );
-end entity top;
+end entity top_level;
 ```
 
 `Generic` allows us to pass information into an entity and component. Since a generic cannot be modified inside the architecture, it is like a constant.
