@@ -10,10 +10,6 @@ VHDL
 * [Signal assignments](Signal-assignments)
 * [Logic operators](Logic-operators)
 
-VHDL links
-* [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
-* [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
-
 ISE 14.7
 * [Create project](How-to-create-a-new-project-in-ISE)
 * [Simulation](How-to-Simulate-Your-Design-in-ISE)
@@ -23,15 +19,3 @@ ISE 14.7
 
 Vivado
 * [Install on Linux](How-to-Install-Vivado-on-Linux)
-
-Useful online tools
-* [EDA Playground](https://www.edaplayground.com/)
-* [CircuitVerse](https://circuitverse.org/simulator)
-* [diagrams.net](https://app.diagrams.net/)
-* [WaveDrom](https://wavedrom.com/)
-* [LaTeX4technics](https://www.latex4technics.com/)
-* [Overleaf](https://www.overleaf.com/)
-* [Matcha](https://www.mathcha.io/)
-* [LaTeX equations](https://www.codecogs.com/latex/eqneditor.php)
-* [GitKraken](https://www.gitkraken.com/)
-* [padlet](https://padlet.com/)
