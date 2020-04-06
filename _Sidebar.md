@@ -5,10 +5,10 @@ VHDL
 * [Data types](Data-types)
 * [Entity](Entity)
 * [Architecture](Architecture)
-* [Logic operators](Logic-operators)
 * [Processes](Processes)
 * [Structural description](Structural-description)
 * [Signal assignments](Signal-assignments)
+* [Logic operators](Logic-operators)
 
 VHDL links
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
