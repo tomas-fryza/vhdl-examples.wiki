@@ -32,3 +32,5 @@ Useful online tools
 * [Overleaf](https://www.overleaf.com/)
 * [Matcha](https://www.mathcha.io/)
 * [LaTeX equations](https://www.codecogs.com/latex/eqneditor.php)
+* [GitKraken](https://www.gitkraken.com/)
+* [padlet](https://padlet.com/)
