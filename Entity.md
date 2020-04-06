@@ -9,7 +9,7 @@ port (
 end entity identifier;
 ```
 
-The `mode` term can be `in` or `out`, which indicates that the corresponding signals flow "into" or "out" of the circuit. A simple example of an entity declaration is
+The `mode` term can be `in` or `out`, which indicates that the corresponding signals flow "into" or "out" of the circuit. A simple example of an entity declaration is:
 
 ```vhdl
 ------------------------------------------------------------------------
@@ -41,7 +41,7 @@ port (
 end entity identifier;
 ```
 
-An example of more complex entity declaration is
+An example of more complex entity declaration is:
 
 ```vhdl
 ------------------------------------------------------------------------
