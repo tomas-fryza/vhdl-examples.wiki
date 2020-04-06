@@ -1,5 +1,3 @@
-### VHDL
-
 * [Library](Library)
 * [Data types](Data-types)
 * [Entity](Entity)
