@@ -28,6 +28,7 @@ Useful online tools
 * [EDA Playground](https://www.edaplayground.com/)
 * [CircuitVerse](https://circuitverse.org/simulator)
 * [diagrams.net](https://app.diagrams.net/)
+* [WaveDrom](https://wavedrom.com/)
 * [LaTeX4technics](https://www.latex4technics.com/)
 * [Overleaf](https://www.overleaf.com/)
 * [Matcha](https://www.mathcha.io/)
