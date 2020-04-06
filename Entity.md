@@ -1,19 +1,47 @@
-**Entity** defines an input/output interface for your module:
+The description of a module in a digital system can be divided into two views: the external view and the internal view. In VHDL, an **entity declaration** describes the external interface, including the number and types of inputs and outputs. The syntax rules for simplified description of entity declaration are:
 
 ```vhdl
-entity <entity_name> is
-generic (
-    <generic_name> : <data_type> := <default_value>;
-    <other generics>...    
-);
+entity identifier is
 port (
-    <port_name> : <mode> <data_type>;
-    <other ports>...
+    port_name : mode data_type;
+    other ports...
 );
-end entity <entity_name>;
+end entity identifier;
 ```
 
-The `mode` term can be `in` or `out`, which indicates that the corresponding signals flow "into" or "out" of the circuit. Example of simple entity can be:
+The `mode` term can be `in` or `out`, which indicates that the corresponding signals flow "into" or "out" of the circuit. A simple example of an entity declaration is
+
+```vhdl
+------------------------------------------------------------------------
+-- Entity declaration for adder
+------------------------------------------------------------------------
+entity adder is
+port (
+    a_i   : in  std_logic;
+    b_i   : in  std_logic;
+    sum_o : out std_logic
+);
+end entity adder;
+```
+
+The example describes an entity titled `adder`, with two input ports and one output port, all of type `std_logic`. We can list the ports in any order. An input port allows us to model a device that senses data provided externally on a pin. An output port allows us to model a device that drives a pin to provide data to external connections.
+
+The syntax rules for complex description of entity declaration are:
+
+```vhdl
+entity identifier is
+generic (
+    generic_name : data_type := default_value;
+    other generics...    
+);
+port (
+    port_name : mode data_type;
+    other ports...
+);
+end entity identifier;
+```
+
+An example of more complex entity declaration is
 
 ```vhdl
 ------------------------------------------------------------------------
