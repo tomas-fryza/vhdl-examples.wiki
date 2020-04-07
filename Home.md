@@ -11,10 +11,22 @@ The use of basic VHDL language elements such as entity description, architecture
 
 ### Useful online tools
 
+EDA Playground gives engineers immediate hands-on exposure to simulating SystemVerilog, Verilog, VHDL, C++/SystemC, and other HDLs.
 * [EDA Playground](https://www.edaplayground.com/)
+
+CircuitVerse is a free, open-source platform which allows users to construct digital logic circuits online.
 * [CircuitVerse](https://circuitverse.org/simulator)
+
+diagrams.net is open source, online, desktop and container deployable diagramming software.
 * [diagrams.net](https://app.diagrams.net/)
+
+This editor is powered by yFiles for HTML. It provides all of the graph related features like neat visualizations, intuitive graph interaction, powerful layouts and many more.
+* [yEd Live](https://www.yworks.com/products/yed-live)
+
+WaveDrom draws your Timing Diagram or Waveform from simple textual description.
+It comes with description language, rendering engine and the editor.
 * [WaveDrom](https://wavedrom.com/)
+
 * [LaTeX equations](https://www.codecogs.com/latex/eqneditor.php)
 * [LaTeX4technics](https://www.latex4technics.com/)
 * [Overleaf](https://www.overleaf.com/)
