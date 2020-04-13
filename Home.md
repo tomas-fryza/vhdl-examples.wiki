@@ -17,6 +17,9 @@ EDA Playground gives engineers immediate hands-on exposure to simulating SystemV
 CircuitVerse is a free, open-source platform which allows users to construct digital logic circuits online.
 * [CircuitVerse](https://circuitverse.org/simulator)
 
+CircuitLab provides online, in-browser tools for schematic capture and circuit simulation. These tools allow students, hobbyists, and professional engineers to design and analyze analog and digital systems before ever building a prototype.
+* [CircuitLab](https://www.circuitlab.com/)
+
 diagrams.net is open source, online, desktop and container deployable diagramming software.
 * [diagrams.net](https://app.diagrams.net/)
 
