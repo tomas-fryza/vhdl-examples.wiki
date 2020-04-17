@@ -7,7 +7,8 @@ The use of basic VHDL language elements such as entity description, architecture
 ### VHDL links and tutorials
 
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
-* [LBEbooks](https://www.youtube.com/user/LBEbooks/)
+* [LBEbooks tutorials](https://www.youtube.com/user/LBEbooks/)
+* [FPGA Design using VHDL Lectures](https://www.youtube.com/playlist?list=PLZv8x7uxq5XY-IQfQFb6mC6OXzz0h8ceF)
 * [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
 
 ### Useful online tools
