@@ -4,14 +4,11 @@ Welcome to the Digital electronics 1 wiki!
 
 The use of basic VHDL language elements such as entity description, architecture body, processes, structural description, etc. are [listed here](https://github.com/tomas-fryza/Digital-electronics-1/wiki/VHDL).
 
-### VHDL links
+### VHDL links and tutorials
 
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
-* [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
-
-### VHDL video tutorials
-
 * [LBEbooks](https://www.youtube.com/user/LBEbooks/)
+* [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
 
 ### Useful online tools
 
