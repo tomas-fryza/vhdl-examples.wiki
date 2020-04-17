@@ -9,6 +9,10 @@ The use of basic VHDL language elements such as entity description, architecture
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
 * [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
 
+### VHDL video tutorials
+
+* [LBEbooks](https://www.youtube.com/user/LBEbooks/)
+
 ### Useful online tools
 
 EDA Playground gives engineers immediate hands-on exposure to simulating SystemVerilog, Verilog, VHDL, C++/SystemC, and other HDLs.
