@@ -4,14 +4,15 @@ https://www.xilinx.com/support/download.html
 Verify the MD5 checksum:
 
 ```bash
-md5sum Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
+$ md5sum Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
 # (MD5 SUM Value: a66bca9ad86df47710fa3d2a511018ea)
 ```
 
 Add execution permissions and start the installation:
 
 ```bash
-chmod +x ./Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
+$ chmod +x ./Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
+$ sh ./Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
 ```
 
 Use your Xilinx.com "User ID" and "password" for authentication, select **Download and Install Now**, accept license agreements, and select **Vivado HL WebPACK** edition to install. Note, "Download Full Image" would download entire installer of size of 19 GB!
