@@ -19,4 +19,4 @@ ISE 14.7
 * [Install on Windows 10](https://www.youtube.com/watch?v=VMEIPCjqinA)
 
 Vivado
-* [Install on Linux](How-to-Install-Vivado-on-Linux)
+* [Install 2018.3 on Linux](How-to-Install-Vivado-on-Linux)
