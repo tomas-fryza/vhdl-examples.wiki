@@ -26,5 +26,5 @@ or:
 
 ```bash
 /opt/Xilinx
-(# Admin privileges needed)
+# (Admin privileges needed)
 ```
