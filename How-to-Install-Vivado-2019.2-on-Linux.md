@@ -42,26 +42,26 @@ https://reference.digilentinc.com/reference/software/vivado/board-files?redirect
 
 ### Install Linux cable driver
 
-> **Note:**
-You can find detailed and useful information here:  
-https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
->
-
 From **Digilent Adept 2** software, download latest Linux versions of **Runtime** and **Utilities**:  
 https://store.digilentinc.com/all-products/software/
 
 Install both packages:
 
 ~~~bash
-sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
-sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
+$ sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
+$ sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
 ~~~
 
 If necessary, reboot Linux, or initialize the new udev rules file:
 
 ~~~bash
-sudo udevadm control --reload-rules
+$ sudo udevadm control --reload-rules
 ~~~
+
+> **Note:**
+You can find detailed and useful information here:  
+https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
+>
 
 
 ### Useful tips
