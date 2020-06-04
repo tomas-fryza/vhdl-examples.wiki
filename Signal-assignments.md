@@ -26,7 +26,7 @@ The following two assignments can only be written inside a process. Assignment `
 ```vhdl
 p_label : process (a)
 begin
-    if a = '0' then
+    if (a = '0') then
         q <= '0';
     else
         q <= '1';
