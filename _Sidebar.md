@@ -16,7 +16,7 @@ Vivado
 * [Install 2018.3 on Linux](How-to-Install-Vivado-2018.3-on-Linux)
 
 ISE 14.7
-* [Create project](How-to-create-a-new-project-in-ISE)
+* [Create new project](How-to-create-a-new-project-in-ISE)
 * [Simulation](How-to-Simulate-Your-Design-in-ISE)
 * [Implementation](How-to-implement-your-design-to-target-device-in-ISE)
 * [Install on Linux](How-to-Install-ISE-14.7-on-Linux)
