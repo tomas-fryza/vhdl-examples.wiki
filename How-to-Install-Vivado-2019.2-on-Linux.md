@@ -30,9 +30,55 @@ or:
 ~~~
 
 
+### Add board definition files
+
 Download and extract Zip file https://github.com/Digilent/vivado-boards/archive/master.zip and copy content of `vivado-boards/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2018.3/data/boards/board_files/`.
 
 > **Note:**
 You can find detailed instructions here:  
 https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
 >
+
+
+### Install Linux cable driver
+
+> **Note:**
+You can find detailed and useful information here:  
+https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
+>
+
+From **Digilent Adept 2** software, download latest Linux versions of **Runtime** and **Utilities**:  
+https://store.digilentinc.com/all-products/software/
+
+Install both packages:
+
+~~~bash
+sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
+sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
+~~~
+
+If necessary, reboot Linux, or initialize the new udev rules file:
+
+~~~bash
+sudo udevadm control --reload-rules
+~~~
+
+
+### Useful tips
+
+Run Vivado 2019.2 and in menu **Tools > Settings...** set default settings:
+
+* Project: Specify project directory
+* Project: Target Language: VHDL
+
+
+### Tested on operating systems
+
+| **Name** | **Version** | **Result** | **Note** |
+| :-: | :-- | :-: | :-: |
+| Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2020-06-02) | Office |
+
+~~~bash
+# FYI: How to check OS version in Linux
+cat /etc/os-release
+~~~
