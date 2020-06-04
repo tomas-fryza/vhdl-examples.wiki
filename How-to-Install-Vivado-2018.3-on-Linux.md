@@ -27,6 +27,7 @@ or:
 
 ```bash
 /opt/Xilinx
+# (Admin privileges needed)
 ```
 
 To add Board Definition Files follow instructions at:  
