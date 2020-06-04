@@ -14,11 +14,9 @@ The use of basic VHDL language elements such as entity description, architecture
 
 ### Useful online tools
 
-EDA Playground gives engineers immediate hands-on exposure to simulating SystemVerilog, Verilog, VHDL, C++/SystemC, and other HDLs.
-* [EDA Playground](https://www.edaplayground.com/)
+[EDA Playground](https://www.edaplayground.com/) gives engineers immediate hands-on exposure to simulating SystemVerilog, Verilog, VHDL, C++/SystemC, and other HDLs.
 
-CircuitVerse is a free, open-source platform which allows users to construct digital logic circuits online.
-* [CircuitVerse](https://circuitverse.org/simulator)
+[CircuitVerse](https://circuitverse.org/simulator) is a free, open-source platform which allows users to construct digital logic circuits online.
 
 CircuitLab provides online, in-browser tools for schematic capture and circuit simulation. These tools allow students, hobbyists, and professional engineers to design and analyze analog and digital systems before ever building a prototype.
 * [CircuitLab](https://www.circuitlab.com/)
