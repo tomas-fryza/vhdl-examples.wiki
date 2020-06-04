@@ -1,12 +1,12 @@
 Always start each VHDL file with following two lines. The **package** from IEEE **library** allow us to add additional types, operators, functions, etc. to VHDL.
 
 ```vhdl
-library ieee;
-use ieee.std_logic_1164.all;
+library ieee;               -- Standard library
+use ieee.std_logic_1164.all;-- Package for data types and logic operations
 ```
 
 If you need arithmetic operations add following line as well.
 
 ```vhdl
-use ieee.std_logic_unsigned.all;    -- Provides unsigned numerical computation
+use ieee.numeric_std.all;   -- Package for arithmetic operations
 ```
