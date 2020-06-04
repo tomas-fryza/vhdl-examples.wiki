@@ -18,25 +18,24 @@ The use of basic VHDL language elements such as entity description, architecture
 
 [CircuitVerse](https://circuitverse.org/simulator) is a free, open-source platform which allows users to construct digital logic circuits online.
 
-CircuitLab provides online, in-browser tools for schematic capture and circuit simulation. These tools allow students, hobbyists, and professional engineers to design and analyze analog and digital systems before ever building a prototype.
-* [CircuitLab](https://www.circuitlab.com/)
+[CircuitLab](https://www.circuitlab.com/) provides online, in-browser tools for schematic capture and circuit simulation. These tools allow students, hobbyists, and professional engineers to design and analyze analog and digital systems before ever building a prototype.
 
-diagrams.net is open source, online, desktop and container deployable diagramming software.
-* [diagrams.net](https://app.diagrams.net/)
+[diagrams.net](https://app.diagrams.net/) is open source, online, desktop and container deployable diagramming software.
 
-This editor is powered by yFiles for HTML. It provides all of the graph related features like neat visualizations, intuitive graph interaction, powerful layouts and many more.
-* [yEd Live](https://www.yworks.com/products/yed-live)
+[yEd Live](https://www.yworks.com/products/yed-live) editor is powered by yFiles for HTML. It provides all of the graph related features like neat visualizations, intuitive graph interaction, powerful layouts and many more.
 
-WaveDrom draws your Timing Diagram or Waveform from simple textual description.
+[WaveDrom](https://wavedrom.com/) draws your Timing Diagram or Waveform from simple textual description.
 It comes with description language, rendering engine and the editor.
-* [WaveDrom](https://wavedrom.com/)
 
-* [LaTeX equations](https://www.codecogs.com/latex/eqneditor.php)
-* [LaTeX4technics](https://www.latex4technics.com/)
-* [Overleaf](https://www.overleaf.com/)
-* [Matcha](https://www.mathcha.io/)
-* [GitKraken](https://www.gitkraken.com/)
-* [padlet](https://padlet.com/)
+[Overleaf](https://www.overleaf.com/) is an online collaborative writing and publishing tool that makes the whole process of writing, editing and publishing scientific documents much quicker and easier. Overleaf provides the convenience of an easy-to-use LaTeX editor with real-time collaboration and the fully compiled output produced automatically in the background as you type.
 
-### Other tools
+[LaTeX4technics](https://www.latex4technics.com/) is an online LaTeX equation editor.
+
+Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: create, integrate and download.
+
+[Matcha](https://www.mathcha.io/) is an online WYSIWYG (What you see is what you get) mathematics editor, a fast way to write and share mathematics.
+
+[GitKraken](https://www.gitkraken.com/) now offers Git novices and pros a consistent experience across Mac, Windows and Linux. And makes Git operations not only performant and efficient, but understandable, visual, and perhaps even just a little bit...fun!
+
+### Other tools and services
 [JLCPCB](https://jlcpcb.com/) (JiaLiChuang (HongKong) Co., Limited), is the largest PCB prototype enterprise in China and a high-tech manufacturer specializing in quick PCB prototype and small-batch PCB production.
