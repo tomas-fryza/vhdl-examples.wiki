@@ -52,10 +52,10 @@ generic (
     g_LEDS : natural := 4
 );
 port (
-    a_i   : in  std_logic;
-    b_i   : in  std_logic;
-    c_o   : out std_logic;
-    dec_o : out std_logic_vector(g_LEDS-1 downto 0)
+    a_i    : in  std_logic;
+    b_i    : in  std_logic;
+    c_o    : out std_logic;
+    dec_o  : out std_logic_vector(g_LEDS-1 downto 0)
 );
 end entity top_level;
 ```
