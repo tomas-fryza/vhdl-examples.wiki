@@ -4,7 +4,7 @@ If the operation requires generation of intermediate values, these can be descri
 
 ```vhdl
 architecture identifier of entity_name is
-    signal signal_name : data_type := default_value;
+    signal signal_name : data_type;
     other signals...
 begin
     concurrent statements...
@@ -18,14 +18,15 @@ An example of architecture body with two internal signals can is:
 -- Architecture body for top level
 ------------------------------------------------------------------------
 architecture Behavioral of top_level is
-    signal s_p0, s_p1 : std_logic;
+    signal s_product0 : std_logic;
+    signal s_product1 : std_logic;
 begin
     -- Product terms
-    s_p0 <= not(a_i) and not(b_i);
-    s_p1 <= a_i and b_i;
+    s_product0 <= not(a_i) and not(b_i);
+    s_product1 <= a_i and b_i;
 
     -- Sum of two product terms
-    c_o  <= s_p0 or s_p1;
+    c_o  <= s_product0 or s_product1;
 end architecture Behavioral;
 ```
 
