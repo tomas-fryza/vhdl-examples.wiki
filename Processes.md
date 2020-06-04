@@ -20,7 +20,7 @@ end process p_label;
 ------------------------------------------------------------------------
 p_alarm : process (current_time, alarm_time)
 begin
-    if alarm_time = current_time then
+    if (alarm_time = current_time) then
         sound_alarm <= '1';
     else
         sound_alarm <= '0';
@@ -35,10 +35,10 @@ Sequential processes describes sequential logic. A process is **sequential** if 
 -- p_sync_reset:
 -- A sequential process with synchronous reset.
 ------------------------------------------------------------------------
-p_sync_reset : process (clk_i)
+p_sync_reset : process (clk)
 begin
-    if rising_edge(clk_i) then      -- Rising clock edge
-        if srst_i = '1' then
+    if rising_edge(clk) then        -- Rising clock edge
+        if (reset = '1') then
             <synchronous reset statements>
         else
             <normal operation statements>
@@ -52,12 +52,12 @@ end process p_sync_reset;
 -- p_sync_reset_enable:
 -- A sequential process with synchronous reset and clock enable.
 ------------------------------------------------------------------------
-p_sync_reset_enable : process (clk_i)
+p_sync_reset_enable : process (clk)
 begin
-    if rising_edge(clk_i) then      -- Rising clock edge
-        if srst_i = '1' then
+    if rising_edge(clk) then        -- Rising clock edge
+        if (reset = '1') then
             <synchronous reset statements>
-        elsif en_i = '1' then
+        elsif (ce_i = '1') then
             <normal operation statements>
         end if;
     end if;
