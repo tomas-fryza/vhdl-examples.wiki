@@ -49,14 +49,14 @@ https://store.digilentinc.com/all-products/software/
 Install both packages:
 
 ```bash
-sudo dpkg -i ./digilent.adept.runtime_2.19.2-amd64.deb
-sudo dpkg -i ./digilent.adept.utilities_2.2.1-amd64.deb
+$ sudo dpkg -i ./digilent.adept.runtime_2.19.2-amd64.deb
+$ sudo dpkg -i ./digilent.adept.utilities_2.2.1-amd64.deb
 ```
 
 If necessary, reboot Linux, or initialize the new udev rules file:
 
 ```bash
-sudo udevadm control --reload-rules
+$ sudo udevadm control --reload-rules
 ```
 
 
