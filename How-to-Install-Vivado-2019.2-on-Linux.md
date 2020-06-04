@@ -30,7 +30,9 @@ or:
 ~~~
 
 
-To add Board Definition Files follow instructions at:  
-https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
-
 Download and extract Zip file https://github.com/Digilent/vivado-boards/archive/master.zip and copy content of `vivado-boards/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2018.3/data/boards/board_files/`.
+
+> **Note:**
+You can find detailed instructions here:  
+https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
+>
