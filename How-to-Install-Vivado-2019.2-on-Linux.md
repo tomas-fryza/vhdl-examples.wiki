@@ -68,8 +68,8 @@ https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
 
 Run Vivado 2019.2 and in menu **Tools > Settings...** set default settings:
 
-* Project: Specify project directory
-* Project: Target Language: VHDL
+* Project > Specify project directory
+* Project > Target Language: VHDL
 
 
 ### Tested on operating systems
