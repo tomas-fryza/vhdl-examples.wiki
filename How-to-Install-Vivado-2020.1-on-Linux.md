@@ -28,22 +28,18 @@ $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 * Customize your installation be selecting **Vivado Design Suite**, **7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
 * Select the installation directory, such as: `/home/your_login/bin/Xilinx` or `/opt/Xilinx` (Admin privileges needed).
 
-**Step 4:** After a successful installation, you can delete the contents of the `/home/your_login/bin/Xilinx/Downloads/Vivado_2020.1/` directory where the installation files were downloaded. These files are no more needed.
-
-
-
-
-
-
 
 ### Add board definition files
 
-Download and extract Zip file https://github.com/Digilent/vivado-boards/archive/master.zip and copy content of `vivado-boards/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2018.3/data/boards/board_files/`.
+[Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
 
 > **Note:**
 You can find detailed instructions here:  
 https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
 >
+
+
+
 
 
 ### Install Linux cable driver
