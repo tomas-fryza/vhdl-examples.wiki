@@ -28,24 +28,20 @@ $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 * Customize your installation be selecting **Vivado Design Suite**, **7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
 * Select the installation directory, such as: `/home/your_login/bin/Xilinx` or `/opt/Xilinx` (Admin privileges needed).
 
+**Step 4:** Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
 
-### Add board definition files
+~~~bash
+source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh
+~~~
 
-[Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
+**Step 5:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
 
 > **Note:**
 You can find detailed instructions here:  
 https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
 >
 
-
-
-
-
-### Install Linux cable driver
-
-From **Digilent Adept 2** software, download latest Linux versions of **Runtime** and **Utilities**:  
-https://store.digilentinc.com/all-products/software/
+**Step 6:** Install Linux cable driver. From **Digilent Adept 2** software, download latest Linux versions of **Runtime** and **Utilities**: https://store.digilentinc.com/all-products/software/
 
 Install both packages:
 
@@ -67,7 +63,12 @@ https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
 
 
 ### Running Vivado
-TBD
+
+Run Vivado using terminal emulator.
+
+~~~bash
+$ vivado
+~~~
 
 
 ### Un-install
