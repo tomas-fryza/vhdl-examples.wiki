@@ -4,7 +4,7 @@
 Officially, only the following Linux versions are supported: xxx, xxx.
 >
 
-**Step 1:** Download [Xilinx Unified Installer 2020.1](https://www.xilinx.com/support/download.html): Linux Self Extracting Web Installer (BIN - 116.89 MB). You will need a free Xilinx account to do so.
+**Step 1:** Download Xilinx Unified Installer 2020.1: [Linux Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (BIN - 116.89 MB). You will need a free Xilinx account to do so.
 
 **Step 2:** Go to download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
