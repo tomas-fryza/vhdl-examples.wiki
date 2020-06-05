@@ -11,7 +11,7 @@ $ md5sum Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 
 ~~~bash
 $ chmod +x ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
-$ sh ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+$ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 ~~~
 
 Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer), select **Download and Install Now**, accept all license agreements, select **Vivado** product to install, and **Vivado HL WebPACK** edition. Customize your installation be selecting "Vivado Design Suite", "7 Series" devices, and let "Enable WebTalk for Vivado..." checked.
