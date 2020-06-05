@@ -25,19 +25,8 @@ $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 * accept all license agreements,
 * select **Vivado** product to install,
 * and **Vivado HL WebPACK** edition.
-* Customize your installation be selecting "Vivado Design Suite", "7 Series" devices, and let "Enable WebTalk for Vivado..." checked.
-* Select the installation directory, such as:
-
-~~~bash
-/home/your_login/bin/Xilinx
-~~~
-
-or:
-
-~~~bash
-/opt/Xilinx
-# (Admin privileges needed)
-~~~
+* Customize your installation be selecting **Vivado Design Suite**, **7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
+* Select the installation directory, such as: ~~~/home/your_login/bin/Xilinx~~~ or ~~~/opt/Xilinx~~~ (Admin privileges needed).
 
 **Step 4:** After a successful installation, you can delete the contents of the `/home/your_login/bin/Xilinx/Downloads/Vivado_2020.1/` directory where the installation files were downloaded. These files are no more needed.
 
