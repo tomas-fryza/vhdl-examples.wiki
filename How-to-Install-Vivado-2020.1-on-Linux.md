@@ -1,13 +1,13 @@
-Download the Xilinx Unified Installer 2020.1: Linux Self Extracting Web Installer (BIN - 116.89 MB) from webpage https://www.xilinx.com/support/download.html You will need a free Xilinx account to do so.
+**Step 1:** Download [Xilinx Unified Installer 2020.1](https://www.xilinx.com/support/download.html): Linux Self Extracting Web Installer (BIN - 116.89 MB). You will need a free Xilinx account to do so.
 
-In the terminal, check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
+**Step 2:** Go to download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
 ~~~bash
 $ md5sum Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 # (Correct MD5 SUM Value: 1f21c8a5858b947c003f741826b5bce5)
 ~~~
 
-Add execution permissions and run the installer.
+**Step 3:** Add execution permissions and run the installer.
 
 ~~~bash
 $ chmod +x ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
@@ -29,7 +29,7 @@ or:
 # (Admin privileges needed)
 ~~~
 
-After a successful installation, you can delete the contents of the `/home/your_login/bin/Xilinx/Downloads/Vivado_2020.1/` directory where the installation files were downloaded. These files are no more needed.
+**Step 4:** After a successful installation, you can delete the contents of the `/home/your_login/bin/Xilinx/Downloads/Vivado_2020.1/` directory where the installation files were downloaded. These files are no more needed.
 
 
 
