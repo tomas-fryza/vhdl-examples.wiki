@@ -1,3 +1,9 @@
+> **Note:**
+Oficialy, only the following Linux versions are supported:
+* xxx
+* xxx
+>
+
 **Step 1:** Download [Xilinx Unified Installer 2020.1](https://www.xilinx.com/support/download.html): Linux Self Extracting Web Installer (BIN - 116.89 MB). You will need a free Xilinx account to do so.
 
 **Step 2:** Go to download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
@@ -14,9 +20,13 @@ $ chmod +x ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 ~~~
 
-Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer), select **Download and Install Now**, accept all license agreements, select **Vivado** product to install, and **Vivado HL WebPACK** edition. Customize your installation be selecting "Vivado Design Suite", "7 Series" devices, and let "Enable WebTalk for Vivado..." checked.
-
-Select installation directory, such as:
+* use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer),
+* select **Download and Install Now**,
+* accept all license agreements,
+* select **Vivado** product to install,
+* and **Vivado HL WebPACK** edition.
+* Customize your installation be selecting "Vivado Design Suite", "7 Series" devices, and let "Enable WebTalk for Vivado..." checked.
+* Select the installation directory, such as:
 
 ~~~bash
 /home/your_login/bin/Xilinx
