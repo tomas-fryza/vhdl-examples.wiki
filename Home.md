@@ -1,8 +1,10 @@
 Welcome to the Digital electronics 1 wiki!
 
+
 ### VHDL
 
 The use of basic VHDL language elements such as entity description, architecture body, processes, structural description, etc. are [listed here](https://github.com/tomas-fryza/Digital-electronics-1/wiki/VHDL).
+
 
 ### VHDL links and tutorials
 
@@ -11,6 +13,7 @@ The use of basic VHDL language elements such as entity description, architecture
 * [FPGA Design using VHDL Lectures](https://www.youtube.com/playlist?list=PLZv8x7uxq5XY-IQfQFb6mC6OXzz0h8ceF)
 * [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
 * [Digital Logic & Programming](https://www.youtube.com/channel/UCX8ypyfIamGezvoVK0TFXqw)
+
 
 ### Useful online tools
 
@@ -37,5 +40,11 @@ Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: cr
 
 [GitKraken](https://www.gitkraken.com/) now offers Git novices and pros a consistent experience across Mac, Windows and Linux. And makes Git operations not only performant and efficient, but understandable, visual, and perhaps even just a little bit...fun!
 
+
 ### Other tools and services
+
+[Teros HDL](https://www.terostech.com/) is an open-source IDE for FPGA.
+
+[Sigasi Studio](https://www.sigasi.com/) guides you through complex code designs. With instant feedback on errors and auto-completion suggestions. Reducing development time and helping you and your team write better VHDL, Verilog and SystemVerilog code.
+
 [JLCPCB](https://jlcpcb.com/) (JiaLiChuang (HongKong) Co., Limited), is the largest PCB prototype enterprise in China and a high-tech manufacturer specializing in quick PCB prototype and small-batch PCB production.
