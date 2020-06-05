@@ -12,7 +12,7 @@
 * Testbenches, TBD
 
 Vivado
-* [Install 2019.2 on Linux](How-to-Install-Vivado-2019.2-on-Linux)
+* [Install 2020.1 on Linux](How-to-Install-Vivado-2020.1-on-Linux)
 * [Install 2018.3 on Linux](How-to-Install-Vivado-2018.3-on-Linux)
 
 ISE 14.7
