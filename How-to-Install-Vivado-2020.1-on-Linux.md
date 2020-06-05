@@ -71,7 +71,18 @@ TBD
 
 
 ### Un-install
-TBD
+
+**Step 1:** Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2020.1/` in un-installation mode.
+
+~~~bash
+$ ./xsetup -Uninstall
+~~~
+
+**Step 2:** Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
+
+~~~bash
+$ sudo apt-get autoremove
+~~~
 
 
 ### Tested on operating systems
