@@ -29,7 +29,7 @@ or:
 # (Admin privileges needed)
 ~~~
 
-After a successful installation, you can delete the contents of the ~/home/your_login/bin/Xilinx/Downloads/Vivado_2020.1/~ directory where the installation files were downloaded. These files are no more needed.
+After a successful installation, you can delete the contents of the `/home/your_login/bin/Xilinx/Downloads/Vivado_2020.1/` directory where the installation files were downloaded. These files are no more needed.
 
 
 
