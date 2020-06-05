@@ -1,20 +1,20 @@
-Download the Vivado Design Suite - HLx Editions - 2019.2: Xilinx Unified Installer 2019.2: Linux Self Extracting Web Installer (BIN - 115.4 MB) https://www.xilinx.com/support/download.html
+Download the Xilinx Unified Installer 2020.1: Linux Self Extracting Web Installer (BIN - 116.89 MB) from webpage https://www.xilinx.com/support/download.html You will need a free Xilinx account to do so.
 
-Verify the MD5 checksum:
-
-~~~bash
-$ md5sum Xilinx_Unified_2019.2_1106_2127_Lin64.bin
-# (MD5 SUM Value: b8d415a14a84241bdbae1f6a8a6e9a11)
-~~~
-
-Add execution permissions and start the installation:
+In the terminal, check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
 ~~~bash
-$ chmod +x ./Xilinx_Unified_2019.2_1106_2127_Lin64.bin
-$ sh ./Xilinx_Unified_2019.2_1106_2127_Lin64.bin
+$ md5sum Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+# (Correct MD5 SUM Value: 1f21c8a5858b947c003f741826b5bce5)
 ~~~
 
-Use your Xilinx.com "User ID" and "password" for authentication, select **Download and Install Now**, accept all license agreements, select **Vivado** product to install, and **Vivado HL WebPACK** edition. Note, "Download Full Image" would download entire installer of size of 19 GB! Customize your installation be selecting "Vivado Design Suite" and "7 Series".
+Add execution permissions and run the installer.
+
+~~~bash
+$ chmod +x ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+$ sh ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+~~~
+
+Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer), select **Download and Install Now**, accept all license agreements, select **Vivado** product to install, and **Vivado HL WebPACK** edition. Customize your installation be selecting "Vivado Design Suite", "7 Series" devices, and let "Enable WebTalk for Vivado..." checked.
 
 Select installation directory, such as:
 
@@ -28,6 +28,13 @@ or:
 /opt/Xilinx
 # (Admin privileges needed)
 ~~~
+
+After a successful installation, you can delete the contents of the ~/home/your_login/bin/Xilinx/Downloads/Vivado_2020.1/~ directory where the installation files were downloaded. These files are no more needed.
+
+
+
+
+
 
 
 ### Add board definition files
@@ -76,7 +83,7 @@ Run Vivado 2019.2 and in menu **Tools > Settings...** set default settings:
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2020-06-02) | Office |
+| Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2020-06-05) | Office |
 
 ~~~bash
 # FYI: How to check OS version in Linux
