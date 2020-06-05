@@ -1,5 +1,7 @@
+### Installation
+
 > **Note:**
-Oficially, only the following Linux versions are supported: xxx, xxx.
+Officially, only the following Linux versions are supported: xxx, xxx.
 >
 
 **Step 1:** Download [Xilinx Unified Installer 2020.1](https://www.xilinx.com/support/download.html): Linux Self Extracting Web Installer (BIN - 116.89 MB). You will need a free Xilinx account to do so.
@@ -68,12 +70,12 @@ https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
 >
 
 
-### Useful tips
+### Running Vivado
+TBD
 
-Run Vivado 2019.2 and in menu **Tools > Settings...** set default settings:
 
-* Project > Specify project directory
-* Project > Target Language: VHDL
+### Un-install
+TBD
 
 
 ### Tested on operating systems
