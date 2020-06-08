@@ -34,6 +34,12 @@ $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh
 ~~~
 
+Reload the shell script by
+
+~~~bash
+source ~/.bashrc
+~~~
+
 **Step 5:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
 
 > **Note:**
