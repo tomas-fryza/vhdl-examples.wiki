@@ -91,6 +91,8 @@ $ ./xsetup -Uninstall
 $ sudo apt-get autoremove
 ~~~
 
+**Step 3:** Remove line `source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
+
 
 ### Tested on operating systems
 
