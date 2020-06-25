@@ -4,19 +4,25 @@
 Officially, only the following operating systems are supported: Red Hat Enterprise Linux 7.4-7.7 and 8.1. CentOS Linux 7.4-7.7 and 8.1. Ubuntu Linux 16.04.5, 16.04.6, 18.04.2, 18.04.3, and 18.04.4 LTS. Amazon Linux 2 AL2 LTS. SUSE Enterprise Linux 12.4.
 >
 
-**Step 1:** Download Xilinx Unified Installer 2020.1: [Linux Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (BIN - 116.89 MB). You will need a free Xilinx account to do so.
+**Step 1:** Download Xilinx Unified Installer 2020.1: [Linux Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (BIN - 116.89 MB). You will need a Xilinx account to do so.
 
-**Step 2:** Go to download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
+**Step 2:** Go to Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
 ~~~bash
 $ md5sum Xilinx_Unified_2020.1_0602_1208_Lin64.bin
-# (Correct MD5 SUM Value: 1f21c8a5858b947c003f741826b5bce5)
+# Correct MD5 SUM Value is 1f21c8a5858b947c003f741826b5bce5
 ~~~
 
-**Step 3:** Add execution permissions and run the installer.
+**Step 3:** Add execution permissions
 
 ~~~bash
 $ chmod +x ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+$ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+~~~
+
+and run the installer.
+
+~~~bash
 $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 ~~~
 
@@ -31,13 +37,13 @@ $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 **Step 4:** Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
 
 ~~~bash
-source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh
+$ source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh
 ~~~
 
 Reload the shell script by
 
 ~~~bash
-source ~/.bashrc
+$ source ~/.bashrc
 ~~~
 
 **Step 5:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
