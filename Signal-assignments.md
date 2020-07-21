@@ -40,10 +40,10 @@ Assignment `Case`-`When`:
 p_label : process (a)
 begin
     case a is
-    when '0' =>
-        q <= '0';
-    when others =>
-        q <= '1';
+        when '0' =>
+            q <= '0';
+        when others =>
+            q <= '1';
     end case;
 end process p_label;
 ```
