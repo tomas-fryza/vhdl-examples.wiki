@@ -7,8 +7,8 @@ A digital system is often composed of several smaller blocks. VHDL provides a me
         <other generics>...    
     )
     port map (
-        <component_signal> => <actual_signal>,
-        <component_signal> => <actual_signal>,
+        <entity_signal> => <actual_signal>,
+        <entity_signal> => <actual_signal>,
         <other signals>...
     );
 ```
