@@ -1,4 +1,4 @@
-A digital system is often composed of several smaller blocks. VHDL provides a mechanism how to build a larger system from simpler or predesigned components. It is called a **component instantiation**. The syntax is
+A digital system is often composed of several smaller blocks. VHDL provides a mechanism how to build a larger system from simpler or predesigned components. It is called an **instantiation**. The syntax of direct instantiation is
 
 ```vhdl
 <unit_label> : entity <lib_name>.<entity_name>(<arch_name>)
