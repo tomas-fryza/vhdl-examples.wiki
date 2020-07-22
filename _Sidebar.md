@@ -6,7 +6,7 @@
 * [Entity](Entity)
 * [Architecture](Architecture)
 * [Processes](Processes)
-* [Structural description](Structural-description)
+* [Direct instantiation](Direct-instantiation)
 * [Signal assignments](Signal-assignments)
 * [Logic operators](Logic-operators)
 * [Testbenches](Testbenches)
