@@ -1,6 +1,6 @@
 [Home](https://github.com/tomas-fryza/Digital-electronics-1/wiki)
 
-[VHDL](https://github.com/tomas-fryza/Digital-electronics-1/wiki/VHDL)
+VHDL
 * [Library](Library)
 * [Data types](Data-types)
 * [Entity](Entity)
