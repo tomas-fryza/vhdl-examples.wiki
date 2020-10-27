@@ -1,5 +1,7 @@
 [Home](https://github.com/tomas-fryza/Digital-electronics-1/wiki)
 
+[Git useful commands](Git-useful-commands)
+
 VHDL
 * [Library](Library)
 * [Data types](Data-types)
