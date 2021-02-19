@@ -1,0 +1,36 @@
+### Installation
+
+**Step 1:** Download Xilinx Unified Installer 2020.2: [Windows Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (EXE - 248.44 MB). You will need a Xilinx account to do so.
+
+**Step 2:** Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again. Open a command prompt, use Windows 10 built in utility, and enter the following:
+
+~~~bash
+CertUtil -hashfile <path to file> MD5
+# Correct MD5 SUM Value is 102bb67c6806a6667dc7176be7997475
+~~~
+
+**Step 3:** Run the installer.
+
+* use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer),
+* select **Download and Install Now**,
+* accept all license agreements,
+* select **Vivado** product to install,
+* and **Vivado HL WebPACK** edition.
+* Customize your installation be selecting **Vivado Design Suite**, **7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
+* Select the installation directory, such as: `/home/your_login/bin/Xilinx` or `/opt/Xilinx` (Admin privileges needed).
+
+
+...
+
+
+### Running Vivado
+...
+
+### Un-install
+...
+
+### Tested on operating systems
+
+| **Name** | **Version** | **Result** | **Note** |
+| :-: | :-- | :-: | :-: |
+| Windows | Windows 10 | ? (2021-02-19) | Lab SC 6.61 |
