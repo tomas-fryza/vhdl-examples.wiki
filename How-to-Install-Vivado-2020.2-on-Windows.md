@@ -23,18 +23,16 @@ CertUtil -hashfile <path to file> MD5
 * Accept all license agreements.
 * Select the installation directory, such as: `C:\APPZ` (Admin privileges needed).
 
+**Step 4:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.2/data/boards/board_files/`.
 
-...
+> **Note:**
+You can find detailed instructions here:  
+https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
+>
 
-
-### Running Vivado
-...
-
-### Un-install
-...
 
 ### Tested on operating systems
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Windows | Windows 10 | ? (2021-02-19) | Lab SC 6.61 |
+| Windows | Windows 10 | OK (2021-02-19) | Lab SC 6.61 |
