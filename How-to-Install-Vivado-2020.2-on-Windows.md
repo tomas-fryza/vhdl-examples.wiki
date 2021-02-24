@@ -4,11 +4,11 @@
 Officially, only the following operating systems are supported: Windows 10 Professional and Enterprise versions 1809, 1903, 1909 and 2004: 64-bit.
 >
 
-**Step 1: Download Xilinx Vivado**
+#### Step 1: Download Xilinx Vivado
 
 Download Xilinx Unified Installer 2020.2: [Windows Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (EXE - 248.44 MB). You will need a Xilinx account to do so.
 
-**Step 2 (optional): Check MD5**
+#### Step 2 (optional): Check MD5
 
 Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again. Open a command prompt, use Windows 10 built in utility, and enter the following:
 
