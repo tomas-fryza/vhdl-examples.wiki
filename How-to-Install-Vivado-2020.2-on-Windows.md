@@ -5,9 +5,11 @@ Officially, only the following operating systems are supported: Windows 10 Profe
 >
 
 **Step 1: Download Xilinx Vivado**
+
 Download Xilinx Unified Installer 2020.2: [Windows Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (EXE - 248.44 MB). You will need a Xilinx account to do so.
 
 **Step 2 (optional): Check MD5**
+
 Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again. Open a command prompt, use Windows 10 built in utility, and enter the following:
 
 ~~~bash
@@ -29,6 +31,7 @@ Download size is about 13 GB and final disk usage is about 30 GB.
 >
 
 **Step 4: Add Nexys A7-50T definition**
+
 Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
 
 > **Note:**
