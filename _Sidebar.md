@@ -2,7 +2,7 @@
 
 [Git useful commands](Git-useful-commands)
 
-[Export MD to PDF](Export-MD-to-PDF)
+[Export README to PDF](Export-README-to-PDF)
 
 VHDL
 * [Library](Library)
