@@ -1,10 +1,10 @@
 ### Installation
 
+**Step 1:** Download Xilinx Unified Installer 2020.1: [Linux Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (BIN - 116.89 MB). You will need a Xilinx account to do so.
+
 > **Note:**
 Officially, only the following operating systems are supported: Red Hat Enterprise Linux 7.4-7.7 and 8.1. CentOS Linux 7.4-7.7 and 8.1. Ubuntu Linux 16.04.5, 16.04.6, 18.04.2, 18.04.3, and 18.04.4 LTS. Amazon Linux 2 AL2 LTS. SUSE Enterprise Linux 12.4.
 >
-
-**Step 1:** Download Xilinx Unified Installer 2020.1: [Linux Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (BIN - 116.89 MB). You will need a Xilinx account to do so.
 
 **Step 2:** Go to Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
