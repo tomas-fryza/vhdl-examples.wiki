@@ -1,4 +1,4 @@
-There are a few simple ways to export a Markdown (.md) formatted file to PDF.
+There are a few simple ways to export a formatted README file to PDF.
 
 1. Export GitHub webpage to PDF by built-in **Microsoft Print to PDF** printer. Hit **Ctrl+P** on your keyboard or click on menu **File > Print**. If this option is missing, follow the [manual](https://www.isumsoft.com/windows-10/enable-microsoft-print-to-pdf-option-in-windows-10.html) how to enable and activate Microsoft print to PDF on Windows 10.
 
