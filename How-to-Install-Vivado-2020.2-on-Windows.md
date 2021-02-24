@@ -19,9 +19,13 @@ CertUtil -hashfile <path to file> MD5
 * select **Download and Install Now**,
 * select **Vivado** product to install,
 * and **Vivado HL WebPACK** edition.
-* Customize your installation be selecting **Vivado Design Suite**, **7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
+* Customize your installation be selecting only **Design Tools > Vivado Design Suite**, **Devices > Production Devices > 7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
 * Accept all license agreements.
-* Select the installation directory, such as: `C:\APPZ` (Admin privileges needed).
+* Select the installation directory, such as: `C:\APPZ\Xilinx` (Admin privileges needed).
+
+> **Note:**
+Download size is about 13 GB and final disk usage is about 30 GB.
+>
 
 **Step 4:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.2/data/boards/board_files/`.
 
