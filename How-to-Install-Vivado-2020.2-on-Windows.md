@@ -17,7 +17,7 @@ CertUtil -hashfile <path to file> MD5
 # Correct MD5 SUM Value is 102bb67c6806a6667dc7176be7997475
 ~~~
 
-**Step 3: Run installer**
+#### Step 3: Run installer
 
 * Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
 * Select **Download and Install Now**.
@@ -30,7 +30,7 @@ CertUtil -hashfile <path to file> MD5
 Download size is about 13 GB and final disk usage is about 30 GB.
 >
 
-**Step 4: Add Nexys A7-50T definition**
+#### Step 4: Add Nexys A7-50T definition
 
 Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
 
