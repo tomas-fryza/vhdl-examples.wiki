@@ -15,7 +15,7 @@ CertUtil -hashfile <path to file> MD5
 
 **Step 3:** Run the installer.
 
-* use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer),
+* Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer),
 * select **Download and Install Now**,
 * select **Vivado** product to install,
 * and **Vivado HL WebPACK** edition.
