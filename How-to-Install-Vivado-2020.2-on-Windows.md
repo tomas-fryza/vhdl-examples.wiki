@@ -15,10 +15,9 @@ CertUtil -hashfile <path to file> MD5
 
 **Step 3:** Run the installer.
 
-* Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer),
-* select **Download and Install Now**,
-* select **Vivado** product to install,
-* and **Vivado HL WebPACK** edition.
+* Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
+* Select **Download and Install Now**.
+* Select **Vivado** product to install and **Vivado HL WebPACK** edition.
 * Customize your installation be selecting only **Design Tools > Vivado Design Suite**, **Devices > Production Devices > 7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
 * Accept all license agreements.
 * Select the installation directory, such as: `C:\APPZ\Xilinx` (Admin privileges needed).
