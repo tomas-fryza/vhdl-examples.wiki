@@ -1,6 +1,6 @@
 [Home](https://github.com/tomas-fryza/Digital-electronics-1/wiki)
 
-[Git useful commands](Git-useful-commands)
+[Useful Git commands](Useful-Git-commands)
 
 [Export README to PDF](Export-README-to-PDF)
 
