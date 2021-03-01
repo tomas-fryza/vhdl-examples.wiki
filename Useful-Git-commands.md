@@ -12,5 +12,7 @@ Some useful commands for git that are good to remember.
 | `push`   | `git push` | Push changes to remote repository |
 | `fetch`  | `git fetch` | Downloads new data from a remote repository to local repository but doesn't integrate into working files |
 | `merge`  | `git merge` | Approves merge changes with local repository |
+| `log`    | `git log --summary` | View detailed changes |
+|          | `git log --oneline` | View changes (briefly) |
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
