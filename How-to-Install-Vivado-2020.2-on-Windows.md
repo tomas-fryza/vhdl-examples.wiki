@@ -40,6 +40,24 @@ https://reference.digilentinc.com/reference/software/vivado/board-files?redirect
 >
 
 
+### Known issues and recommendations
+
+1. Never use accented symbols, including spaces in the program path and project folder. Only letters of the English alphabet, numbers, underscores, (dash) are safe.
+
+~~~bash
+D:\Documents\Vivado    # GOOD
+D:\Císař Rudolf Druhý  # BAD
+~~~
+
+2. Add exception to your Antivirus software for Vivado install folder and project folder (see [1](https://forum.avast.com/index.php?topic=231821.0), [2](https://forums.xilinx.com/t5/Design-Entry/Vivado-2018-3-simulation-won-t-run-with-AntiVirus-turned-on/td-p/938151) for details).
+
+3. Add rights for operating system users.
+
+4. List of known issues and solutions can be found on [Xilinx webpage](https://www.xilinx.com/support/answers/75186.html).
+
+5. Switch to the Linux operating system (or to a virtualized form such as [VirtualBox](https://www.virtualbox.org/)) and install the [Linux-based](https://github.com/tomas-fryza/Digital-electronics-1/wiki/How-to-Install-Vivado-2020.1-on-Linux) version of Vivado:)
+
+
 ### Tested on operating systems
 
 | **Name** | **Version** | **Result** | **Note** |
