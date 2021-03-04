@@ -46,7 +46,7 @@ https://reference.digilentinc.com/reference/software/vivado/board-files?redirect
 
 ~~~bash
 D:\Documents\Vivado      # GOOD
-D:\Císař Rudolf Druhý !  # BAD
+D:\Císař Rudolf Druhý ?  # BAD
 ~~~
 
 2. Add exception to your Antivirus software for Vivado install folder and project folder (see [1](https://forum.avast.com/index.php?topic=231821.0), [2](https://forums.xilinx.com/t5/Design-Entry/Vivado-2018-3-simulation-won-t-run-with-AntiVirus-turned-on/td-p/938151) for details).
