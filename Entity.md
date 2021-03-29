@@ -1,3 +1,5 @@
+![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
+
 The description of a module in a digital system can be divided into two views: the external view and the internal view. In VHDL, an **entity declaration** describes the external interface, including the number and types of inputs and outputs. The syntax rules for simplified description of entity declaration are:
 
 ```vhdl
