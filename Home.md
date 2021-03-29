@@ -1,5 +1,6 @@
 Welcome to the Digital electronics 1 wiki!
 
+![Logo](logolink_eng.jpg)
 
 ### VHDL links and tutorials
 
