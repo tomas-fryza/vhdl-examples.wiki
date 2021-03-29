@@ -1,5 +1,3 @@
-![Logo](logolink_eng.jpg)
-
 Two most common **data types** defined in the `std_logic_1164` package are:
 
 ```vhdl
