@@ -1,5 +1,3 @@
-![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
-
 A digital system is often composed of several smaller blocks. VHDL provides a mechanism how to build a larger system from simpler or predesigned components. It is called an **instantiation**. The syntax of direct instantiation is
 
 ```vhdl
