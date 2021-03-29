@@ -1,3 +1,5 @@
+![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
+
 ### Outside process
 
 The following two assignments can only be written outside a process. Assignment `With`-`Select` is so called **selected signal assignment**:
