@@ -1,7 +1,5 @@
 ![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
 
-
-
 ### Installation
 
 #### Step 1: Download Xilinx Vivado
