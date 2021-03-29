@@ -1,3 +1,5 @@
+![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
+
 Combinational process is another way to describe combinational logic. A process is **combinational** if it does not infer any registers:
 
 ```vhdl
