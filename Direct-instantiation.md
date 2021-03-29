@@ -21,7 +21,7 @@ Let 1-of-4 decoder entity is defined in `one_of_four.vhd` source file as follows
 
 ```vhdl
 entity one_of_four is
-    port (
+    port(
         a_i : in  std_logic_vector (2-1 downto 0);
         y_o : out std_logic_vector (4-1 downto 0)
     );
@@ -33,7 +33,7 @@ Then the instance (sub-block) of such an entity could be used in `top.vhd` file 
 ```vhdl
 -- Sub-block of one_of_four entity
 ONE_OF_FOUR : entity work.one_of_four
-    port map (
+    port map(
         a_i => s_hex(3 downto 2),
         y_o => disp_dig_o
     );
@@ -47,10 +47,10 @@ The entity definition could also contain a generic. The instance (sub-block) exa
 --------------------------------------------------------------------
 -- Sub-block of binary_cnt entity
 BIN_CNT_0 : entity work.binary_cnt
-    generic map (
+    generic map(
         g_NBIT => 4
     )
-    port map (
+    port map(
         clk    => CLK100MHZ,
         reset  => BTN0,   -- Synchronous reset
         en_i   => s_en,   -- Enable
