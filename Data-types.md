@@ -1,3 +1,5 @@
+![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
+
 Two most common **data types** defined in the `std_logic_1164` package are:
 
 ```vhdl
