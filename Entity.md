@@ -1,10 +1,8 @@
-![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
-
 The description of a module in a digital system can be divided into two views: the external view and the internal view. In VHDL, an **entity declaration** describes the external interface, including the number and types of inputs and outputs. The syntax rules for simplified description of entity declaration are:
 
 ```vhdl
 entity identifier is
-    port (
+    port(
         port_name : mode data_type;
         other ports...
     );
@@ -18,7 +16,7 @@ The `mode` term can be `in` or `out`, which indicates that the corresponding sig
 -- Entity declaration for adder
 ------------------------------------------------------------------------
 entity adder is
-    port (
+    port(
         a_i   : in  std_logic;
         b_i   : in  std_logic;
         sum_o : out std_logic
@@ -32,11 +30,11 @@ The syntax rules for complex description of entity declaration are:
 
 ```vhdl
 entity identifier is
-    generic (
+    generic(
         generic_name : data_type := default_value;
         other generics...    
     );
-    port (
+    port(
         port_name : mode data_type;
         other ports...
     );
@@ -50,10 +48,10 @@ An example of more complex entity declaration is:
 -- Entity declaration for top level
 ------------------------------------------------------------------------
 entity top_level is
-    generic (
+    generic(
         g_LEDS : natural := 4
     );
-    port (
+    port(
         a_i    : in  std_logic;
         b_i    : in  std_logic;
         c_o    : out std_logic;
