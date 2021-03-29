@@ -1,6 +1,8 @@
 Welcome to the Digital electronics 1 wiki!
 
-![Logo](logolink_eng.jpg)
+![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
+
+
 
 ### VHDL links and tutorials
 
