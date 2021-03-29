@@ -1,5 +1,3 @@
-Welcome to the Digital electronics 1 wiki!
-
 ![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
 
 
