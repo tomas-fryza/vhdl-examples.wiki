@@ -1,5 +1,3 @@
-![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
-
 Combinational process is another way to describe combinational logic. A process is **combinational** if it does not infer any registers:
 
 ```vhdl
@@ -7,7 +5,7 @@ Combinational process is another way to describe combinational logic. A process 
 -- p_label:
 -- A description of the process and what it accomplishes goes here.
 ------------------------------------------------------------------------
-p_label : process (<sensitivity list>)
+p_label : process(<sensitivity list>)
 begin
     <statements>
 end process p_label;
@@ -20,7 +18,7 @@ end process p_label;
 -- p_alarm:
 -- A combinational process of alarm clock.
 ------------------------------------------------------------------------
-p_alarm : process (current_time, alarm_time)
+p_alarm : process(current_time, alarm_time)
 begin
     if (alarm_time = current_time) then
         sound_alarm <= '1';
@@ -37,7 +35,7 @@ Sequential processes describes sequential logic. A process is **sequential** if 
 -- p_sync_reset:
 -- A sequential process with synchronous reset.
 ------------------------------------------------------------------------
-p_sync_reset : process (clk)
+p_sync_reset : process(clk)
 begin
     if rising_edge(clk) then        -- Rising clock edge
         if (reset = '1') then
@@ -54,7 +52,7 @@ end process p_sync_reset;
 -- p_sync_reset_enable:
 -- A sequential process with synchronous reset and clock enable.
 ------------------------------------------------------------------------
-p_sync_reset_enable : process (clk)
+p_sync_reset_enable : process(clk)
 begin
     if rising_edge(clk) then        -- Rising clock edge
         if (reset = '1') then
