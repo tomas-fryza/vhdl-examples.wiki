@@ -1,5 +1,3 @@
-![Logo](https://github.com/tomas-fryza/Digital-electronics-1/blob/master/logolink_eng.jpg)
-
 ### Installation
 
 **Step 1:** Download Xilinx Unified Installer 2020.1: [Linux Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (BIN - 116.89 MB). You will need a Xilinx account to do so.
