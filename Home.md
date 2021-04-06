@@ -1,5 +1,6 @@
+<!--
 ![Logo](logolink_eng.jpg)
-
+-->
 
 
 ### VHDL links and tutorials
