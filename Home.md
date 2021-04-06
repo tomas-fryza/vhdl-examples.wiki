@@ -16,6 +16,8 @@
 
 [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
 
+[How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering)
+
 
 ### Useful online tools
 
