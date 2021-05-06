@@ -32,8 +32,9 @@
 
 [yEd Live](https://www.yworks.com/products/yed-live) editor is powered by yFiles for HTML. It provides all of the graph related features like neat visualizations, intuitive graph interaction, powerful layouts and many more.
 
-[WaveDrom](https://wavedrom.com/) draws your Timing Diagram or Waveform from simple textual description.
-It comes with description language, rendering engine and the editor.
+[WaveDrom](https://wavedrom.com/) draws your Timing Diagram or Waveform from simple textual description. It comes with description language, rendering engine and the editor.
+
+[OSHWLab](https://oshwlab.com/) is the open source hardware platform based on EasyEDA. The purpose is to increase the learning and communication of hardware engineers and build a complete and systematic open source hardware platform.
 
 [Overleaf](https://www.overleaf.com/) is an online collaborative writing and publishing tool that makes the whole process of writing, editing and publishing scientific documents much quicker and easier. Overleaf provides the convenience of an easy-to-use LaTeX editor with real-time collaboration and the fully compiled output produced automatically in the background as you type.
 
