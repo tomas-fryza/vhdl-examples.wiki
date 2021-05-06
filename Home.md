@@ -5,7 +5,7 @@
 </p>
 
 
-### VHDL links and tutorials
+## VHDL links and tutorials
 
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
 * [LBEbooks tutorials](https://www.youtube.com/user/LBEbooks/)
@@ -14,25 +14,25 @@
 * [Digital Logic & Programming](https://www.youtube.com/channel/UCX8ypyfIamGezvoVK0TFXqw)
 
 
-### Other tutorials
+## Other tutorials
 
 * [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
 * [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering)
 
 
-### Useful online tools
+## Useful online tools
 
-## VHDL simulators
+### VHDL simulators
 
 [EDA Playground](https://www.edaplayground.com/) gives engineers immediate hands-on exposure to simulating SystemVerilog, Verilog, VHDL, C++/SystemC, and other HDLs.
 
-## Digital circuit simulators
+### Digital circuit simulators
 
 [CircuitVerse](https://circuitverse.org/simulator) is a free, open-source platform which allows users to construct digital logic circuits online.
 
 [CircuitLab](https://www.circuitlab.com/) provides online, in-browser tools for schematic capture and circuit simulation. These tools allow students, hobbyists, and professional engineers to design and analyze analog and digital systems before ever building a prototype.
 
-## Drawing
+### Drawing
 
 [diagrams.net](https://app.diagrams.net/) is open source, online, desktop and container deployable diagramming software.
 
@@ -40,13 +40,13 @@
 
 [WaveDrom](https://wavedrom.com/) draws your Timing Diagram or Waveform from simple textual description. It comes with description language, rendering engine and the editor.
 
-## PCB design
+### PCB design
 
 [EasyEDA](https://easyeda.com/) provides online PCB design and circuit simulator.
 
 [OSHWLab](https://oshwlab.com/) is the open source hardware platform based on EasyEDA. The purpose is to increase the learning and communication of hardware engineers and build a complete and systematic open source hardware platform.
 
-## LaTeX
+### LaTeX
 
 [Overleaf](https://www.overleaf.com/) is an online collaborative writing and publishing tool that makes the whole process of writing, editing and publishing scientific documents much quicker and easier. Overleaf provides the convenience of an easy-to-use LaTeX editor with real-time collaboration and the fully compiled output produced automatically in the background as you type.
 
@@ -54,12 +54,12 @@
 
 Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: create, integrate and download.
 
-## Math
+### Math
 
 [Matcha](https://www.mathcha.io/) is an online WYSIWYG (What you see is what you get) mathematics editor, a fast way to write and share mathematics.
 
 
-### Other tools and services
+## Other tools and services
 
 [GitKraken](https://www.gitkraken.com/) now offers Git novices and pros a consistent experience across Mac, Windows and Linux. And makes Git operations not only performant and efficient, but understandable, visual, and perhaps even just a little bit...fun!
 
