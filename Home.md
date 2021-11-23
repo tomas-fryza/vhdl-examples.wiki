@@ -4,7 +4,6 @@
   CZ.02.2.69/0.0/0.0/18_056/0013325
 </p>
 
-
 ## VHDL links and tutorials
 
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
@@ -13,12 +12,10 @@
 * [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
 * [Digital Logic & Programming](https://www.youtube.com/channel/UCX8ypyfIamGezvoVK0TFXqw)
 
-
 ## Other tutorials
 
 * [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
 * [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering)
-
 
 ## Useful online tools
 
@@ -57,7 +54,6 @@ Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: cr
 ### Math
 
 [Matcha](https://www.mathcha.io/) is an online WYSIWYG (What you see is what you get) mathematics editor, a fast way to write and share mathematics.
-
 
 ## Other tools and services
 
