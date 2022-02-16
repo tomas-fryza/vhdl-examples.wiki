@@ -73,6 +73,11 @@ You can find detailed and useful information here:
 https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
 >
 
+Ubuntu 20.04 users can also install the libtinfo.so.5 library directly:
+
+```bash
+$ sudo apt-get install libtinfo5
+```
 
 ### Running Vivado
 
