@@ -37,7 +37,7 @@ $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 **Step 4:** Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
 
 ~~~bash
-$ source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh
+source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh
 ~~~
 
 Reload the shell script by
