@@ -59,7 +59,7 @@ You can find detailed instructions here:
 https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
 >
 
-**Step 6:** Install Linux cable driver. From Digilent Adept 2 software, download latest Linux versions of **Runtime** and **Utilities**: https://digilent.com/reference/software/adept/start
+**Step 6:** Install Linux cable driver. From Digilent Adept 2 software, download latest Linux 64-bit deb version of **Runtime** and **Utilities**: https://digilent.com/reference/software/adept/start
 
 Install both packages:
 
