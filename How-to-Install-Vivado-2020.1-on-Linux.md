@@ -28,10 +28,10 @@ $ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 
 * use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer),
 * select **Download and Install Now**,
-* accept all license agreements,
 * select **Vivado** product to install,
 * and **Vivado HL WebPACK** edition.
 * Customize your installation be selecting **Vivado Design Suite**, **7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
+* accept all license agreements,
 * Select the installation directory, such as: `/home/your_login/bin/Xilinx` or `/opt/Xilinx` (Admin privileges needed).
 
 **Step 4:** Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
@@ -45,6 +45,12 @@ Reload the shell script by
 ~~~bash
 $ source ~/.bashrc
 ~~~
+
+Ubuntu 20.04 users can also install the libtinfo.so.5 library directly:
+
+```bash
+$ sudo apt-get install libtinfo5
+```
 
 **Step 5:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
 
@@ -72,12 +78,6 @@ $ sudo udevadm control --reload-rules
 You can find detailed and useful information here:  
 https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
 >
-
-Ubuntu 20.04 users can also install the libtinfo.so.5 library directly:
-
-```bash
-$ sudo apt-get install libtinfo5
-```
 
 ### Running Vivado
 
@@ -109,7 +109,7 @@ $ sudo apt-get autoremove
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Linux Minet | 20.3 (Una) | OK (2022-02-16) | Lab |
+| Linux Mint | 20.3 (Una) | OK (2022-02-16) | Lab |
 | Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2020-06-05) | Office |
 
 ~~~bash
