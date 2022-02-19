@@ -42,10 +42,13 @@
 
    * Click **Next >** button and install the tool.
 
-4. Ubuntu 20.04 users can also install the `libtinfo.so.5` library:
+4. Ubuntu 20.04 users can also install needed libraries:
 
    ```bash
+   # To run the tool
    $ sudo apt-get install libtinfo5
+   # To run the simulator
+   $ sudo apt-get install libncurses5
    ```
 
 5. Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
@@ -114,7 +117,7 @@
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Linux Mint | 20.3 (Una) | ?? (2022-02-??) | Laptop |
+| Linux Mint | 20.3 (Una) | OK (2022-02-19) | Laptop |
 
 ~~~bash
 # FYI: How to check OS version in Linux
