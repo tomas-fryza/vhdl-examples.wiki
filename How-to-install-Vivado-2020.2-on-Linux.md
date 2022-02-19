@@ -77,8 +77,8 @@
    Install both packages:
 
    ~~~bash
-   $ sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
-   $ sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
+   $ sudo dpkg -i ./digilent.adept.runtime_2.26.1-amd64.deb
+   $ sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
    ~~~
 
    If necessary, reboot Linux, or initialize the new udev rules file:
@@ -113,7 +113,7 @@
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Linux Mint | 20.3 (Una) | OK (2022-02-19) | Laptop |
+| Linux Mint | 20.3 (Una) | ?? (2022-02-??) | Lab |
 
 ~~~bash
 # FYI: How to check OS version in Linux
