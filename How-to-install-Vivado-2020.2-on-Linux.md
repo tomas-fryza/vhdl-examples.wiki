@@ -1,18 +1,15 @@
 ### Installation
 
-**Step 1:**
-   Download Xilinx Unified Installer 2020.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Lin64.bin) (BIN - 354.08 MB). You will need a Xilinx account to do so.
+1. Download Xilinx Unified Installer 2020.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Lin64.bin) (BIN - 354.08 MB). You will need a Xilinx account to do so.
 
-**Step 2:**
-   Go to Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
+2. Go to Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
    ~~~bash
    $ md5sum Xilinx_Unified_2020.2_1118_1232_Lin64.bin
    # Correct MD5 SUM Value is: 0c74a74cbef649dceea34774c5bca490
    ~~~
 
-**Step 3:**
-   Add execution permissions
+3. Add execution permissions
 
    ~~~bash
    $ chmod +x ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
@@ -45,15 +42,13 @@
 
    * Click **Next >** button and install the tool.
 
-**Step 4:**
-   Ubuntu 20.04 users can also install the `libtinfo.so.5` library:
+4. Ubuntu 20.04 users can also install the `libtinfo.so.5` library:
 
    ```bash
    $ sudo apt-get install libtinfo5
    ```
 
-**Step 5:**
-   Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
+5. Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
 
    ~~~bash
    source /home/your_login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh
@@ -65,8 +60,7 @@
    $ source ~/.bashrc
    ~~~
 
-**Step 6:**
-   Run Vivado using terminal emulator (or Desktop shorcut) and follow XXXXXX LINK NA LAB3, založení a simulace projektu XXXXXXXX
+6. Run Vivado using terminal emulator (or Desktop shorcut) and follow XXXXXX LINK NA LAB3, založení a simulace projektu XXXXXXXX
 
    ~~~bash
    $ vivado
