@@ -103,7 +103,6 @@ $ sudo apt-get autoremove
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Linux Mint | 20.3 (Una) | OK (2022-02-16) | Lab |
 | Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2020-06-05) | Office |
 
 ~~~bash
