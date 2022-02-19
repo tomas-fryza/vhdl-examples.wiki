@@ -17,7 +17,6 @@ VHDL
 
 Vivado
 * [List of versions](List-of-versions)
-* [Install 2021.2 on Windows](How-to-install-Vivado-2021.2-on-Windows)
 * [Install 2020.2 on Windows](How-to-Install-Vivado-2020.2-on-Windows)
 * [Install 2020.2 on Linux](How-to-install-Vivado-2020.2-on-Linux)
 * [Install 2020.1 on Linux](How-to-Install-Vivado-2020.1-on-Linux)
