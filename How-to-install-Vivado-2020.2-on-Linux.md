@@ -68,50 +68,47 @@
 
 ### Usage of Nexys A7 board
 
-**Step 1:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.2/data/boards/board_files/`.
+1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.2/data/boards/board_files/`.
 
-> **Note:**
-You can find detailed instructions here:  
-https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
->
+   > You can find detailed instructions here: https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
+   >
 
-**Step 2:** Install Linux cable driver. From Digilent Adept 2 software, download latest Linux 64-bit deb version of **Runtime** and **Utilities**: https://digilent.com/reference/software/adept/start
+2. Install Linux cable driver. From Digilent Adept 2 software, download latest Linux 64-bit deb version of **Runtime** and **Utilities**: https://digilent.com/reference/software/adept/start
 
-Install both packages:
+   Install both packages:
 
-~~~bash
-$ sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
-$ sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
-~~~
+   ~~~bash
+   $ sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
+   $ sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
+   ~~~
 
-If necessary, reboot Linux, or initialize the new udev rules file:
+   If necessary, reboot Linux, or initialize the new udev rules file:
 
-~~~bash
-$ sudo udevadm control --reload-rules
-~~~
+   ~~~bash
+   $ sudo udevadm control --reload-rules
+   ~~~
 
-> **Note:**
-You can find detailed and useful information here:  
-https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
->
+   > You can find detailed and useful information here: https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
+   >
 
-**Step 3:** Run Vivado using terminal emulator (or Desktop shorcut) and follow XXXXXX LINK NA LAB3, vytvoření konstrejna fajlu a implementace na desku XXXXXXXX
+3. Run Vivado using terminal emulator (or Desktop shorcut) and follow XXXXXX LINK NA LAB3, vytvoření konstrejna fajlu a implementace na desku XXXXXXXX
 
 ### Un-install
 
-**Step 1:** Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2020.2/` in un-installation mode.
+1. Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2020.2/` in un-installation mode.
 
-~~~bash
-$ ./xsetup -Uninstall
-~~~
+   ~~~bash
+   $ cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2020.2/
+   $ ./xsetup -Uninstall
+   ~~~
 
-**Step 2:** Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
+2. Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
 
-~~~bash
-$ sudo apt-get autoremove
-~~~
+   ~~~bash
+   $ sudo apt-get autoremove
+   ~~~
 
-**Step 3:** Remove line `source /home/your_login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
+3. Remove line `source /home/your_login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
 
 ### Tested on operating systems
 
