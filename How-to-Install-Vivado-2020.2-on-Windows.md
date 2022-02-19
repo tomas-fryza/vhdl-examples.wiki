@@ -1,34 +1,30 @@
 ### Installation
 
-#### Step 1: Download Xilinx Vivado
+1. Download Xilinx Unified Installer 2020.2: [Windows Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (EXE - 248.44 MB). You will need a Xilinx account to do so.
 
-Download Xilinx Unified Installer 2020.2: [Windows Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (EXE - 248.44 MB). You will need a Xilinx account to do so.
+2. (Optional) Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again. Open a command prompt, use Windows 10 built in utility, and enter the following:
 
-> **Note:**
-Officially, only the following operating systems are supported: Windows 10 Professional and Enterprise versions 1809, 1903, 1909 and 2004: 64-bit.
->
+   ~~~bash
+   CertUtil -hashfile <path to file> MD5
+   # Correct MD5 SUM Value is: 102bb67c6806a6667dc7176be7997475
+   ~~~
 
-#### Step 2 (optional): Check MD5
+3. Run the installer.
 
-Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again. Open a command prompt, use Windows 10 built in utility, and enter the following:
+   * Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
+   * Select **Download and Install Now**.
+   * Select **Vivado** product to install.
+   * Select **Vivado HL WebPACK** edition to install.
+   * Customize your installation be selecting only **Vivado Design Suite**, **Artix-7** devices, and let **Enable WebTalk for Vivado...** checked.
 
-~~~bash
-CertUtil -hashfile <path to file> MD5
-# Correct MD5 SUM Value is 102bb67c6806a6667dc7176be7997475
-~~~
+      ![vivado_customize](Images/vivado_2020-2_customize_win.png)
 
-#### Step 3: Run installer
+   * Accept all license agreements.
+   * Select the installation directory, such as: `C:\APPZ\Xilinx` (Admin privileges needed).
 
-* Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
-* Select **Download and Install Now**.
-* Select **Vivado** product to install and **Vivado HL WebPACK** edition.
-* Customize your installation be selecting only **Design Tools > Vivado Design Suite**, **Devices > Production Devices > 7 Series** devices, and let **Enable WebTalk for Vivado...** checked.
-* Accept all license agreements.
-* Select the installation directory, such as: `C:\APPZ\Xilinx` (Admin privileges needed).
+      ![vivado_directory](Images/vivado_2020-2_directory.png)
 
-> **Note:**
-Download size is about 13 GB and final disk usage is about 30 GB.
->
+   * Click **Next >** button and install the tool.
 
 #### Step 4: Add Nexys A7-50T definition
 
