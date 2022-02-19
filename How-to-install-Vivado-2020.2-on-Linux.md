@@ -21,10 +21,6 @@
    $ ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
    ~~~
 
-   > Supported operating systems for 2020.2 are: 
-   > - Windows 10 Professional and Enterprise versions 1809, 1903, 1909 and 2004: 64-bit - Red Hat Enterprise Linux 7.4-7.8, and 8.1-8.2: 64-bit - CentOS Linux 7.4-7.8, and 8.1-8.2: 64-bit - SUSE Enterprise Linux 12.4: 64-bit - Amazon Linux 2 AL2 LTS: 64-bit - Ubuntu Linux 16.04.5, 16.04.6, 18.04.1, 18.04.2, 18.04.3, 18.04.4 and 20.04 LTS: 64-bit - Additional library installation required.
-   >
-
    * Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
    * Select **Download and Install Now**.
    * Select **Vivado** product to install.
