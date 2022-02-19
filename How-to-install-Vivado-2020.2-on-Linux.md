@@ -22,13 +22,11 @@
    * Select **Download and Install Now**.
    * Select **Vivado** product to install.
    * Select **Vivado HL WebPACK** edition to install.
-
    * Customize your installation be selecting **Vivado Design Suite**, **Artix-7** devices, and let **Enable WebTalk for Vivado...** checked.
 
       ![vivado_customize](Images/vivado_2020-2_customize.png)
 
    * Accept all license agreements.
-
    * Select the installation directory, such as: `/home/your_login/bin/Xilinx` or `/opt/Xilinx` (Admin privileges needed).
 
       ![vivado_directory](Images/vivado_2020-2_directory.png)
