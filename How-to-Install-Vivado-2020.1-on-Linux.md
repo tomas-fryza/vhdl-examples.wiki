@@ -46,12 +46,6 @@ Reload the shell script by
 $ source ~/.bashrc
 ~~~
 
-Ubuntu 20.04 users can also install the libtinfo.so.5 library directly:
-
-```bash
-$ sudo apt-get install libtinfo5
-```
-
 **Step 5:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
 
 > **Note:**
