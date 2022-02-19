@@ -114,7 +114,7 @@
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Linux Mint | 20.3 (Una) | OK (2022-02-19) | Laptop |
+| Linux Mint | 20.3 (Una) | ?? (2022-02-??) | Laptop |
 
 ~~~bash
 # FYI: How to check OS version in Linux
