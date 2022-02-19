@@ -26,24 +26,21 @@
 
    * Click **Next >** button and install the tool.
 
-#### Step 4: Add Nexys A7-50T definition
+### Nexys A7 board support
 
-Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
+1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
 
-> **Note:**
-You can find detailed instructions here:  
-https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1
->
-
+   > You can find detailed instructions [here](https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1)
+   >
 
 ### Known issues and recommendations
 
 1. Never use accented symbols and spaces in the path to program and project folder. Only letters of the English alphabet, numbers, underscores, (dash) are safe.
 
-~~~bash
-C:\Users\Vivado        # GOOD
-C:\Císař Rudolf Druhý  # BAD
-~~~
+   ~~~bash
+   C:\Users\Vivado        # GOOD
+   C:\Císař Rudolf Druhý  # BAD
+   ~~~
 
 2. Add exception to your Antivirus software for Vivado install folder and project folder (see [1](https://forum.avast.com/index.php?topic=231821.0), [2](https://forums.xilinx.com/t5/Design-Entry/Vivado-2018-3-simulation-won-t-run-with-AntiVirus-turned-on/td-p/938151) for details).
 
@@ -58,4 +55,5 @@ C:\Císař Rudolf Druhý  # BAD
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
+| Windows | Windows 10 | OK (2022-02-19) | Home office |
 | Windows | Windows 10 | OK (2021-02-19) | Lab SC 6.61 |
