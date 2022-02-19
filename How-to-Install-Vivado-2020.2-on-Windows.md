@@ -22,7 +22,7 @@
    * Accept all license agreements.
    * Select the installation directory, such as: `C:\APPZ\Xilinx` (Admin privileges needed).
 
-      ![vivado_directory](Images/vivado_2020-2_directory.png)
+      ![vivado_directory](Images/vivado_2020-2_directory_win.png)
 
    * Click **Next >** button and install the tool.
 
