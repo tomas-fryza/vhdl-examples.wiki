@@ -26,9 +26,9 @@
 
    * Click **Next >** button and install the tool.
 
-4. **IMPORTANT, DO NOT START VIVADO YET!** Add exception to your Antivirus software for Vivado install folder and your project folder: [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions), [Avast](https://support.avast.com/en-ww/article/Antivirus-scan-exclusions). ESET probably does not need to be set up.
+4. **IMPORTANT, DO NOT START VIVADO YET!** Add exception to your Antivirus software for Vivado install folder and your project folder: [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions), [Avast](https://support.avast.com/en-ww/article/Antivirus-scan-exclusions), ESET probably does not need to be set up.
 
-   Add write permissions to the Vivado install folder for local users. (Assuming you are not using a user with administrator rights to work normally on your computer.)
+   Add **write** permissions to the Vivado install folder for local users. (Assuming you are not using a user with administrator rights to work normally on your computer.)
 
 5. Run Vivado and follow instructions to [create and simulate](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado) new project.
 
