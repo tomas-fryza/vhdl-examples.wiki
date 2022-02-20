@@ -45,8 +45,8 @@
 1. Never use accented symbols and spaces in the path to program and project folder. Only letters of the English alphabet, numbers, underscores, (dash) are safe.
 
    ~~~bash
-   C:\Users\Vivado        # GOOD
-   C:\Císař Rudolf Druhý  # BAD
+   C:\Users\Vivado      # GOOD
+   C:\Škola VUT\Císař   # BAD. NEVER DO THIS!
    ~~~
 
 2. List of known issues and solutions can be found on [Xilinx webpage](https://www.xilinx.com/support/answers/75186.html).
