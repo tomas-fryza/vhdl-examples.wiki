@@ -26,12 +26,20 @@
 
    * Click **Next >** button and install the tool.
 
+4. **IMPORTANT!** Add exception to your Antivirus software for Vivado install folder and your project folder: [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions), [Avast](https://support.avast.com/en-ww/article/Antivirus-scan-exclusions). ESET probably does not need to be set up.
+
+   Add write permissions to the Vivado install folder for local users. (Assuming you are not using a user with administrator rights to work normally on your computer.)
+
+5. Run Vivado and follow instructions to [create and simulate](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado) new project.
+
 ### Nexys A7 board support
 
 1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
 
    > You can find detailed instructions [here](https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1)
    >
+
+2. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
 
 ### Known issues and recommendations
 
@@ -42,18 +50,13 @@
    C:\Císař Rudolf Druhý  # BAD
    ~~~
 
-2. Add exception to your Antivirus software for Vivado install folder and project folder (see [1](https://forum.avast.com/index.php?topic=231821.0), [2](https://forums.xilinx.com/t5/Design-Entry/Vivado-2018-3-simulation-won-t-run-with-AntiVirus-turned-on/td-p/938151) for details).
+2. List of known issues and solutions can be found on [Xilinx webpage](https://www.xilinx.com/support/answers/75186.html).
 
-3. Add rights for operating system users.
-
-4. List of known issues and solutions can be found on [Xilinx webpage](https://www.xilinx.com/support/answers/75186.html).
-
-5. Switch to the Linux operating system (or to a virtualized form such as [VirtualBox](https://www.virtualbox.org/)) and install the [Linux-based](https://github.com/tomas-fryza/Digital-electronics-1/wiki/How-to-Install-Vivado-2020.1-on-Linux) version of Vivado:)
-
+3. Switch to the Linux operating system (or to a virtualized form such as [VirtualBox](https://www.virtualbox.org/)) and install the [Linux-based](https://github.com/tomas-fryza/Digital-electronics-1/wiki/How-to-Install-Vivado-2020.2-on-Linux) version of Vivado:)
 
 ### Tested on operating systems
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
-| Windows | Windows 10 | OK (2022-02-19) | Home office |
+| Windows | Windows 10 | OK (2022-02-20) | Home office |
 | Windows | Windows 10 | OK (2021-02-19) | Lab SC 6.61 |
