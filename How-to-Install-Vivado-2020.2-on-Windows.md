@@ -39,7 +39,7 @@
    > You can find detailed instructions [here](https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1)
    >
 
-2. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
+2. Run Vivado and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
 
 ### Known issues and recommendations
 
