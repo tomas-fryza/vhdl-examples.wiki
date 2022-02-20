@@ -72,6 +72,7 @@ Run Vivado 2018.3 and in menu **Tools > Settings...** set default settings:
 
 | **Name** | **Version** | **Result** | **Note** |
 | :-: | :-- | :-: | :-: |
+| Linux Mint | 20.3 (Una) | OK (2022-02-19) | Laptop |
 | Linux Mint | 18.3, Sylvia | OK (2019-04-03) | Laptop |
 | Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2019-03-26) | Office |
 | Linux Mint | 18.2, Sonya | OK (2019-01-28) | Laptop |
