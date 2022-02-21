@@ -46,7 +46,7 @@
 
    ~~~bash
    C:\Users\Vivado      # GOOD
-   C:\Škola VUT\Císař   # BAD. NEVER DO THIS!
+   C:\Škola VUT\Císař!  # BAD. NEVER DO THIS!
    ~~~
 
 2. List of known issues and solutions can be found on [Xilinx webpage](https://www.xilinx.com/support/answers/75186.html).
