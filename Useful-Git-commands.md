@@ -16,3 +16,14 @@ Some useful commands for git that are good to remember.
 |          | `git log --oneline` | View changes (briefly) |
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
+
+List global git parameters:
+```shell
+$ git config --global --list
+```
+
+Clear global username/email:
+```shell
+$ git config --global --unset-all user.name
+$ git config --global --unset-all user.email
+```
