@@ -39,7 +39,7 @@
    # To run the tool
    $ sudo apt-get install libtinfo5
    # To run the simulator
-   $ sudo apt-get install libncurses5
+   $ sudo apt-get install build-essential libncurses5
    ~~~
 
 5. Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
