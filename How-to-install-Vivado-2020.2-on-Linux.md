@@ -82,7 +82,13 @@
    > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf)
    >
 
-3. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
+3. Add local user `student` (or other existing user you are using) to Linux group `dip`.
+
+   ```shell
+   $ sudo usermod -a -G dip student
+   ```
+
+4. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
 
 ### Un-install
 
