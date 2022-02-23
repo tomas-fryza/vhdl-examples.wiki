@@ -56,6 +56,6 @@
 #### Tested on operating systems
 
 | **Version** | **Result (yyyy-mm-dd)** | **Note**    |
-| :---------- | :---------------------: | :---------: |
+| :---------- | :---------------------: | :---------- |
 | Windows 10  | OK (2022-02-20)         | Home office |
 | Windows 10  | OK (2021-02-19)         | Lab SC 6.61 |
