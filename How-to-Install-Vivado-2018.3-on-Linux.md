@@ -67,16 +67,15 @@ Run Vivado 2018.3 and in menu **Tools > Settings...** set default settings:
 * Project: Specify project directory
 * Project: Target Language: VHDL
 
+#### Tested on operating systems
 
-### Tested on operating systems
-
-| **Name** | **Version** | **Result** | **Note** |
-| :-: | :-- | :-: | :-: |
-| Linux Mint | 20.3 (Una) | OK (2022-02-22) | Lab |
-| Linux Mint | 20.3 (Una) | OK (2022-02-19) | Laptop |
-| Linux Mint | 18.3, Sylvia | OK (2019-04-03) | Laptop |
-| Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2019-03-26) | Office |
-| Linux Mint | 18.2, Sonya | OK (2019-01-28) | Laptop |
+| **Version**                        | **Result (yyyy-mm-dd)** | **Note** |
+| :--------------------------------- | :---------------------: | :------: |
+| Linux Mint 20.3 (Una)              | OK (2022-02-22)         | Lab      |
+| Linux Mint 20.3 (Una)              | OK (2022-02-19)         | Laptop   |
+| Linux Mint 18.3, Sylvia            | OK (2019-04-03)         | Laptop   |
+| Xubuntu 18.04.1 LTS, Bionic Beaver | OK (2019-03-26)         | Office   |
+| Linux Mint 18.2, Sonya             | OK (2019-01-28)         | Laptop   |
 
 ```bash
 # FYI: How to check OS version in Linux
