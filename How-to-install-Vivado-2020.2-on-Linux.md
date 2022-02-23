@@ -109,11 +109,11 @@
 
 2. Remove line `source /home/your_login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
 
-### Tested on operating systems
+#### Tested on operating systems
 
-| **Version** | **Date (yyyy-mm-dd)** | **Note** |
-| :-- | :-: | :-- |
-| Linux Mint 20.3 (Una) | 2022-02-22 | Lab |
+| **Version**           | **Date (yyyy-mm-dd)** | **Note** |
+| :-------------------- | :-------------------: | :------- |
+| Linux Mint 20.3 (Una) | 2022-02-22            | Lab      |
 
 ~~~bash
 # FYI: How to check OS version in Linux
