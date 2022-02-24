@@ -66,7 +66,7 @@
 
 1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.2/data/boards/board_files/`.
 
-   > You can find detailed instructions [here](https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1)
+   > You can find detailed instructions [here](https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1).
    >
 
 2. Install Linux cable driver. From Digilent Adept 2 software, [download latest Linux 64-bit deb](https://digilent.com/reference/software/adept/start) version of **Runtime** and **Utilities**.
@@ -79,7 +79,7 @@
    $ sudo udevadm control --reload-rules
    ~~~
 
-   > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf)
+   > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf).
    >
 
 3. Add local user `student` (or other existing user you are using) to Linux group `dip`.
