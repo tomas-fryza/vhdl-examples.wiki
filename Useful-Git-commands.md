@@ -26,4 +26,5 @@ Clear global username/email:
 ```shell
 $ git config --global --unset-all user.name
 $ git config --global --unset-all user.email
+$ git config --global --unset-all gui.recentrepo
 ```
