@@ -8,15 +8,17 @@
 
 ## VHDL links and tutorials
 
+* [FPGA Tutorial, VHDL](https://fpgatutorial.com/vhdl/)
+
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
 
-* [LBEbooks tutorials](https://www.youtube.com/user/LBEbooks/)
+* [LBEbooks tutorials (youtube)](https://www.youtube.com/user/LBEbooks/)
 
-* [FPGA Design using VHDL Lectures](https://www.youtube.com/playlist?list=PLZv8x7uxq5XY-IQfQFb6mC6OXzz0h8ceF)
+* [FPGA Design using VHDL Lectures (youtube)](https://www.youtube.com/playlist?list=PLZv8x7uxq5XY-IQfQFb6mC6OXzz0h8ceF)
 
 * [VHDL Designer's Guide](https://www.doulos.com/knowhow/vhdl_designers_guide/)
 
-* [Digital Logic & Programming](https://www.youtube.com/channel/UCX8ypyfIamGezvoVK0TFXqw)
+* [Digital Logic & Programming (youtube)](https://www.youtube.com/channel/UCX8ypyfIamGezvoVK0TFXqw)
 
 ## Other tutorials
 
