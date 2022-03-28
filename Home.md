@@ -66,12 +66,12 @@ Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: cr
 
 [Matcha](https://www.mathcha.io/) is an online WYSIWYG (What you see is what you get) mathematics editor, a fast way to write and share mathematics.
 
-## Other tools and services
+## Other useful tools and services
 
-[GitKraken](https://www.gitkraken.com/) now offers Git novices and pros a consistent experience across Mac, Windows and Linux. And makes Git operations not only performant and efficient, but understandable, visual, and perhaps even just a little bit...fun!
-
-[Teros HDL](https://www.terostech.com/) is an open-source IDE for FPGA.
+[Teros HDL](https://terostechnology.github.io/terosHDLdoc/) is an open-source IDE for FPGA.
 
 [Sigasi Studio](https://www.sigasi.com/) guides you through complex code designs. With instant feedback on errors and auto-completion suggestions. Reducing development time and helping you and your team write better VHDL, Verilog and SystemVerilog code.
+
+[GitKraken](https://www.gitkraken.com/) now offers Git novices and pros a consistent experience across Mac, Windows and Linux. And makes Git operations not only performant and efficient, but understandable, visual, and perhaps even just a little bit...fun!
 
 [JLCPCB](https://jlcpcb.com/) (JiaLiChuang (HongKong) Co., Limited), is the largest PCB prototype enterprise in China and a high-tech manufacturer specializing in quick PCB prototype and small-batch PCB production.
