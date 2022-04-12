@@ -11,7 +11,7 @@
 
 4. Download and unzip [ghdl for Windows](https://github.com/ghdl/ghdl/releases/tag/v0.37) (`ghdl-0.37-mingw32-mcode.zip`) to `C:\APPZ\VHDL`.
 
-5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) to `C:/APPZ/VHDL`.
+5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) (`gtkwave-3.3.100-bin-win32.zip`) to `C:/APPZ/VHDL`.
 
 ### On Linux
 1. Download and install [Python](https://www.python.org/downloads/).
@@ -28,7 +28,7 @@
 ### On both versions
 6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
-7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+Shift+X**, and then typing `TerosHDL` into the search bar. Press **Install** button on the result `TerosHDL`.
+7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+Shift+X**, and then typing `teros` into the search bar. Press **Install** button on the result `TerosHDL`.
 
    It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed.
 
