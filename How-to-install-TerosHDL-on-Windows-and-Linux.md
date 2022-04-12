@@ -1,4 +1,5 @@
 ### On Windows
+
 1. Download and install [Python](https://www.python.org/downloads/).
 
 2. Start Command Prompt **Start > cmd** and use the Python package manager to install all required [TerosHDL](https://terostechnology.github.io/terosHDLdoc/) packages.
@@ -14,6 +15,7 @@
 5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) (`gtkwave-3.3.100-bin-win32.zip`) to `C:/APPZ/VHDL`.
 
 ### On Linux
+
 1. Download and install [Python](https://www.python.org/downloads/).
 
 2. Start Terminal (typically `Ctrl+Alt+T`) and install all required packages.
@@ -26,36 +28,58 @@
    ```
 
 ### On both versions
+
 6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
 7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+Shift+X**, and then typing `teros` into the search bar. Press **Install** button on the result `TerosHDL`.
 
+   ![TerosHDL installation](Images/teroshdl_install.png)
+
    It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed.
 
-8. Configure TerosHDL:
+8. Configure TerosHDL. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set the following:
 
-   1. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set the following:
-   2. **General > Select a tool, framework, simulator...**: `Ghdl`
-   3. **General > Select the waveform viewer**: `VCDrom`
-   4. **GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` (on Windows) or `/usr/bin/` (on Linux)
-   5. **GHDL > analyze options**: `--ieee=standard,--std=02`
-   6. **Formatter settings > VHDL formatter**: `Standalone`
-   7. **Formatter settings > VHDL stanalone formatter > Indentation**:     (four spaces:)
-   8. If Vivado is installed, then: **Vivado > Installation path**: `/home/fryza/bin/Xilinx/Vivado/2018.3/bin` (on Linux)
-   9. If Vivado is installed, then: **Vivado > Part**: `xc7a50ticsg324-1L` (device from Nexys A7-50T board)
+   ![TerosHDL configuration](Images/teroshdl_configure.png)
 
-9. Create a project and simulate:
+   1. **General > Select a tool, framework, simulator...**: `Ghdl`
+   2. **General > Select the waveform viewer**: `VCDrom`
+   3. **GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` (on Windows) or `/usr/bin/` (on Linux)
+   4. **GHDL > analyze options**: `--ieee=standard,--std=02`
+   5. **Formatter settings > VHDL formatter**: `Standalone`
+   6. **Formatter settings > VHDL standalone formatter > Indentation**:     (four spaces:)
+   7. If Vivado is installed, then: **Vivado > Installation path**: `C:\APPZ\Xilinx\Vivado\2020.2\bin` (on Windows) or `/home/fryza/bin/Xilinx/Vivado/2018.3/bin` (on Linux)
+   8. If Vivado is installed, then: **Vivado > Part**: `xc7a50ticsg324-1L` (device from Nexys A7-50T board)
+   9. Click on button **Apply and close**
 
-TBD
+9. Create a new project and simulate.
 
-* tlačítko "+" v menu **TerosHDL Projects > Empty project** a zadat název
-* do nového projektu vložit EXISTUJÍCÍ zdrojové soubory z disku tlačítkem "+" vedle názvu projektu --> Select files from browser (Žádné mezery ani diakritika v cestě!)
-* **Select project** tlačítkem "fajfky"
-* Označit testbench soubor tlačítkem **Set as Top**
-* Spustit kompilaci tlačítkem `Start` v horní nabídce **TEROSHDL: PROJECT MANAGER** nebo v části **Run list** tlačítkem `Run` u zvoleného testbenche/topu
-* Zobrazit simulaci (na Windows mi funguje pouze VCDrom, na Linuxu vše) tlačítkem `Run with GUI` u zvoleného testbenche/topu
-  Pozn.: Soubor `waveform.vcd` s vytvořeným průběhem se nachází v `YOUR_HOME_USER_FOLDER/.teroshdl/build` a lze ho "ručně" načíst do GTKWave
-* Dokumentace ke zdrojovému designu se vygeneruje ikonou `Module documentation Preview` v levém horním rohu otevřeného zdrojáku
+   1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name
+
+      ![TerosHDL new project](Images/teroshdl_project.png)
+
+   2. Create or copy source VHDL files in any project folder on the disk. **Do NOT use accented symbols and spaces in the path to project folder!** Click on `plus` symbol on your new project and add existing files to in by **Select files from browser**.
+
+      ![TerosHDL add files](Images/teroshdl_add_files.png)
+
+   3. If you have multiple projects, select one by **Select project** check symbol.
+
+      ![TerosHDL select project](Images/teroshdl_select_project.png)
+
+   4. Select testbench file to simulate by **Set as Top** check symbol.
+
+      ![TerosHDL select top](Images/teroshdl_select_top.png)
+
+   5. Run the simulation by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file.
+
+      ![TerosHDL run](Images/teroshdl_run.png)
+
+   6. To display the simulated waveform, click on **Run with GUI** button. You can move the waveform by pressing `Shift` key and scrolling the mouse wheel, or you can zoom it by pressing `Ctrl` and scrolling the mouse. Note: The `waveform.vcd` file with is located in `YOUR_HOME_FOLDER/.teroshdl/build`.
+
+      ![TerosHDL waveform](Images/teroshdl_waveform.png)
+
+   7. You can apply formatter settings to open VHDL file by **Format** check symbol in upper margin or you can generate the documentation by **Module generation preview** symbol.
+
+      ![TerosHDL format](Images/teroshdl_format.png)
 
 #### Tested on operating systems
 
