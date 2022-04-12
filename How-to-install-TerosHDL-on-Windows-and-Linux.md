@@ -1,7 +1,7 @@
 ### Version: Windows
 1. Download and install [Python](https://www.python.org/downloads/).
 
-2. Start Command Line Tool (**Start --> cmd**) and install all required packages.
+2. Start Command Line Tool (**Start > cmd**) and install all required packages.
 
    ```bash
    pip3 install teroshdl
@@ -35,20 +35,20 @@
 3. Configure TerosHDL:
 
    1. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set the following:
-   2. **General --> Select a tool, framework, simulator...**: `Ghdl`
-   3. **General --> Select the waveform viewer**: `VCDrom`
-   4. **GHDL --> Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` (on Windows) or `/usr/bin/` (on Linux)
-   5. **GHDL --> analyze options**: `--ieee=standard,--std=02`
-   6. **Formatter settings --> VHDL formatter**: `Standalone`
-   7. **Formatter settings --> VHDL stanalone formatter --> Indentation**:     (four spaces:)
-   8. If Vivado is installed, then: **Vivado --> Installation path**: `/home/fryza/bin/Xilinx/Vivado/2018.3/bin` (on Linux)
-   9. If Vivado is installed, then: **Vivado --> Part**: `xc7a50ticsg324-1L` (device from Nexys A7-50T board)
+   2. **General > Select a tool, framework, simulator...**: `Ghdl`
+   3. **General > Select the waveform viewer**: `VCDrom`
+   4. **GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` (on Windows) or `/usr/bin/` (on Linux)
+   5. **GHDL > analyze options**: `--ieee=standard,--std=02`
+   6. **Formatter settings > VHDL formatter**: `Standalone`
+   7. **Formatter settings > VHDL stanalone formatter > Indentation**:     (four spaces:)
+   8. If Vivado is installed, then: **Vivado > Installation path**: `/home/fryza/bin/Xilinx/Vivado/2018.3/bin` (on Linux)
+   9. If Vivado is installed, then: **Vivado > Part**: `xc7a50ticsg324-1L` (device from Nexys A7-50T board)
 
 4. Create a project and simulate:
 
 TBD
 
-* tlačítko "+" v menu **TerosHDL Projects --> Empty project** a zadat název
+* tlačítko "+" v menu **TerosHDL Projects > Empty project** a zadat název
 * do nového projektu vložit EXISTUJÍCÍ zdrojové soubory z disku tlačítkem "+" vedle názvu projektu --> Select files from browser (Žádné mezery ani diakritika v cestě!)
 * **Select project** tlačítkem "fajfky"
 * Označit testbench soubor tlačítkem **Set as Top**
