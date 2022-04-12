@@ -7,11 +7,11 @@
    pip3 install teroshdl
    ```
 
-3. Download and install [make for Windows](http://gnuwin32.sourceforge.net/packages/make.htm) (`make-3.81.exe`) to `C:\APPZ\VHDL`. Add folder `C:\APPZ\VHDL\GnuWin32\bin` to `PATH` Environment Variables... and restart the computer.
+3. Download and install [make for Windows](http://gnuwin32.sourceforge.net/packages/make.htm) (`make-3.81.exe`) to `C:\APPZ\VHDL` (NEVER use accented symbols and spaces in the path to program). Add folder `C:\APPZ\VHDL\GnuWin32\bin` to `PATH` Environment Variables... and restart the computer.
 
-4. Download and unzip [ghdl for Windows](https://github.com/ghdl/ghdl/releases) (ghdl-0.37-mingw32-mcode.zip) to `C:\APPZ\VHDL` (NEVER use accented symbols and spaces in the path to program.)
+4. Download and unzip [ghdl for Windows](https://github.com/ghdl/ghdl/releases/tag/v0.37) (`ghdl-0.37-mingw32-mcode.zip`) to `C:\APPZ\VHDL`.
 
-5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) to `C:/APPZ/VHDL` (NEVER use accented symbols and spaces in the path to program.)
+5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) to `C:/APPZ/VHDL`.
 
 ### On Linux
 1. Download and install [Python](https://www.python.org/downloads/).
@@ -19,7 +19,7 @@
 2. Start Terminal (typically `Ctrl+Alt+T`) and install all required packages.
 
    ```bash
-   # Download and install Python packages
+   # Download and install TerosHDL packages
    pip3 install teroshdl
    # Download and install required tools
    sudo apt-get install make ghdl gtkwave
@@ -28,7 +28,7 @@
 ### On both versions
 6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
-7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+shift+X**, and then typing `TerosHDL` into the search bar. Press **Install** button on the result `TerosHDL`.
+7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+Shift+X**, and then typing `TerosHDL` into the search bar. Press **Install** button on the result `TerosHDL`.
 
    It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed.
 
