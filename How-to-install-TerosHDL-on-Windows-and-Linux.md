@@ -56,3 +56,15 @@ TBD
 * Zobrazit simulaci (na Windows mi funguje pouze VCDrom, na Linuxu vše) tlačítkem `Run with GUI` u zvoleného testbenche/topu
   Pozn.: Soubor `waveform.vcd` s vytvořeným průběhem se nachází v `YOUR_HOME_USER_FOLDER/.teroshdl/build` a lze ho "ručně" načíst do GTKWave
 * Dokumentace ke zdrojovému designu se vygeneruje ikonou `Module documentation Preview` v levém horním rohu otevřeného zdrojáku
+
+#### Tested on operating systems
+
+| **Version**                | **Date (YYYY-MM-DD)** | **Note**    |
+| :------------------------- | :-------------------: | :---------- |
+| Windows 10                 | 2022-04-12            | Lab SC 6.61 |
+| Linux Mint 20.3 (Una)      | 2022-04-05            | Office      |
+
+```bash
+# FYI: How to check OS version in Linux
+cat /etc/os-release
+```
