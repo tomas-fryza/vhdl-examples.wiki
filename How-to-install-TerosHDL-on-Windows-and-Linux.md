@@ -43,12 +43,12 @@
 
    1. **General > Select a tool, framework, simulator...**: `Ghdl`
    2. **General > Select the waveform viewer**: `VCDrom`
-   3. **GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` (on Windows) or `/usr/bin/` (on Linux)
+   3. **GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` on Windows or `/usr/bin/` on Linux
    4. **GHDL > analyze options**: `--ieee=standard,--std=02`
    5. **Formatter settings > VHDL formatter**: `Standalone`
    6. **Formatter settings > VHDL standalone formatter > Indentation**:     (four spaces:)
-   7. If Vivado is installed, then: **Vivado > Installation path**: `C:\APPZ\Xilinx\Vivado\2020.2\bin` (on Windows) or `/home/fryza/bin/Xilinx/Vivado/2018.3/bin` (on Linux)
-   8. If Vivado is installed, then: **Vivado > Part**: `xc7a50ticsg324-1L` (device from Nexys A7-50T board)
+   7. If Vivado is installed, then: **Vivado > Installation path**: `C:\APPZ\Xilinx\Vivado\2020.2\bin` on Windows or `/home/your-home-folder/bin/Xilinx/Vivado/2018.3/bin` on Linux
+   8. If Vivado is installed, then: **Vivado > Part**: `xc7a50ticsg324-1L` (it is the device on Nexys A7-50T board, we are using in the course)
    9. Click on button **Apply and close**
 
 9. Create a new project and simulate.
