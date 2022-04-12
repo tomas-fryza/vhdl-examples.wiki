@@ -1,73 +1,54 @@
 TBD
 
-Windows:
-========
-Stáhnout a nainstalovat Python: https://www.python.org/
-Spustit terminál (Start --> cmd) nebo Git Bash (je součástí gitu) a stáhnout všechny potřebné balíčky:
-pip3 install teroshdl
+1. Download and install [Python](https://www.python.org/downloads/).
 
-Download and install make for Windows (make-3.81.exe) to default path. If other path used (such as `C:\APPZ\VHDL\GnuWin32\bin`), make sure to add it to PATH Environment Variables... and restart computer
-http://gnuwin32.sourceforge.net/packages/make.htm
+### Version: Windows
+2. Start Command Line Tool (**Start --> cmd**) or Terminal on Linux and install all required packages.
 
-Download and unzip ghdl for Windows (ghdl-0.37-mingw32-mcode.zip) to `C:\APPZ\VHDL` (Žádné mezery ani diakritika v cestě!)
-https://github.com/ghdl/ghdl/releases
+   ```bash
+   pip3 install teroshdl
+   ```
 
-Download and unzip gtkwave for Windows to `C:/APPZ/VHDL` (Žádné mezery ani diakritika v cestě!)
-https://sourceforge.net/projects/gtkwave/files/latest/download
+3. Download and install [`make` for Windows](http://gnuwin32.sourceforge.net/packages/make.htm) (`make-3.81.exe`) to default path. If other path used (such as `C:\APPZ\VHDL\GnuWin32\bin`), make sure you add it to `PATH` Environment Variables... and restart the computer.
 
-https://terostechnology.github.io/terosHDLdoc/about/installing.html
-Download and install VSCode: https://code.visualstudio.com/
-Open VSCode, in Extensions (Ctrl+Shift+X) search for `TerosHDL` and install it.
+4. Download and unzip [`ghdl` for Windows](https://github.com/ghdl/ghdl/releases) (ghdl-0.37-mingw32-mcode.zip) to `C:\APPZ\VHDL` (NEVER use accented symbols and spaces in the path to program.)
 
-konfigurace Terosu ve VSCode (zobrazit TerosHDL ikonou na levé straně okna + spustit konfiguraci "ozubeným kolem" nahoře):
-General --> Select a tool, framework, simulator...: Ghdl
-General --> Select the waveform viewer: VCDrom (Poz.: GTKWave mi následně nešlo přímo spustit z prostředí VSCode, i když "ručně" funguje?!)
-GHDL --> Installation path: C:\APPZ\VHDL\0.37-mingw32-mcode\bin
-GHDL --> analyze options: --ieee=standard,--std=02
-Pozn.: Tohle je kombinace knihoven / VHDL verze, která mi fungovala pro projekty co mám v BPC-DE1
-Formatter settings --> VHDL formatter: Stanalone
-Formatter settings --> VHDL stanalone formatter --> Indentation:     (4x mezera:)
-Vivado --> Installation path: /home/fryza/bin/Xilinx/Vivado/2018.3/bin (pozor, cesta pro Linux)
-Vivado --> Part: xc7a50ticsg324-1L (pozor, toto je device z Nexys A7-50T)
-
-Vytvoření nového projektu + simulace:
-* tlačítko "+" v menu **TerosHDL Projects --> Empty project** a zadat název
-* do nového projektu vložit EXISTUJÍCÍ zdrojové soubory z disku tlačítkem "+" vedle názvu projektu --> Select files from browser (Žádné mezery ani diakritika v cestě!)
-* **Select project** tlačítkem "fajfky"
-* Označit testbench soubor tlačítkem **Set as Top**
-* Spustit kompilaci tlačítkem `Start` v horní nabídce **TEROSHDL: PROJECT MANAGER** nebo v části **Run list** tlačítkem `Run` u zvoleného testbenche/topu
-* Zobrazit simulaci (na Windows mi funguje pouze VCDrom, na Linuxu vše) tlačítkem `Run with GUI` u zvoleného testbenche/topu
-  Pozn.: Soubor `waveform.vcd` s vytvořeným průběhem se nachází v `YOUR_HOME_USER_FOLDER/.teroshdl/build` a lze ho "ručně" načíst do GTKWave
-* Dokumentace ke zdrojovému designu se vygeneruje ikonou `Module documentation Preview` v levém horním rohu otevřeného zdrojáku
+5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) to `C:/APPZ/VHDL` (NEVER use accented symbols and spaces in the path to program.)
 
 
-Linux:
-======
-https://terostechnology.github.io/terosHDLdoc/about/requirements.html
-pip3 install teroshdl
+### Version: Linux
+2. Start Terminal (typically `Ctrl+Alt+T`) and install all required packages.
 
-sudo apt-get install make ghdl gtkwave
+   ```bash
+   # Download and install Python packages
+   pip3 install teroshdl
+   # Download and install required tools
+   sudo apt-get install make ghdl gtkwave
+   ```
 
-(TODO: https://terostechnology.github.io/terosHDLdoc/netlist/configuration.html
-sudo apt-get install yosys
-)
+### Both versions
+6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
-https://terostechnology.github.io/terosHDLdoc/about/installing.html
-Download and install VSCode: https://code.visualstudio.com/
-Open VSCode, in Extensions (Ctrl+Shift+X) search for `TerosHDL` and install it.
+7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+shift+X**, and then typing `TerosHDL` into the search bar. Press **Install** button on the result `TerosHDL`.
 
-konfigurace Terosu ve VSCode (zobrazit TerosHDL ikonou na levé straně okna + spustit konfiguraci "ozubeným kolem" nahoře):
-General --> Select a tool, framework, simulator...: Ghdl
-General --> Select the waveform viewer: VCDrom (Poz.: GTKWave mi následně nešlo přímo spustit z prostředí VSCode, i když "ručně" funguje?!)
-GHDL --> Installation path: /usr/bin/
-GHDL --> analyze options: --ieee=standard,--std=02
-Pozn.: Tohle je kombinace knihoven / VHDL verze, která mi fungovala pro projekty co mám v BPC-DE1
-Formatter settings --> VHDL formatter: Stanalone
-Formatter settings --> VHDL stanalone formatter --> Indentation:     (4x mezera:)
-Vivado --> Installation path: /home/fryza/bin/Xilinx/Vivado/2020.2/bin/
-Vivado --> Part: xc7a50ticsg324-1L (pozor, toto je device z Nexys A7-50T)
+   It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed.
 
-Vytvoření nového projektu + simulace:
+8. Configure TerosHDL:
+
+   1. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set the following:
+   2. **General --> Select a tool, framework, simulator...**: `Ghdl`
+   3. **General --> Select the waveform viewer**: `VCDrom`
+   4. **GHDL --> Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` (on Windows) or `/usr/bin/` (on Linux)
+   5. **GHDL --> analyze options**: `--ieee=standard,--std=02`
+   6. **Formatter settings --> VHDL formatter**: `Standalone`
+   7. **Formatter settings --> VHDL stanalone formatter --> Indentation**:     (four spaces:)
+   8. If Vivado is installed, then: **Vivado --> Installation path**: `/home/fryza/bin/Xilinx/Vivado/2018.3/bin` (on Linux)
+   9. If Vivado is installed, then: **Vivado --> Part**: `xc7a50ticsg324-1L` (device from Nexys A7-50T board)
+
+9. Create a project and simulate:
+
+TBD
+
 * tlačítko "+" v menu **TerosHDL Projects --> Empty project** a zadat název
 * do nového projektu vložit EXISTUJÍCÍ zdrojové soubory z disku tlačítkem "+" vedle názvu projektu --> Select files from browser (Žádné mezery ani diakritika v cestě!)
 * **Select project** tlačítkem "fajfky"
