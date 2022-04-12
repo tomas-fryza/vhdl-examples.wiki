@@ -1,7 +1,7 @@
 ### On Windows
 1. Download and install [Python](https://www.python.org/downloads/).
 
-2. Start Command Prompt **Start > cmd** and install all required packages for [TerosHDL](https://terostechnology.github.io/terosHDLdoc/) using Python package manager.
+2. Start Command Prompt **Start > cmd** and use the Python package manager to install all required [TerosHDL](https://terostechnology.github.io/terosHDLdoc/) packages.
 
    ```bash
    pip3 install teroshdl
