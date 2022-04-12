@@ -73,7 +73,7 @@
 
       ![TerosHDL run](Images/teroshdl_run.png)
 
-   6. To display the simulated waveform, click on **Run with GUI** button. You can move the waveform by pressing `Shift` key and scrolling the mouse wheel, or you can zoom it by pressing `Ctrl` and scrolling the mouse. Note: The `waveform.vcd` file with is located in `YOUR_HOME_FOLDER/.teroshdl/build`.
+   6. To display the simulated waveform, click on **Run with GUI** button. You can move the waveform by pressing `Shift` key and scrolling the mouse wheel, or you can zoom it by pressing `Ctrl` and scrolling the mouse. Note: The `waveform.vcd` file with is located in `your-home-folder/.teroshdl/build`.
 
       ![TerosHDL waveform](Images/teroshdl_waveform.png)
 
