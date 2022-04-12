@@ -22,6 +22,9 @@ Vivado
 * [Install 2020.1 on Linux](How-to-Install-Vivado-2020.1-on-Linux)
 * [Install 2018.3 on Linux](How-to-Install-Vivado-2018.3-on-Linux)
 
+TerosHDL
+* [HOW-TO install]()
+
 ISE 14.7
 * [Create new project](How-to-create-a-new-project-in-ISE)
 * [Simulation](How-to-Simulate-Your-Design-in-ISE)
