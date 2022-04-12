@@ -23,7 +23,7 @@ Vivado
 * [Install 2018.3 on Linux](How-to-Install-Vivado-2018.3-on-Linux)
 
 TerosHDL
-* [HOW-TO install]()
+* [Install TerosHDL](How-to-install-TerosHDL-on-Windows-and-Linux)
 
 ISE 14.7
 * [Create new project](How-to-create-a-new-project-in-ISE)
