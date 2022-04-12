@@ -1,9 +1,7 @@
-TBD
-
+### Version: Windows
 1. Download and install [Python](https://www.python.org/downloads/).
 
-### Version: Windows
-2. Start Command Line Tool (**Start --> cmd**) or Terminal on Linux and install all required packages.
+2. Start Command Line Tool (**Start --> cmd**) and install all required packages.
 
    ```bash
    pip3 install teroshdl
@@ -15,8 +13,9 @@ TBD
 
 5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) to `C:/APPZ/VHDL` (NEVER use accented symbols and spaces in the path to program.)
 
-
 ### Version: Linux
+1. Download and install [Python](https://www.python.org/downloads/).
+
 2. Start Terminal (typically `Ctrl+Alt+T`) and install all required packages.
 
    ```bash
@@ -27,13 +26,13 @@ TBD
    ```
 
 ### Both versions
-6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
+1. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
-7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+shift+X**, and then typing `TerosHDL` into the search bar. Press **Install** button on the result `TerosHDL`.
+2. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+shift+X**, and then typing `TerosHDL` into the search bar. Press **Install** button on the result `TerosHDL`.
 
    It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed.
 
-8. Configure TerosHDL:
+3. Configure TerosHDL:
 
    1. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set the following:
    2. **General --> Select a tool, framework, simulator...**: `Ghdl`
@@ -45,7 +44,7 @@ TBD
    8. If Vivado is installed, then: **Vivado --> Installation path**: `/home/fryza/bin/Xilinx/Vivado/2018.3/bin` (on Linux)
    9. If Vivado is installed, then: **Vivado --> Part**: `xc7a50ticsg324-1L` (device from Nexys A7-50T board)
 
-9. Create a project and simulate:
+4. Create a project and simulate:
 
 TBD
 
