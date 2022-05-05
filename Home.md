@@ -70,6 +70,8 @@ Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: cr
 
 [Teros HDL](https://terostechnology.github.io/terosHDLdoc/) is an open-source IDE for FPGA.
 
+[CodeBeautify](https://codebeautify.org/) is an online Code Beautifier and Code Formatter that allows you to beautify your source code. It also provides lots of tools that help to save developer's time. Use search to find more tools.
+
 [Sigasi Studio](https://www.sigasi.com/) guides you through complex code designs. With instant feedback on errors and auto-completion suggestions. Reducing development time and helping you and your team write better VHDL, Verilog and SystemVerilog code.
 
 [GitKraken](https://www.gitkraken.com/) now offers Git novices and pros a consistent experience across Mac, Windows and Linux. And makes Git operations not only performant and efficient, but understandable, visual, and perhaps even just a little bit...fun!
