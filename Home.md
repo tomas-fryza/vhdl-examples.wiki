@@ -79,3 +79,5 @@ Online [LaTeX Equation](https://www.codecogs.com/latex/eqneditor.php) editor: cr
 [Sturdy](https://getsturdy.com/) is an open-source version control platform that allows you to interact with your code at a higher abstraction level. This provides an ergonomic, real-time workflow for individuals and teams.
 
 [JLCPCB](https://jlcpcb.com/) (JiaLiChuang (HongKong) Co., Limited), is the largest PCB prototype enterprise in China and a high-tech manufacturer specializing in quick PCB prototype and small-batch PCB production.
+
+[Mentimeter](https://www.mentimeter.com/) Easy-to-build presentations, interactive Polls, Quizzes, and Word Clouds mean more participation and less stress.
