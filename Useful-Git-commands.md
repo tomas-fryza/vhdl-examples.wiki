@@ -14,6 +14,7 @@ Some useful commands for git that are good to remember.
 | `merge`  | `git merge` | Approves merge changes with local repository |
 | `log`    | `git log --summary` | View detailed changes |
 |          | `git log --oneline` | View changes (briefly) |
+| `branch` | `git branch -a` | List all local and remote branches (asterisk denotes the current branch) |
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
