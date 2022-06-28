@@ -17,7 +17,7 @@ Some useful commands for git that are good to remember.
 | `branch` | `git branch -a` | List all local and remote branches (asterisk denotes the current branch) |
 | `checkout` | `git checkout <existing_branch>` | Switch branch |
 |            | `git checkout -b <new_branch>` | Switch to new branch |
-|            | `git checkout master`\\`git merge <existing_branch>` | Update main branch with branch's changes |
+|            | `git checkout master`\newline `git merge <existing_branch>` | Update main branch with branch's changes |
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
