@@ -15,6 +15,8 @@ Some useful commands for git that are good to remember.
 | `log`    | `git log --summary` | View detailed changes |
 |          | `git log --oneline` | View changes (briefly) |
 | `branch` | `git branch -a` | List all local and remote branches (asterisk denotes the current branch) |
+| `checkout` | `git checkout <existing_branch>` | Switch branch |
+|            | `git checkout -b <new_branch>` | Switch to new branch |
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
