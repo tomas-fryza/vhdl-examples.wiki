@@ -57,5 +57,6 @@
 
 | **Version** | **Result (yyyy-mm-dd)** | **Note**    |
 | :---------- | :---------------------: | :---------- |
+| Windows 10  | OK (2022-09-09)         | Lab SC 6.61 |
 | Windows 10  | OK (2022-02-20)         | Home office |
 | Windows 10  | OK (2021-02-19)         | Lab SC 6.61 |
