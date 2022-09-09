@@ -50,7 +50,7 @@
    1. **General > Enable show TerosHDL console**: check
    2. **General > Select a tool, framework, simulator...**: `Ghdl`
    3. **General > Select the waveform viewer**: `VCDrom`
-   4. **GHDL > Installation path**: `C:\APPZ\VHDL\GnuWin32\bin` on Windows or `/usr/bin/` on Linux
+   4. **GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` on Windows or `/usr/bin/` on Linux
    5. **GHDL > analyze options**: `--ieee=standard,--std=02`
    6. **Formatter settings > VHDL formatter**: `Standalone`
    7. **Formatter settings > VHDL standalone formatter > Indentation**:     (four spaces:)
