@@ -34,8 +34,7 @@
    sudo apt-get install make ghdl gtkwave
    ```
 
-### On both versions
-
+### Continue on both systems
 6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
 7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+Shift+X**, and then typing `teros` into the search bar. Press **Install** button on the result `TerosHDL`.
