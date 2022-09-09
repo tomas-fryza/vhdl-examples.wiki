@@ -58,7 +58,7 @@
    7. **Formatter settings > VHDL standalone formatter > Indentation**: 4
    8. Click on button **Apply and close**
 
-# Create a new project and simulate
+# Create a new project and simulate it
 
    1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name
 
