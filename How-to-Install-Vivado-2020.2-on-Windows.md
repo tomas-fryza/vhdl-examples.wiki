@@ -1,4 +1,4 @@
-### Installation
+## Installation
 
 1. Download Xilinx Unified Installer 2020.2: [Windows Self Extracting Web Installer](https://www.xilinx.com/support/download.html) (EXE - 248.44 MB). You will need a Xilinx account to do so.
 
@@ -32,7 +32,7 @@
 
 5. Run Vivado and follow instructions to [create and simulate](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado) new project.
 
-### Nexys A7 board support
+## Install Nexys A7 board support
 
 1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
 
@@ -40,7 +40,7 @@
 
 3. Run Vivado and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
 
-### Known issues and recommendations
+## Known issues and recommendations
 
 1. Never use accented symbols and spaces in the path to program and project folder. Only letters of the English alphabet, numbers, underscores, (dash) are safe.
 
