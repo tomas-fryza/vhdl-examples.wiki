@@ -34,7 +34,7 @@
 
 # Install Nexys A7 board support
 
-1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
+1. Add board definition files for Nexys A7, we are using in the lab. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master\new\board_files\` to your Vivado installation folder `YOUR_VIVADO_LOCATION\2020.2\data\boards\board_files\`.
 
 2. Install Windows communication drivers. From Digilent Adept 2 software, [download latest Windows](https://digilent.com/reference/software/adept/start) version of **System**. Install the tools.
 
