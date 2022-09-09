@@ -58,7 +58,7 @@
    9. If Vivado is installed, then: **Vivado > Part**: `xc7a50ticsg324-1L` (it is the device on Nexys A7-50T board, we are using in the course)
    10. Click on button **Apply and close**
 
-9. Create a new project and simulate.
+### Create a new project and simulate
 
    1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name
 
