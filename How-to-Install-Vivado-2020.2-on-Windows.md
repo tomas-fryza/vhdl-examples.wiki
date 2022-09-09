@@ -11,20 +11,20 @@
 
 3. Run the installer.
 
-   * Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
-   * Select **Download and Install Now**.
-   * Select **Vivado** product to install.
-   * Select **Vivado HL WebPACK** edition to install.
-   * Customize your installation be selecting only **Vivado Design Suite**, **Artix-7** devices, and let **Enable WebTalk for Vivado...** checked.
+   1. Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
+   2. Select **Download and Install Now**.
+   3. Select **Vivado** product to install.
+   4. Select **Vivado HL WebPACK** edition to install.
+   5. Customize your installation be selecting only **Vivado Design Suite**, **Artix-7** devices, and let **Enable WebTalk for Vivado...** checked.
 
       ![vivado_customize](Images/vivado_2020-2_customize_win.png)
 
-   * Accept all license agreements.
-   * Select the installation directory, such as: `C:\APPZ\Xilinx` (Admin privileges needed).
+   6. Accept all license agreements.
+   7. Select the installation directory, such as: `C:\APPZ\Xilinx` (Admin privileges needed).
 
       ![vivado_directory](Images/vivado_2020-2_directory_win.png)
 
-   * Click **Next >** button and install the tool.
+   8. Click **Next >** button and install the tool.
 
 4. **IMPORTANT, DO NOT START VIVADO YET!** Add exception to your [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions) or [Avast](https://support.avast.com/en-ww/article/Antivirus-scan-exclusions) antivirus software for Vivado install folder and your project folder. ESET probably does not need to be set up.
 
