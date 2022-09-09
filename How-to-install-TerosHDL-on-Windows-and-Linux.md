@@ -97,13 +97,16 @@ You can apply formatter settings to open VHDL file by **Format** check symbol in
    1. **General > Select as tool, framework, simulator...**: `Vivado`
    2. **Vivado > Installation path**: `C:\APPZ\Xilinx\Vivado\2020.2\bin` on Windows or `/home/your-home-folder/bin/Xilinx/Vivado/2020.2/bin` on Linux
    3. **Vivado > Part**: `xc7a50ticsg324-1L` (it is the device on Nexys A7-50T board, we are using in the course)
-   4. Note that in your project, there must be design `*.vhd` file(s) and constrains `*.xdc` file.
-   5. If you have multiple projects, select the one to implement by **Select project** check symbol.
 
-      ![TerosHDL select project](Images/teroshdl_select_project.png)
+2. Note that in your project, there must be design `*.vhd` file(s) and constrains `*.xdc` file.
 
-   6. Select top level file to implement (not the testbench!) by **Set as Top** check symbol.
-   7. Connect your FPGA board and run the implementation process by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file. Note that the whole process may take several minutes.
+3. If you have multiple projects, select the one to implement by **Select project** check symbol.
+
+   ![TerosHDL select project](Images/teroshdl_select_project.png)
+
+4. Select top level file to implement (not the testbench!) by **Set as Top** check symbol.
+
+5. Connect your FPGA board and run the implementation process by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file. Note that the whole process may take several minutes.
 
 #### Tested on operating systems
 
