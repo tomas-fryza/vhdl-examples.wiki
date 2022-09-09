@@ -1,4 +1,4 @@
-### On Windows
+### Installation on Windows
 
 1. Download and install [Python](https://www.python.org/downloads/).
 
@@ -23,7 +23,7 @@
 
 5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) (`gtkwave-3.3.100-bin-win32.zip`) to `C:/APPZ/VHDL`.
 
-### On Linux
+### Installation on Linux
 
 1. Download and install [Python](https://www.python.org/downloads/).
 
@@ -36,7 +36,7 @@
    sudo apt-get install make ghdl gtkwave
    ```
 
-### Continue on both systems
+### Installation continues on both systems
 6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
 7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+Shift+X**, and then typing `teros` into the search bar. Press **Install** button on the result `TerosHDL`.
@@ -45,7 +45,7 @@
 
    It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed.
 
-8. Configure TerosHDL. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set the following:
+8. Configure TerosHDL. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set/check the following:
 
    ![TerosHDL configuration](Images/teroshdl_configure.png)
 
@@ -55,12 +55,10 @@
    4. **GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` on Windows or `/usr/bin/` on Linux
    5. **GHDL > analyze options**: `--ieee=standard,--std=02`
    6. **Formatter settings > VHDL formatter**: `Standalone`
-   7. **Formatter settings > VHDL standalone formatter > Indentation**:     (four spaces:)
-   8. If Vivado is installed, then: **Vivado > Installation path**: `C:\APPZ\Xilinx\Vivado\2020.2\bin` on Windows or `/home/your-home-folder/bin/Xilinx/Vivado/2018.3/bin` on Linux
-   9. If Vivado is installed, then: **Vivado > Part**: `xc7a50ticsg324-1L` (it is the device on Nexys A7-50T board, we are using in the course)
-   10. Click on button **Apply and close**
+   7. **Formatter settings > VHDL standalone formatter > Indentation**: 4
+   8. Click on button **Apply and close**
 
-### Create a new project and simulate
+# Create a new project and simulate
 
    1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name
 
@@ -86,9 +84,26 @@
 
       ![TerosHDL waveform](Images/teroshdl_waveform.png)
 
-   7. You can apply formatter settings to open VHDL file by **Format** check symbol in upper margin or you can generate the documentation by **Module generation preview** symbol.
+# Generate documentation
 
-      ![TerosHDL format](Images/teroshdl_format.png)
+You can apply formatter settings to open VHDL file by **Format** check symbol in upper margin or you can generate the documentation by **Module generation preview** symbol.
+
+   ![TerosHDL format](Images/teroshdl_format.png)
+
+# Implement design using Vivado
+
+1. In **TerosHDL configuration** change the following:
+
+   1. **General > Select as tool, framework, simulator...**: `Vivado`
+   2. **Vivado > Installation path**: `C:\APPZ\Xilinx\Vivado\2020.2\bin` on Windows or `/home/your-home-folder/bin/Xilinx/Vivado/2020.2/bin` on Linux
+   3. **Vivado > Part**: `xc7a50ticsg324-1L` (it is the device on Nexys A7-50T board, we are using in the course)
+   4. Note that in your project, there must be design `*.vhd` file(s) and constrains `*.xdc` file.
+   5. If you have multiple projects, select the one to implement by **Select project** check symbol.
+
+      ![TerosHDL select project](Images/teroshdl_select_project.png)
+
+   6. Select top level file to implement (not the testbench!) by **Set as Top** check symbol.
+   7. Connect your FPGA board and run the implementation process by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file. Note that the whole process may take several minutes.
 
 #### Tested on operating systems
 
