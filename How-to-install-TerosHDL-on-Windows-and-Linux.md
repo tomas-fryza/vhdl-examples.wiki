@@ -101,7 +101,7 @@ You can apply formatter settings to open VHDL file by **Format** check symbol in
    2. **Vivado > Installation path**: `C:\APPZ\Xilinx\Vivado\2020.2\bin` on Windows or `/home/your-home-folder/bin/Xilinx/Vivado/2020.2/bin` on Linux
    3. **Vivado > Part**: `xc7a50ticsg324-1L` (it is the device on Nexys A7-50T board, we are using in the course)
 
-2. Note that in your project, there must be design `*.vhd` file(s) and constrains `*.xdc` file.
+2. Note that in your project, there must be design `*.vhd` file(s) and constrains `*.xdc` file, such as [nexys-a7-50t.xdc](https://raw.githubusercontent.com/Digilent/digilent-xdc/master/Nexys-A7-50T-Master.xdc). Do not forget to uncomment the lines corresponding to used pins.
 
 3. If you have multiple projects, select the one to implement by **Select project** check symbol.
 
