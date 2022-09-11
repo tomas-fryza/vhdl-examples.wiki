@@ -17,7 +17,7 @@
 
 3. Download and install [make for Windows](http://gnuwin32.sourceforge.net/packages/make.htm) (`make-3.81.exe`) to `C:\APPZ\VHDL` (NEVER use accented symbols and spaces in the path to program). Add folder `C:\APPZ\VHDL\GnuWin32\bin` to System variable `PATH` in Environment Variables... and restart the computer.
 
-   > Hint: In Windows 10 start `Settings` application, select `About`, `Advanced system settings`, and click on button `Environment Variables...`.
+   > Hint: In Windows 10 start `Settings` application, select `About`, `Advanced system settings`, and click on button `Environment Variables...`
    >
    > ![Windows environmental variables](Images/environment_path.png)
    >
