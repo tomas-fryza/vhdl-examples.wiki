@@ -1,3 +1,11 @@
+
+* [Installation on Windows](#Installation-on-Windows)
+* [Installation on Linux](#Installation-on-Linux)
+* [Installation continues on both systems](#Installation-continues-on-both-systems)
+* [Create a new project and simulate it](#Create-a-new-project-and-simulate-it)
+* [Generate documentation](#Generate-documentation)
+* [Implement design using Vivado](#Implement-design-using-Vivado)
+
 ### Installation on Windows
 
 1. Download and install [Python](https://www.python.org/downloads/).
@@ -40,6 +48,7 @@
    ```
 
 ### Installation continues on both systems
+
 6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
 7. Run Visual Studio Code, open up the extensions viewer in menu **View > Extensions Ctrl+Shift+X**, and then typing `teros` into the search bar. Press **Install** button on the result `TerosHDL`.
@@ -63,7 +72,7 @@
 
 # Create a new project and simulate it
 
-   1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name `comparator`.
+   1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name, such as `comparator`.
 
       ![TerosHDL new project](Images/teroshdl_project.png)
 
