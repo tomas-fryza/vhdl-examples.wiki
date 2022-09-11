@@ -15,9 +15,12 @@
    pip3 install teroshdl
    ```
 
-3. Download and install [make for Windows](http://gnuwin32.sourceforge.net/packages/make.htm) (`make-3.81.exe`) to `C:\APPZ\VHDL` (NEVER use accented symbols and spaces in the path to program). Add folder `C:\APPZ\VHDL\GnuWin32\bin` to `PATH` Environment Variables... and restart the computer.
+3. Download and install [make for Windows](http://gnuwin32.sourceforge.net/packages/make.htm) (`make-3.81.exe`) to `C:\APPZ\VHDL` (NEVER use accented symbols and spaces in the path to program). Add folder `C:\APPZ\VHDL\GnuWin32\bin` to System variable `PATH` in Environment Variables... and restart the computer.
 
-   ![Windows environmental variables](Images/environment.png)
+   > Hint: In Windows 10 start `Settings` application, select `About`, `Advanced system settings`, and click on button `Environment Variables...`.
+   >
+   > ![Windows environmental variables](Images/environment_path.png)
+   >
 
 4. Download and unzip [ghdl for Windows](https://github.com/ghdl/ghdl/releases/tag/v0.37) (`ghdl-0.37-mingw32-mcode.zip`) to `C:\APPZ\VHDL`.
 
