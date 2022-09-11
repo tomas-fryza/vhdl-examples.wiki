@@ -107,7 +107,7 @@ You can apply formatter settings to open VHDL file by **Format** check symbol in
 
    ![TerosHDL select project](Images/teroshdl_select_project.png)
 
-4. Select top level file to implement (not the testbench!) by **Set as Top** check symbol.
+4. Select the top level *.vhd file to implement (not the testbench!) by **Set as Top** check symbol.
 
 5. Connect your FPGA board and run the implementation process by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file. Note that the whole process may take several minutes.
 
