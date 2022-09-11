@@ -63,11 +63,11 @@
 
 # Create a new project and simulate it
 
-   1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name
+   1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name `comparator`.
 
       ![TerosHDL new project](Images/teroshdl_project.png)
 
-   2. Create or copy source VHDL files in any project folder on the disk. **Do NOT use accented symbols and spaces in the path to project folder!** Click on `plus` symbol on your new project and add existing files to in by **Select files from browser**.
+   2. Create or copy source VHDL files ([design.vhd](https://edaplayground.com/x/5uu3) and [testbench.vhd](https://edaplayground.com/x/5uu3)) to any project folder on the disk. **Do NOT use accented symbols and spaces in the path to project folder!** Click on `plus` symbol on your new project and add existing files to in by **Select files from browser**.
 
       ![TerosHDL add files](Images/teroshdl_add_files.png)
 
