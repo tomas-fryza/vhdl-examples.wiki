@@ -22,6 +22,12 @@ Some useful commands for git that are good to remember.
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
+Setting username and email for a single repository:
+```shell
+$ git config user.name "your-git-user-name"
+$ git config user.email "your-email@address.com"
+```
+
 List global git parameters:
 ```shell
 $ git config --global --list
