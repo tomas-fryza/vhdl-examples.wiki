@@ -44,6 +44,8 @@
 
 [diagrams.net](https://app.diagrams.net/) is open source, online, desktop and container deployable diagramming software.
 
+[Tinkercad](https://www.tinkercad.com/) is a free web app for 3D design, electronics, and coding.
+
 [WaveDrom](https://wavedrom.com/) draws your Timing Diagram or Waveform from simple textual description. It comes with description language, rendering engine and the editor.
 
 [yEd Live](https://www.yworks.com/products/yed-live) editor is powered by yFiles for HTML. It provides all of the graph related features like neat visualizations, intuitive graph interaction, powerful layouts and many more.
