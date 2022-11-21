@@ -20,7 +20,7 @@ Useful git commands to remember:
 |            | `git checkout -b <new_branch>` | Switch to new branch |
 |            | `git checkout master` <br /> `git merge <existing_branch>` | Update main branch with branch's changes |
 
-![git](images/git_basics.png)
+![git](Images/git_basics.png)
 
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
