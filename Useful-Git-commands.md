@@ -1,8 +1,8 @@
-Some useful commands for git that are good to remember.
+Useful git commands to remember:
 
 | **Command** | **Example** | **Description** |
 | :-: | :-- | :-- |
-| `clone`  | `git clone https://github.com/tomas-fryza/Digital-electronics-1` | Create a local copy of a remote repository |
+| `clone`  | `git clone https://github.com/tomas-fryza/digital-electronics-1` | Create a local copy of a remote repository |
 | `pull`   | `git pull` | Update local repository and working folder to the newest commit |
 | `status` | `git status` | Display the state of the working directory and the staging area |
 |          | `git status -s` | Give the output in the short-format |
@@ -20,20 +20,25 @@ Some useful commands for git that are good to remember.
 |            | `git checkout -b <new_branch>` | Switch to new branch |
 |            | `git checkout master` <br /> `git merge <existing_branch>` | Update main branch with branch's changes |
 
+![git](images/git_basics.png)
+
 A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
 Setting username and email for a single repository:
+
 ```shell
 $ git config user.name "your-git-user-name"
 $ git config user.email "your-email@address.com"
 ```
 
 List global git parameters:
+
 ```shell
 $ git config --global --list
 ```
 
 Clear global username/email:
+
 ```shell
 $ git config --global --unset-all user.name
 $ git config --global --unset-all user.email
