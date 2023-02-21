@@ -31,7 +31,7 @@
 
       ![vivado_directory](Images/vivado_2020-2_directory.png)
 
-   * Click **Next >** button and install the tool.
+   * Click **Next >** button and install the tool. The installation process will take tens of minutes to complete.
 
 4. Ubuntu 20.04 users can also install needed libraries:
 
