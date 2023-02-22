@@ -125,6 +125,7 @@ You can apply formatter settings to open VHDL file by **Format** check symbol in
 
 | **Version**                | **Date (YYYY-MM-DD)** | **Note**    |
 | :------------------------- | :-------------------: | :---------- |
+| Linux Mint 21.1 (Vera)     | 2023-02-22            | Office      |
 | Windows 10                 | 2022-10-17            | Office      |
 | Windows 10                 | 2022-09-09            | Lab SC 6.61 |
 | Windows 10                 | 2022-04-12            | Lab SC 6.61 |
