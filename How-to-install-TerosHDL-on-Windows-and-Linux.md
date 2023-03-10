@@ -133,8 +133,8 @@ You can apply formatter settings to open VHDL file by **Format** check symbol in
 
 ```bash
 # FYI: How to check OS version in Linux
-cat /etc/os-release
+$ cat /etc/os-release
 
 # Or by Neofetch
-neofetch
+$ neofetch
 ```
