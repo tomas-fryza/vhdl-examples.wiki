@@ -118,4 +118,7 @@
 ~~~bash
 # FYI: How to check OS version in Linux
 $ cat /etc/os-release
+
+# Or by Neofetch
+$ neofetch
 ~~~
