@@ -15,7 +15,8 @@ Useful git commands to remember:
 | `log`    | `git log --summary` | View detailed changes |
 |          | `git log --oneline` | View changes (briefly) |
 | `branch` | `git branch -a` | List all local and remote branches (asterisk denotes the current branch) |
-|          | `git branch -d <existing_branch>` | Delete branch |
+|          | `git branch -d <existing_local_branch>` | Delete local branch |
+|          | `git push origin --delete <existing_remote_branch>` | Delete remote branch |
 | `checkout` | `git checkout <existing_branch>` | Switch branch |
 |            | `git checkout -b <new_branch>` | Switch to new branch |
 |            | `git checkout master` <br /> `git merge <existing_branch>` | Update main branch with branch's changes |
