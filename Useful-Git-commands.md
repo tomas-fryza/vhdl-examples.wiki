@@ -14,6 +14,8 @@ Useful git commands to remember:
 | `merge`  | `git merge` | Approves merge changes with local repository |
 | `log`    | `git log --summary` | View detailed changes |
 |          | `git log --oneline` | View changes (briefly) |
+
+## Using branches
 | `branch` | `git branch -a` | List all local and remote branches (asterisk denotes the current branch) |
 |          | `git branch -d <existing_local_branch>` | Delete local branch |
 |          | `git push origin --delete <existing_remote_branch>` | Delete remote branch |
