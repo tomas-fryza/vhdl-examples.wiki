@@ -13,7 +13,7 @@
 | `log`    | `git log --summary` | View detailed changes |
 |          | `git log --oneline` | View changes (briefly) |
 
-## Using branches
+### Using branches
 | **Command** | **Example** | **Description** |
 | :-: | :-- | :-- |
 | `branch` | `git branch -a` | List all local and remote branches (asterisk denotes the current branch) |
