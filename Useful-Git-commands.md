@@ -13,7 +13,11 @@
 | `log`    | `git log --summary` | View detailed changes |
 |          | `git log --oneline` | View changes (briefly) |
 
-### Using branches
+![git](Images/git_basics.png)
+
+A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
+
+## Using branches
 | **Command** | **Example** | **Description** |
 | :-: | :-- | :-- |
 | `branch` | `git branch -a` | List all local and remote branches (asterisk denotes the current branch) |
@@ -22,10 +26,6 @@
 | `checkout` | `git checkout <existing_branch>` | Switch branch |
 |            | `git checkout -b <new_branch>` | Switch to new branch |
 |            | `git checkout master` <br /> `git merge <existing_branch>` | Update main branch with branch's changes |
-
-![git](Images/git_basics.png)
-
-A detailed description of all git commands can be found [here](https://github.com/joshnh/Git-Commands).
 
 ## Useful settings
 
