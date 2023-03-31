@@ -24,7 +24,7 @@ Vivado
 
 VHDL simulators
 * [TerosHDL](How-to-install-TerosHDL-on-Windows-and-Linux)
-* [ghdl + GtkWave](xxx)
+* [ghdl + GtkWave](How-to-install-ghdl-on-Windows-and-Linux)
 
 ISE 14.7
 * [Create new project](How-to-create-a-new-project-in-ISE)
