@@ -22,8 +22,9 @@ Vivado
 * [Install 2020.1 on Linux](How-to-Install-Vivado-2020.1-on-Linux)
 * [Install 2018.3 on Linux](How-to-Install-Vivado-2018.3-on-Linux)
 
-TerosHDL
-* [Install TerosHDL](How-to-install-TerosHDL-on-Windows-and-Linux)
+Simulators
+* [TerosHDL](How-to-install-TerosHDL-on-Windows-and-Linux)
+* [ghdl + GtkWave](xxx)
 
 ISE 14.7
 * [Create new project](How-to-create-a-new-project-in-ISE)
