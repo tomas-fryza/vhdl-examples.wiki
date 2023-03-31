@@ -10,7 +10,7 @@
 
 ### Installation on Linux
 
-1. Start Terminal (typically `Ctrl+Alt+T`) and install `ghdl` compiler and `GtkWave` waveform viewer.
+1. Start Terminal (typically `Ctrl+Alt+T`) and install ghdl compiler and GtkWave waveform viewer.
 
    ```bash
    sudo apt-get install ghdl gtkwave
