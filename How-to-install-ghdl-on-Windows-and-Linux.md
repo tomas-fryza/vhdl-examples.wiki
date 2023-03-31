@@ -6,7 +6,7 @@
 
 1. Download and install [GtkWave](https://sourceforge.net/projects/gtkwave/) waveform viewer.
 
-2. Download and install [ghdl-0.29.1](http://ghdl.free.fr/ghdl-installer-0.29.1.exe) compiler. Note tat, actual version can be found [here](http://ghdl.free.fr/site/pmwiki.php?n=Main.Download).
+2. Download and install [ghdl-0.29.1](http://ghdl.free.fr/ghdl-installer-0.29.1.exe) compiler. Note that, actual version can be found [here](http://ghdl.free.fr/site/pmwiki.php?n=Main.Download).
 
 ### Installation on Linux
 
