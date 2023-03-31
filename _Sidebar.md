@@ -2,8 +2,6 @@
 
 [Useful Git commands](Useful-Git-commands)
 
-[Export README to PDF](Export-README-to-PDF)
-
 VHDL
 * [Library](Library)
 * [Data types](Data-types)
