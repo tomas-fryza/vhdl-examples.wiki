@@ -51,7 +51,7 @@
 
 | **Version**           | **Date (YYYY-MM-DD)** | **Note**
 | :--                   | :-:                   | :--
-| Linux Mint 20.3 (Una) | 2023-03-31            | Laptop
+| Linux Mint 20.3 (Una) | 2022-02-24            | Laptop
 
 ```bash
 # FYI: How to check OS version in Linux
