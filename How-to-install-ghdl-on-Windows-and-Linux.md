@@ -1,14 +1,10 @@
-* [Installation on Windows](#Installation-on-Windows)
-* [Installation on Linux](#Installation-on-Linux)
-* [Create a new project and simulate it](#Create-a-new-project-and-simulate-it)
-
-### Installation on Windows
+## Installation on Windows
 
 1. Download and install [GtkWave](https://sourceforge.net/projects/gtkwave/) waveform viewer.
 
 2. Download and install [ghdl-0.29.1](http://ghdl.free.fr/ghdl-installer-0.29.1.exe) compiler. Note that, actual version can be found [here](http://ghdl.free.fr/site/pmwiki.php?n=Main.Download).
 
-### Installation on Linux
+## Installation on Linux
 
 1. Start Terminal (typically `Ctrl+Alt+T`) and install ghdl compiler and GtkWave waveform viewer.
 
