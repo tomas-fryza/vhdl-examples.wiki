@@ -43,6 +43,7 @@
       ```bash
       # Windows Git Bash or Linux:
       sh RUN.sh
+      ```
 
       ![gtkwave gates](Images/gtkwave_gates.png)
 
