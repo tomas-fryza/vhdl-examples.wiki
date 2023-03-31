@@ -28,15 +28,15 @@
       * set the `TOP_ENTITY` according to your testbench
       * set path to your `gtkwave` installation on Windows or Linux
 
-      ```bash
-      TOP_ENTITY=tb_gates
+         ```bash
+         TOP_ENTITY=tb_gates
 
-      # For Windows
-      GTK=c:/APPZ/gtkwave/bin
+         # For Windows
+         GTK=c:/APPZ/gtkwave/bin
 
-      # For Linux
-      # GTK=/usr/bin
-      ```
+         # For Linux
+         # GTK=/usr/bin
+         ```
 
    5. Run Git Bash, Command Prompt (Windows) of Terminal (Linux), navigate to your project folder, and run the script.
 
