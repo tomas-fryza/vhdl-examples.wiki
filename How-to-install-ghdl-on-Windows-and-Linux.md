@@ -20,7 +20,7 @@
 
    3. Create a simulation VHDL file `gates/tb_gates.vhd` and copy/paste the [`testbench.vhd`](https://www.edaplayground.com/x/5L92) to this file.
 
-   4. Create a script file `gates/RUN.sh` and copy/paste the [content](https://raw.githubusercontent.com/tomas-fryza/digital-electronics-1/master/solutions/lab1-gates/RUN.sh) to it. In this file:
+   4. Create a script file `gates/RUN.sh` and copy/paste this [content](https://raw.githubusercontent.com/tomas-fryza/digital-electronics-1/master/solutions/lab1-gates/RUN.sh) to it. In this file:
       * set the `TOP_ENTITY` according to your testbench
       * set path to your `gtkwave` installation on Windows or Linux
 
