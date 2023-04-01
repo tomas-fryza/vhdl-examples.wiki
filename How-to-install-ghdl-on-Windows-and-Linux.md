@@ -47,6 +47,7 @@
 
 | **Version**           | **Date (YYYY-MM-DD)** | **Note**
 | :--                   | :-:                   | :--
+| Windows 10            | 2023-04-01            | HomeOffice
 | Linux Mint 20.3 (Una) | 2022-02-24            | Laptop
 
 ```bash
