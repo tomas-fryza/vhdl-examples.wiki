@@ -1,8 +1,8 @@
 ## Installation on Windows
 
-1. Download and install [GtkWave](https://sourceforge.net/projects/gtkwave/) waveform viewer.
+1. Download and install [GtkWave](https://sourceforge.net/projects/gtkwave/) waveform viewer to `C:\APPZ\VHDL\`. **Do NOT use accented symbols and spaces in the path to install folder!**
 
-2. Download and install [ghdl-0.29.1](http://ghdl.free.fr/ghdl-installer-0.29.1.exe) compiler. Note that, actual version can be found [here](http://ghdl.free.fr/site/pmwiki.php?n=Main.Download).
+2. Download and install [ghdl-0.29.1](http://ghdl.free.fr/ghdl-installer-0.29.1.exe) compiler to `C:\APPZ\VHDL\`. Note that, actual version can be found [here](http://ghdl.free.fr/site/pmwiki.php?n=Main.Download).
 
 ## Installation on Linux
 
