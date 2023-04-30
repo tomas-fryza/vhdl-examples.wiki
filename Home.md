@@ -20,6 +20,8 @@
 
 * [Digital Logic & Programming (youtube)](https://www.youtube.com/channel/UCX8ypyfIamGezvoVK0TFXqw)
 
+* [Front de Libération des FPGA](http://www.fabienm.eu/flf/tag/yosys/)
+
 ## Other tutorials
 
 * [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
