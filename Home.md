@@ -8,6 +8,8 @@
 
 ## VHDL links and tutorials
 
+* [Teaching materials - Red Pitaya](https://redpitaya.com/teaching-materials/)
+
 * [FPGA Tutorial, VHDL](https://fpgatutorial.com/vhdl/)
 
 * [Basic VHDL tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
