@@ -6,7 +6,7 @@
 * [Generate documentation](#Generate-documentation)
 * [Implement design using Vivado](#Implement-design-using-Vivado)
 
-### Installation on Windows
+## Installation on Windows
 
 1. Download and install [Python](https://www.python.org/downloads/).
 
@@ -32,9 +32,9 @@
 
 4. Download and unzip [ghdl for Windows](https://github.com/ghdl/ghdl/releases/tag/v0.37) (`ghdl-0.37-mingw32-mcode.zip`) to `C:\APPZ\VHDL`.
 
-5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) (`gtkwave-3.3.100-bin-win32.zip`) to `C:/APPZ/VHDL`.
+5. Download and unzip [gtkwave for Windows](https://sourceforge.net/projects/gtkwave/files/latest/download) (`gtkwave-3.3.100-bin-win32.zip`) to `C:\APPZ\VHDL`.
 
-### Installation on Linux
+## Installation on Linux
 
 1. Download and install [Python](https://www.python.org/downloads/).
 
@@ -47,7 +47,7 @@
    sudo apt-get install make ghdl gtkwave
    ```
 
-### Installation continues on both systems
+## Installation continues for both systems
 
 6. Download and install [Visual Studio Code](https://code.visualstudio.com/) source code editor.
 
