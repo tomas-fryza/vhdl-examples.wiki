@@ -43,6 +43,7 @@
    ```bash
    # Download and install TerosHDL packages
    pip3 install teroshdl
+
    # Download and install required tools
    sudo apt-get install make ghdl gtkwave
    ```
