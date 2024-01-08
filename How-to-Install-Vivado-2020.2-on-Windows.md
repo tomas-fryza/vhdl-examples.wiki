@@ -55,7 +55,7 @@
 
 3. Switch to the Linux operating system (or to a virtualized form such as [VirtualBox](https://www.virtualbox.org/)) and install the [Linux-based](https://github.com/tomas-fryza/Digital-electronics-1/wiki/How-to-Install-Vivado-2020.2-on-Linux) version of Vivado:)
 
-#### Tested on operating systems
+#### Tested on
 
 | **Version** | **Result (yyyy-mm-dd)** | **Note**    |
 | :---------- | :---------------------: | :---------- |
