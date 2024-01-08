@@ -4,15 +4,15 @@ https://www.xilinx.com/support/download.html
 Verify the MD5 checksum:
 
 ```bash
-$ md5sum Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
+md5sum Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
 # (MD5 SUM Value: a66bca9ad86df47710fa3d2a511018ea)
 ```
 
 Add execution permissions and start the installation:
 
 ```bash
-$ chmod +x ./Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
-$ sh ./Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
+chmod +x ./Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
+sh ./Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin
 ```
 
 Use your Xilinx.com "User ID" and "password" for authentication, select **Download and Install Now**, accept license agreements, and select **Vivado HL WebPACK** edition to install. Note, "Download Full Image" would download entire installer of size of 19 GB!
@@ -49,14 +49,14 @@ https://store.digilentinc.com/all-products/software/
 Install both packages:
 
 ```bash
-$ sudo dpkg -i ./digilent.adept.runtime_2.19.2-amd64.deb
-$ sudo dpkg -i ./digilent.adept.utilities_2.2.1-amd64.deb
+sudo dpkg -i ./digilent.adept.runtime_2.19.2-amd64.deb
+sudo dpkg -i ./digilent.adept.utilities_2.2.1-amd64.deb
 ```
 
 If necessary, reboot Linux, or initialize the new udev rules file:
 
 ```bash
-$ sudo udevadm control --reload-rules
+sudo udevadm control --reload-rules
 ```
 
 
@@ -67,7 +67,7 @@ Run Vivado 2018.3 and in menu **Tools > Settings...** set default settings:
 * Project: Specify project directory
 * Project: Target Language: VHDL
 
-#### Tested on operating systems
+#### Tested on
 
 | **Version**                        | **Result (yyyy-mm-dd)** | **Note** |
 | :--------------------------------- | :---------------------: | :------: |
@@ -80,4 +80,7 @@ Run Vivado 2018.3 and in menu **Tools > Settings...** set default settings:
 ```bash
 # FYI: How to check OS version in Linux
 cat /etc/os-release
+
+# Or by Neofetch
+neofetch
 ```
