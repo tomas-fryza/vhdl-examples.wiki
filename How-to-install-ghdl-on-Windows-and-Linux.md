@@ -43,12 +43,12 @@
 
       ![gtkwave gates](Images/gtkwave_gates.png)
 
-#### Tested on operating systems
+#### Tested on
 
-| **Version**           | **Date (YYYY-MM-DD)** | **Note**
-| :--                   | :-:                   | :--
-| Windows 10            | 2023-04-01            | HomeOffice
-| Linux Mint 20.3 (Una) | 2022-02-24            | Laptop
+| **Version**           | **Result (yyyy-mm-dd)** | **Note**
+| :--                   | :-:                     | :--
+| Windows 10            | OK (2023-04-01)         | HomeOffice
+| Linux Mint 20.3 (Una) | OK (2022-02-24)         | Laptop
 
 ```bash
 # FYI: How to check OS version in Linux
