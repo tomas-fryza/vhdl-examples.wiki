@@ -5,7 +5,7 @@
 2. Go to Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
    ~~~bash
-   $ md5sum Xilinx_Unified_2020.2_1118_1232_Lin64.bin
+   md5sum Xilinx_Unified_2020.2_1118_1232_Lin64.bin
    # Correct MD5 SUM Value is: 0c74a74cbef649dceea34774c5bca490
    ~~~
 
@@ -13,9 +13,9 @@
 
    ~~~bash
    # Add execution permissions
-   $ chmod +x ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
+   chmod +x ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
    # Run the installer
-   $ ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
+   ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
    ~~~
 
    * Use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer).
@@ -37,9 +37,9 @@
 
    ~~~bash
    # To run the tool
-   $ sudo apt-get install libtinfo5
+   sudo apt-get install libtinfo5
    # To run the simulator
-   $ sudo apt-get install build-essential libncurses5
+   sudo apt-get install build-essential libncurses5
    ~~~
 
 5. Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
@@ -52,14 +52,14 @@
 
    ~~~bash
    # Reload shell
-   $ source ~/.bashrc
+   source ~/.bashrc
    ~~~
 
 6. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado) new project.
 
    ~~~bash
    # Run Vivado
-   $ vivado
+   vivado
    ~~~
 
 ### Nexys A7 board support
@@ -73,10 +73,10 @@
 
    ~~~bash
    # Install both packages
-   $ sudo dpkg -i ./digilent.adept.runtime_2.26.1-amd64.deb
-   $ sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
+   sudo dpkg -i ./digilent.adept.runtime_2.26.1-amd64.deb
+   sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
    # If necessary, reboot Linux, or initialize the new udev rules file
-   $ sudo udevadm control --reload-rules
+   sudo udevadm control --reload-rules
    ~~~
 
    > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf).
@@ -85,7 +85,7 @@
 3. Add local user `student` (or other existing user you are using) to Linux group `dip`.
 
    ```shell
-   $ sudo usermod -a -G dip student
+   sudo usermod -a -G dip student
    ```
 
 4. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
@@ -96,29 +96,29 @@
 
    ~~~bash
    # Run the script
-   $ cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2020.2/
-   $ ./xsetup -Uninstall
+   cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2020.2/
+   ./xsetup -Uninstall
    ~~~
 
    Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
 
    ~~~bash
    # Remove unwanted libraries
-   $ sudo apt-get autoremove
+   sudo apt-get autoremove
    ~~~
 
 2. Remove line `source /home/your_login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
 
-#### Tested on operating systems
+#### Tested on
 
-| **Version**           | **Date (yyyy-mm-dd)** | **Note** |
-| :-------------------- | :-------------------: | :------- |
-| Linux Mint 20.3 (Una) | 2022-02-22            | Lab      |
+| **Version**           | **Result (yyyy-mm-dd)** | **Note** |
+| :-------------------- | :---------------------: | :------- |
+| Linux Mint 20.3 (Una) | OK (2022-02-22)         | Lab      |
 
 ~~~bash
 # FYI: How to check OS version in Linux
-$ cat /etc/os-release
+cat /etc/os-release
 
 # Or by Neofetch
-$ neofetch
+neofetch
 ~~~
