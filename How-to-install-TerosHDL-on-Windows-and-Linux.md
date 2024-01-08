@@ -122,15 +122,15 @@ You can apply formatter settings to open VHDL file by **Format** check symbol in
 
 5. Connect your FPGA board and run the implementation process by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file. Note that the whole process may take several minutes.
 
-#### Tested on operating systems
+#### Tested on
 
-| **Version**                | **Date (YYYY-MM-DD)** | **Note**    |
-| :------------------------- | :-------------------: | :---------- |
-| Linux Mint 21.1 (Vera)     | 2023-02-22            | Office      |
-| Windows 10                 | 2022-10-17            | Office      |
-| Windows 10                 | 2022-09-09            | Lab SC 6.61 |
-| Windows 10                 | 2022-04-12            | Lab SC 6.61 |
-| Linux Mint 20.3 (Una)      | 2022-04-05            | Office      |
+| **Version**                | **Result (yyyy-mm-dd)** | **Note**    |
+| :------------------------- | :---------------------: | :---------- |
+| Linux Mint 21.1 (Vera)     | OK (2023-02-22)         | Office      |
+| Windows 10                 | OK (2022-10-17)         | Office      |
+| Windows 10                 | OK (2022-09-09)         | Lab SC 6.61 |
+| Windows 10                 | OK (2022-04-12)         | Lab SC 6.61 |
+| Linux Mint 20.3 (Una)      | OK (2022-04-05)         | Office      |
 
 ```bash
 # FYI: How to check OS version in Linux
