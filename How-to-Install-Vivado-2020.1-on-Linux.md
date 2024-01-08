@@ -9,21 +9,21 @@ Officially, only the following operating systems are supported: Red Hat Enterpri
 **Step 2:** Go to Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
 ~~~bash
-$ md5sum Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+md5sum Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 # Correct MD5 SUM Value is 1f21c8a5858b947c003f741826b5bce5
 ~~~
 
 **Step 3:** Add execution permissions
 
 ~~~bash
-$ chmod +x ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
-$ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+chmod +x ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 ~~~
 
 and run the installer.
 
 ~~~bash
-$ ./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
+./Xilinx_Unified_2020.1_0602_1208_Lin64.bin
 ~~~
 
 * use your Xilinx.com "User ID" and "password" for user authentication (same as you used to download the installer),
@@ -43,7 +43,7 @@ source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh
 Reload the shell script by
 
 ~~~bash
-$ source ~/.bashrc
+source ~/.bashrc
 ~~~
 
 **Step 5:** Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2020.1/data/boards/board_files/`.
@@ -58,14 +58,14 @@ https://reference.digilentinc.com/reference/software/vivado/board-files?redirect
 Install both packages:
 
 ~~~bash
-$ sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
-$ sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
+sudo dpkg -i ./digilent.adept.runtime_2.20.2-amd64.deb
+sudo dpkg -i ./digilent.adept.utilities_2.3.2-amd64.deb
 ~~~
 
 If necessary, reboot Linux, or initialize the new udev rules file:
 
 ~~~bash
-$ sudo udevadm control --reload-rules
+sudo udevadm control --reload-rules
 ~~~
 
 > **Note:**
@@ -78,7 +78,7 @@ https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf
 Run Vivado using terminal emulator.
 
 ~~~bash
-$ vivado
+vivado
 ~~~
 
 
@@ -87,25 +87,28 @@ $ vivado
 **Step 1:** Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2020.1/` in un-installation mode.
 
 ~~~bash
-$ ./xsetup -Uninstall
+./xsetup -Uninstall
 ~~~
 
 **Step 2:** Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
 
 ~~~bash
-$ sudo apt-get autoremove
+sudo apt-get autoremove
 ~~~
 
 **Step 3:** Remove line `source /home/your_login/bin/Xilinx/Vivado/2020.1/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
 
 
-### Tested on operating systems
+### Tested on
 
-| **Name** | **Version** | **Result** | **Note** |
-| :-: | :-- | :-: | :-: |
-| Xubuntu | 18.04.1 LTS, Bionic Beaver | OK (2020-06-05) | Office |
+| **Version** | **Result** | **Note** |
+| :-- | :-: | :-: |
+| Xubuntu 18.04.1 LTS (Bionic Beaver) | OK (2020-06-05) | Office |
 
 ~~~bash
 # FYI: How to check OS version in Linux
 cat /etc/os-release
+
+# Or by Neofetch
+neofetch
 ~~~
