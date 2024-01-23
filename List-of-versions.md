@@ -2,10 +2,10 @@ Official Xilinx [download pages](https://www.xilinx.com/support/download.html).
 
 | **Version** | **Web installer** | **Sizes** |
 | :-: | :-- | :-- |
-| 2023.2 | [Windows (EXE - 203.13 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Win64.exe)<br/>MD5 SUM Value: ` 50e8baea82f54dc8a83b86dce491ee80` |
-| 2023.2 | [Linux (BIN - 270.64 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin)<br/>MD5 SUM Value: `b8c785d03b754766538d6cde1277c4f0` |
-| 2022.2 | [Windows (EXE - 209.61 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2022.2_1014_8888_Win64.exe)<br/>MD5 SUM Value: `985168f6920c5ee2111c5d16573330e1` |
-| 2022.2 | [Linux (BIN - 271.02 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2022.2_1014_8888_Lin64.bin)<br/>MD5 SUM Value: `9bf473b6be0b8531e70fd3d5c0fe4817` |
+| 2023.2 | [Windows (EXE - 203.13 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Win64.exe)<br/>MD5 SUM Value: ` 50e8baea82f54dc8a83b86dce491ee80` | ??
+| 2023.2 | [Linux (BIN - 270.64 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin)<br/>MD5 SUM Value: `b8c785d03b754766538d6cde1277c4f0` | ??
+| 2022.2 | [Windows (EXE - 209.61 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2022.2_1014_8888_Win64.exe)<br/>MD5 SUM Value: `985168f6920c5ee2111c5d16573330e1` | ??
+| 2022.2 | [Linux (BIN - 271.02 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2022.2_1014_8888_Lin64.bin)<br/>MD5 SUM Value: `9bf473b6be0b8531e70fd3d5c0fe4817` | ??
 | 2021.2 | [Windows (EXE - 212.41 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2021.2_1021_0703_Win64.exe)<br/>MD5 SUM Value: `76b60fc6a74338066f4e4dd0a855ec93` | Download size: 35.62 GB<br/>Disk space required: 103.22 GB<br/>Final disk usage: 59.89 GB |
 | | [Linux (BIN - 272.8 MB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2021.2_1021_0703_Lin64.bin)<br/>MD5 SUM Value: `d4fe2978f735e4353f6ccff3405b488b` | Download size: 36.18 GB<br/>Disk space required: 110.46 GB<br/>Final disk usage: 63.74 GB |
 | 2020.3 | This release supports Versal devices only! Does not used in this course. | -- |
