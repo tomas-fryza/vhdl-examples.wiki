@@ -12,9 +12,9 @@ end identifier;
 The `mode` term can be `in` or `out`, which indicates that the corresponding signals flow "into" or "out" of the circuit. A simple example of an entity declaration is:
 
 ```vhdl
-------------------------------------------------------------------------
+--------------------------------------------------
 -- Entity declaration for adder
-------------------------------------------------------------------------
+--------------------------------------------------
 entity adder is
     port (
         a   : in  std_logic;
@@ -44,9 +44,9 @@ end identifier;
 An example of more complex entity declaration is:
 
 ```vhdl
-------------------------------------------------------------------------
+--------------------------------------------------
 -- Entity declaration for top level
-------------------------------------------------------------------------
+--------------------------------------------------
 entity top_level is
     generic (
         g_LEDS : natural := 4
