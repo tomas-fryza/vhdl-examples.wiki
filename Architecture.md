@@ -8,7 +8,7 @@ architecture identifier of entity_name is
     other signals...
 begin
     concurrent statements...
-end architecture identifier;
+end identifier;
 ```
 
 An example of architecture body with two internal signals can is:
@@ -18,16 +18,16 @@ An example of architecture body with two internal signals can is:
 -- Architecture body for top level
 ------------------------------------------------------------------------
 architecture Behavioral of top_level is
-    signal s_product0 : std_logic;
-    signal s_product1 : std_logic;
+    signal sig_product0 : std_logic;
+    signal sig_product1 : std_logic;
 begin
     -- Product terms
-    s_product0 <= not(a_i) and not(b_i);
-    s_product1 <= a_i and b_i;
+    sig_product0 <= not(a) and not(b);
+    sig_product1 <= a and b;
 
     -- Sum of two product terms
-    c_o  <= s_product0 or s_product1;
-end architecture Behavioral;
+    carry  <= sig_product0 or sig_product1;
+end Behavioral;
 ```
 
 Note, the main description between `begin` and `end` contains **concurrent statements**. Unlike a program in C language (where statements are executed sequentially), concurrent statements are like circuit parts that operate in parallel.
