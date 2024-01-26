@@ -14,9 +14,9 @@ end identifier;
 An example of architecture body with two internal signals can is:
 
 ```vhdl
-------------------------------------------------------------------------
+--------------------------------------------------
 -- Architecture body for top level
-------------------------------------------------------------------------
+--------------------------------------------------
 architecture Behavioral of top_level is
     signal sig_product0 : std_logic;
     signal sig_product1 : std_logic;
