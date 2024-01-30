@@ -1,6 +1,6 @@
 *__Important:__ In Jan-2024, the Self Extracting Web Installer 2020.2 can not be used ! It is obsolete:(*
 
-__Solution:__
+**Solution:**
 
 1. Download Vivado HLx 2020.2: [All OS installer Single-File](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232.tar.gz) (TAR/GZIP - 43.07 GB).
 
@@ -52,7 +52,7 @@ __Solution:__
       ![vivado_customize](Images/vivado_2020-2_customize.png)
 
    * Accept all license agreements.
-   * Select the installation directory, such as: `/home/your_login/bin/Xilinx` or `/opt/Xilinx` (Admin privileges needed).
+   * Select the installation directory, such as: `/home/your-login/bin/Xilinx` or `/opt/Xilinx` (Admin privileges needed).
 
       ![vivado_directory](Images/vivado_2020-2_directory.png)
 
@@ -68,10 +68,10 @@ __Solution:__
    sudo apt-get install build-essential libncurses5
    ~~~
 
-5. Update `/home/your_login/.bashrc` file and add the following line at the end of the file.
+5. Update `/home/your-login/.bashrc` file and add the following line at the end of the file.
 
    ~~~bash
-   source /home/your_login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh
+   source /home/your-login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh
    ~~~
 
    Reload the shell script by
@@ -81,7 +81,7 @@ __Solution:__
    source ~/.bashrc
    ~~~
 
-6. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado) new project.
+6. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/vhdl-course/tree/master/lab1-gates) new project.
 
    ~~~bash
    # Run Vivado
@@ -97,9 +97,11 @@ __Solution:__
 
 2. Install Linux cable driver. From Digilent Adept 2 software, [download latest Linux 64-bit deb](https://digilent.com/reference/software/adept/start) version of **Runtime** and **Utilities**.
 
+   > **Note:** All files are also [here](https://github.com/tomas-fryza/vhdl-course/tree/master/docs).
+
    ~~~bash
    # Install both packages
-   sudo dpkg -i ./digilent.adept.runtime_2.26.1-amd64.deb
+   sudo dpkg -i ./digilent.adept.runtime_2.27.9-amd64.deb
    sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
 
    # If necessary, reboot Linux, or initialize the new udev rules file
@@ -115,15 +117,15 @@ __Solution:__
    sudo usermod -a -G dip student
    ```
 
-4. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/digital-electronics-1/tree/master/labs/03-vivado).
+4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/labs/03-vivado).
 
 ### Un-install
 
-1. Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2020.2/` in un-installation mode.
+1. Run the shell script in `/home/your-login/bin/Xilinx/.xinstall/Vivado_2020.2/` in un-installation mode.
 
    ~~~bash
    # Run the script
-   cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2020.2/
+   cd /home/your-login/bin/Xilinx/.xinstall/Vivado_2020.2/
    ./xsetup -Uninstall
    ~~~
 
@@ -134,7 +136,7 @@ __Solution:__
    sudo apt-get autoremove
    ~~~
 
-2. Remove line `source /home/your_login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
+2. Remove line `source /home/your-login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh` from your `/home/your-login/.bashrc` file.
 
 #### Tested on
 
