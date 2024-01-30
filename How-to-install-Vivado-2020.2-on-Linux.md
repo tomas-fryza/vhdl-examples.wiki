@@ -1,6 +1,6 @@
 *__Important:__ In Jan-2024, the Self Extracting Web Installer 2020.2 can not be used ! It is obsolete:(*
 
-*__Solution:__
+__Solution:__
 
 1. Download Vivado HLx 2020.2: [All OS installer Single-File](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232.tar.gz) (TAR/GZIP - 43.07 GB)].
 
@@ -21,7 +21,6 @@
    cd Xilinx_Unified_2020.2_1118_1232/
    ./xsetup
    ~~~
-*
 
 ### Installation
 
