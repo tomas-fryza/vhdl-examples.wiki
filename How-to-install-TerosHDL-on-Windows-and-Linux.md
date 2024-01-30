@@ -43,7 +43,7 @@
 2. Start Terminal (typically `Ctrl+Alt+T`) and install all required packages.
 
    ```bash
-   # Download and install TerosHDL packages
+   # Download and install TerosHDL required packages
    pip3 install teroshdl
 
    # Download and install required tools
