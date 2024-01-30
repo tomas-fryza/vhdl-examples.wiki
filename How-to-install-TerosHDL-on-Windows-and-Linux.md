@@ -1,5 +1,5 @@
 
-*~~Note:~~ The following instructions correspond to TerosHDL ver. 2 !*
+*__Note:__ The following instructions correspond to TerosHDL ver. 2 !*
 
 * [Installation on Windows](#Installation-on-Windows)
 * [Installation on Linux](#Installation-on-Linux)
