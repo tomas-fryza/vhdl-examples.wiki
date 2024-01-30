@@ -75,7 +75,7 @@
    5. **GHDL > analyze options**: `--ieee=standard,--std=02`
    6. **Linters settings > VHDL style checker**: `VSG`
    7. **Formatter settings > VHDL formatter**: `VSG`
-   8. **Formatter settings > VHDL standalone formatter > Indentation**: 2
+   8. **Formatter settings > VHDL standalone formatter > Indentation**: "2 spaces"
    9. Click on button **Apply and close**
 
 # Create a new project and simulate it
