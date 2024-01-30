@@ -1,5 +1,5 @@
 
-*__Note:__ The following instructions correspond to TerosHDL ver. 2 !!!*
+*__Note:__ The following instructions correspond to TerosHDL ver. 2 !!! Instructions for new version 5 are available on TerosHDL [web pages](https://terostechnology.github.io/terosHDLdoc/docs/getting_started/installation).*
 
 * [Installation on Windows](#Installation-on-Windows)
 * [Installation on Linux](#Installation-on-Linux)
