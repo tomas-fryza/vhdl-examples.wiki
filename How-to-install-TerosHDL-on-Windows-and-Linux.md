@@ -23,6 +23,7 @@
 
    # Or all together
    pip3 install teroshdl
+   pip3 install cocotb
    ```
 
 3. Download and install [make for Windows](http://gnuwin32.sourceforge.net/packages/make.htm) (`make-3.81.exe`) to `C:\APPZ\VHDL` (NEVER use accented symbols and spaces in the path to program). Add folder `C:\APPZ\VHDL\GnuWin32\bin` to System variable `PATH` in Environment Variables... and restart the computer.
@@ -45,6 +46,9 @@
    ```bash
    # Download and install TerosHDL required packages
    pip3 install teroshdl
+
+   # Optional
+   pip3 install cocotb
 
    # Download and install required tools
    sudo apt-get install make ghdl gtkwave
