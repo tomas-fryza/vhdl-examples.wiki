@@ -1,4 +1,27 @@
-**Important:** In Jan-2024, the Self Extracting Web Installer 2020.2 can not be used ! It is obsolete:(
+*__Important:__ In Jan-2024, the Self Extracting Web Installer 2020.2 can not be used ! It is obsolete:(*
+
+*__Solution:__
+
+1. Download Vivado HLx 2020.2: [All OS installer Single-File](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232.tar.gz) (TAR/GZIP - 43.07 GB)].
+
+2. Check MD5 sum.
+
+   ~~~bash
+   md5sum Xilinx_Unified_2020.2_1118_1232.tar.gz
+   # Correct MD5 SUM Value is: 523e8596f114ab5e389c14df50ecb1d8
+   ~~~
+
+3. Extract and run the installer.
+
+   ~~~bash
+   # Extract file
+   tar -xvf Xilinx_Unified_2020.2_1118_1232.tar.gz 
+
+   # Run the installer
+   cd Xilinx_Unified_2020.2_1118_1232/
+   ./xsetup
+   ~~~
+*
 
 ### Installation
 
@@ -16,6 +39,7 @@
    ~~~bash
    # Add execution permissions
    chmod +x ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
+
    # Run the installer
    ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
    ~~~
@@ -40,6 +64,7 @@
    ~~~bash
    # To run the tool
    sudo apt-get install libtinfo5
+
    # To run the simulator
    sudo apt-get install build-essential libncurses5
    ~~~
@@ -77,6 +102,7 @@
    # Install both packages
    sudo dpkg -i ./digilent.adept.runtime_2.26.1-amd64.deb
    sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
+
    # If necessary, reboot Linux, or initialize the new udev rules file
    sudo udevadm control --reload-rules
    ~~~
