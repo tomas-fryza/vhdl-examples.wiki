@@ -1,12 +1,11 @@
+*__Note:__ The official instructions for new version 5 are available on TerosHDL [web pages](https://terostechnology.github.io/terosHDLdoc/docs/getting_started/installation).*
 
-*__Note:__ The following instructions correspond to TerosHDL ver. 2 !!! Instructions for new version 5 are available on TerosHDL [web pages](https://terostechnology.github.io/terosHDLdoc/docs/getting_started/installation).*
-
-* [Installation on Windows](#Installation-on-Windows)
-* [Installation on Linux](#Installation-on-Linux)
-* [Installation continues on both systems](#Installation-continues-on-both-systems)
-* [Create a new project and simulate it](#Create-a-new-project-and-simulate-it)
-* [Generate documentation](#Generate-documentation)
-* [Implement design using Vivado](#Implement-design-using-Vivado)
+* [Installation on Windows](#installation-on-windows)
+* [Installation on Linux](#installation-on-linux)
+* [Installation continues for both systems](#installation-continues-for-both-systems)
+* [Configure TerosHDL](configure-teroshdl)
+* [Ver2 Create a new project and simulate it](#ver2-create-a-new-project-and-simulate-it)
+* [Ver2 Implement design using Vivado](#ver2-implement-design-using-vivado)
 
 ## Installation on Windows
 
@@ -64,7 +63,13 @@
 
    It may take a few minutes depending on your connection speed. Do not close any window and do not open other folders until the installing process is completed.
 
-8. Configure TerosHDL. Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set/check the following:
+8. Optional: Install `WaveTrace` Visual Studio Code plugin as well. It will be useful to display simulated `*.vcd` files.
+
+# Configure TerosHDL
+
+## Version 2
+
+Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set/check the following:
 
    ![TerosHDL configuration](Images/teroshdl_configure.png)
 
@@ -78,39 +83,50 @@
    8. **Formatter settings > VHDL standalone formatter > Indentation**: "2 spaces"
    9. Click on button **Apply and close**
 
-# Create a new project and simulate it
+## Version 5
 
-   1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name, such as `comparator`.
+Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration Menu** button in **Actions** part, and set/check the following:
 
-      ![TerosHDL new project](Images/teroshdl_project.png)
+   1. **Formatter > General > VHDL formatter**: `VSG`
+   2. **Linters settings > General > VHDL style checker**: `VSG`
+   3. **Tools > General > Select a tool, framework, simulator...**: `GHDL`
+   4. **Tools > General > GTKWave installation directory**: `C:\APPZ\VHDL\gtkwave\bin` on Windows or `/usr/bin/` on Linux
+   5. **Tools > General > Select the execution mode**: `GUI`
+   6. **Tools > General > Select the waveform viewer**: `Tool GUI`
+   7. **Tools > GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` on Windows or `/usr/bin/` on Linux
+   8. **Tools > GHDL > analyze options**: `--ieee=standard,--std=02`
 
-   2. Create or copy source VHDL files ([design.vhd](https://edaplayground.com/x/5uu3) and [testbench.vhd](https://edaplayground.com/x/5uu3)) to any project folder on the disk. **Do NOT use accented symbols and spaces in the path to project folder!** Click on `plus` symbol on your new project and add existing files to in by **Select files from browser**.
+# Ver2 Create a new project and simulate it
 
-      ![TerosHDL add files](Images/teroshdl_add_files.png)
+1. Click on `plus` symbol on **TerosHDL Projects > Empty project** and set the project name, such as `comparator`.
 
-   3. If you have multiple projects, select one by **Select project** check symbol.
+   ![TerosHDL new project](Images/teroshdl_project.png)
 
-      ![TerosHDL select project](Images/teroshdl_select_project.png)
+2. Create or copy source VHDL files ([design.vhd](https://edaplayground.com/x/5uu3) and [testbench.vhd](https://edaplayground.com/x/5uu3)) to any project folder on the disk. **Do NOT use accented symbols and spaces in the path to project folder!** Click on `plus` symbol on your new project and add existing files to in by **Select files from browser**.
 
-   4. Select testbench file to simulate by **Set as Top** check symbol.
+   ![TerosHDL add files](Images/teroshdl_add_files.png)
 
-      ![TerosHDL select top](Images/teroshdl_select_top.png)
+3. If you have multiple projects, select one by **Select project** check symbol.
 
-   5. Run the simulation by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file.
+   ![TerosHDL select project](Images/teroshdl_select_project.png)
 
-      ![TerosHDL run](Images/teroshdl_run.png)
+4. Select testbench file to simulate by **Set as Top** check symbol.
 
-   6. To display the simulated waveform, click on **Run with GUI** button. You can move the waveform by pressing `Shift` key and scrolling the mouse wheel, or you can zoom it by pressing `Ctrl` and scrolling the mouse. Note: The `waveform.vcd` file is located in `your-home-folder/.teroshdl/build`.
+   ![TerosHDL select top](Images/teroshdl_select_top.png)
 
-      ![TerosHDL waveform](Images/teroshdl_waveform.png)
+5. Run the simulation by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file.
 
-# Generate documentation
+   ![TerosHDL run](Images/teroshdl_run.png)
 
-You can apply formatter settings to open VHDL file by **Format** check symbol in upper margin or you can generate the documentation by **Module generation preview** symbol.
+6. To display the simulated waveform, click on **Run with GUI** button. You can move the waveform by pressing `Shift` key and scrolling the mouse wheel, or you can zoom it by pressing `Ctrl` and scrolling the mouse. Note: The `waveform.vcd` file is located in `your-home-folder/.teroshdl/build`.
+
+   ![TerosHDL waveform](Images/teroshdl_waveform.png)
+
+7. You can apply formatter settings to open VHDL file by **Format** check symbol in upper margin or you can generate the documentation by **Module generation preview** symbol.
 
    ![TerosHDL format](Images/teroshdl_format.png)
 
-# Implement design using Vivado
+# Ver2 Implement design using Vivado
 
 1. In **TerosHDL configuration** change the following:
 
