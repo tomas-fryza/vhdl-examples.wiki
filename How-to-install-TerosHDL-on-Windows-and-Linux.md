@@ -95,6 +95,7 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    6. **Tools > General > Select the waveform viewer**: `Tool GUI`
    7. **Tools > GHDL > Installation path**: `C:\APPZ\VHDL\0.37-mingw32-mcode\bin` on Windows or `/usr/bin/` on Linux
    8. **Tools > GHDL > analyze options**: `--ieee=standard,--std=02`
+   9. Click on button **Apply and close**
 
 # Ver2 Create a new project and simulate it
 
