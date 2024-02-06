@@ -1,11 +1,11 @@
-*__Note:__ The official instructions for new version 5 are available on TerosHDL [web pages](https://terostechnology.github.io/terosHDLdoc/docs/getting_started/installation).*
-
 * [Installation on Windows](#installation-on-windows)
 * [Installation on Linux](#installation-on-linux)
 * [Installation continues for both systems](#installation-continues-for-both-systems)
 * [Configure TerosHDL](configure-teroshdl)
 * [Ver2 Create a new project and simulate it](#ver2-create-a-new-project-and-simulate-it)
 * [Ver2 Implement design using Vivado](#ver2-implement-design-using-vivado)
+
+*__Note:__ The official install instructions for new version 5 are available on TerosHDL [web pages](https://terostechnology.github.io/terosHDLdoc/docs/getting_started/installation).*
 
 ## Installation on Windows
 
@@ -148,6 +148,7 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
 
 | **Version**                | **Result (yyyy-mm-dd)** | **Note**    |
 | :------------------------- | :---------------------: | :---------- |
+| Windows 10                 | OK (2024-02-06)         | HomeOffice  |
 | Linux Mint 21.1 (Vera)     | OK (2023-02-22)         | Office      |
 | Windows 10                 | OK (2022-10-17)         | Office      |
 | Windows 10                 | OK (2022-09-09)         | Lab SC 6.61 |
