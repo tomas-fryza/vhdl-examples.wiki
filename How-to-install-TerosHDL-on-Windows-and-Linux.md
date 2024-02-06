@@ -1,7 +1,7 @@
 * [Installation on Windows](#installation-on-windows)
 * [Installation on Linux](#installation-on-linux)
 * [Installation continues for both systems](#installation-continues-for-both-systems)
-* [Configure TerosHDL](configure-teroshdl)
+* [Configuration](#configuration)
 * [Ver2 Create a new project and simulate it](#ver2-create-a-new-project-and-simulate-it)
 * [Ver2 Implement design using Vivado](#ver2-implement-design-using-vivado)
 
@@ -65,9 +65,9 @@
 
 8. Optional: Install `WaveTrace` Visual Studio Code plugin as well. It will be useful to display simulated `*.vcd` files.
 
-# Configure TerosHDL
+## Configuration
 
-## Version 2
+### Version 2
 
 Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configuration** gear at **TEROSHDL: PROJECT MANAGER**, and set/check the following:
 
@@ -83,7 +83,7 @@ Click on the TerosHDL icon in the left-hand margin, then on **TerosHDL configura
    8. **Formatter settings > VHDL standalone formatter > Indentation**: "2 spaces"
    9. Click on button **Apply and close**
 
-## Version 5
+### Version 5
 
 Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration Menu** button in **Actions** part, and set/check the following:
 
