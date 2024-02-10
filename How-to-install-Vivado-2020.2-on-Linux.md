@@ -140,9 +140,10 @@
 
 #### Tested on
 
-| **Version**           | **Result (yyyy-mm-dd)** | **Note** |
-| :-------------------- | :---------------------: | :------- |
-| Linux Mint 20.3 (Una) | OK (2022-02-22)         | Lab      |
+| **Version**                | **Result (yyyy-mm-dd)** | **Note** |
+| :------------------------- | :---------------------: | :------- |
+| Linux Mint 21.2 (Victoria) | OK (2024-01-29)         | Laptop   |
+| Linux Mint 20.3 (Una)      | OK (2022-02-22)         | Lab      |
 
 ~~~bash
 # FYI: How to check OS version in Linux
