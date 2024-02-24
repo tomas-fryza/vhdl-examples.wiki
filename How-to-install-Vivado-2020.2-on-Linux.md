@@ -1,4 +1,4 @@
-*__Important:__ In Jan-2024, the Self Extracting Web Installer 2020.2 can not be used ! It is obsolete:(*
+*__Important:__ In Jan-2024, the Self Extracting Web Installer 2020.2 can not be used ! It is obsolete:( The solution is to use the full installer and therefore the first three steps of the installation are as follows.*
 
 **Solution:**
 
@@ -117,7 +117,7 @@
    sudo usermod -a -G dip student
    ```
 
-4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/labs/03-vivado).
+4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab3-logic).
 
 ### Un-install
 
