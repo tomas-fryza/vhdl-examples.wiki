@@ -117,7 +117,7 @@
    sudo usermod -a -G dip student
    ```
 
-4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab3-logic).
+4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic).
 
 ### Un-install
 
