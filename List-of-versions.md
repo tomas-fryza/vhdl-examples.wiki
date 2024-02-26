@@ -41,7 +41,7 @@ All versions are available on official [download pages](https://www.xilinx.com/s
 This release supports Versal devices only! Does not used in this course.
 
 ### 2020.2
-This version is used in the lab.
+**This version is used in the lab.**
 
 * Windows
    * [EXE - 248.44 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Win64.exe)
