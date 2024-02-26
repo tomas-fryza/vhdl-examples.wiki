@@ -6,12 +6,10 @@ All versions are available on official [download pages](https://www.xilinx.com/s
    * MD5 sum: `50e8baea82f54dc8a83b86dce491ee80`
 
 * Linux
-   * [BIN - 270.64 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin)
-   * MD5 sum: `b8c785d03b754766538d6cde1277c4f0`
+   * [How to install](How-to-install-Vivado-2023.2-on-Linux)
    * Download size: 14.77 GB
    * Disk space required: 61.11 GB
    * Final disk usage: 36.49 GB
-   * [How to install](How-to-install-Vivado-2023.2-on-Linux)
 
 ### 2022.2
 * Windows
@@ -44,20 +42,16 @@ This release supports Versal devices only! Does not used in this course.
 **This version is used in the lab.**
 
 * Windows
-   * [EXE - 248.44 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Win64.exe)
-   * MD5 sum: `102bb67c6806a6667dc7176be7997475`
+   * [How to install](How-to-Install-Vivado-2020.2-on-Windows)
    * Download size: 13.1 GB
    * Disk space required: 48.67 GB
    * Final disk usage: 30.09 GB
-   * [How to install](How-to-Install-Vivado-2020.2-on-Windows)
 
 * Linux
-   * [BIN - 354.08 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Lin64.bin)
-   * MD5 sum: `0c74a74cbef649dceea34774c5bca490`
+   * [How to install](How-to-install-Vivado-2020.2-on-Linux)
    * Download size: 13.82 GB
    * Disk space required: 56.13 GB
    * Final disk usage: 34.21 GB
-   * [How to install](How-to-install-Vivado-2020.2-on-Linux)
 
 ### 2020.1
 * Windows
@@ -68,8 +62,6 @@ This release supports Versal devices only! Does not used in this course.
    * Final disk usage: 20.51 GB
 
 * Linux
-   * [BIN - 116.89 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.1_0602_1208_Lin64.bin)
-   * MD5 sum: `1f21c8a5858b947c003f741826b5bce5`
    * [How to install](How-to-install-Vivado-2020.1-on-Linux)
 
 ### 2018.3
@@ -80,12 +72,10 @@ This release supports Versal devices only! Does not used in this course.
    * Disk space required: 15.3 GB
 
 * Linux
-   * [BIN - 112.56 MB](https://www.xilinx.com/member/forms/download/xef-vivado.html?filename=Xilinx_Vivado_SDK_Web_2018.3_1207_2324_Lin64.bin)
-   * MD5 sum: `a66bca9ad86df47710fa3d2a511018ea`
+   * [How to install](How-to-install-Vivado-2018.3-on-Linux)
    * Download size: 4.31 GB
    * Disk space required: 20.2 GB
    * Final disk usage: 16.7 GB
-   * [How to install](How-to-install-Vivado-2018.3-on-Linux)
 
 <!--
 | **Version** | **Web installer** | **Sizes** |
