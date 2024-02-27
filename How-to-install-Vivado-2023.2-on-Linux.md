@@ -73,6 +73,12 @@
    vivado
    ~~~
 
+   Optionally set main properties in menu **Tools > Settings...**
+
+   * **Project > Start in directory**: `Home directory`
+   * **Project > Target Language**: `VHDL`
+   * **Text Editor > Fonts and Colors > Name**: `Courier 10 Pitch`, **Size**: `14`
+
 ### Nexys A7 board support
 
 1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2023.2/data/boards/board_files/`.
