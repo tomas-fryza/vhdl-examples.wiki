@@ -6,14 +6,14 @@
    # For correct installation
    sudo apt-get install libncurses5-dev libncursesw5-dev
 
-   # To run the tool
+   # For the tool
    sudo apt-get install libtinfo5
 
-   # To run the simulator
+   # For the simulation
    sudo apt-get install build-essential libncurses5
    ~~~
 
-2. Download AMD Unified Installer for FPGA & Adaptive SoCs 2023.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin) (BIN - 270.64 MB). You will need a free Xilinx (AMD) account to do so.
+2. Download AMD Unified Installer for FPGA & Adaptive SoCs 2023.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin) (BIN - 270.64 MB). You will need a free AMD (Xilinx) account to do so.
 
 3. Go to your Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
