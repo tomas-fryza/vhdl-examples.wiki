@@ -145,10 +145,82 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
 
 5. Connect your FPGA board and run the implementation process by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file. Note that the whole process may take several minutes.
 
+# Ver5 Schematic Viewer on Linux
+
+1. Get sources and install [Yosys](https://github.com/YosysHQ/yosys).
+
+   ```bash
+   git clone https://github.com/YosysHQ/yosys
+   cd yosys
+   
+   # Select your compiler in Makefile
+   vim Makefile
+   ```
+
+   ```Makefile
+   # CONFIG := clang
+   CONFIG := gcc
+   # CONFIG := afl-gcc
+   # CONFIG := emcc
+   # CONFIG := wasi
+   # CONFIG := mxe
+   # CONFIG := msys2-32
+   # CONFIG := msys2-64
+   ```
+
+   Install dependencies.
+
+   ```bash
+   sudo apt install readline-devel yosys-dev
+   ```
+
+   Make and install.
+
+   ```bash
+   make
+   sudo make install
+   ```
+
+2. Get sources, build and install [GHDL](https://github.com/ghdl/ghdl). Note: GHDL must be built with at least version of 8 GNAT (gnat-8).
+
+   ```bash
+   git clone https://github.com/ghdl/ghdl
+   cd ghdl
+
+   Install dependencies.
+
+   ```bash
+   sudo apt install gnat tcl-dev
+   ```
+
+   Configure, make and install.
+
+   ```bash
+   ./configure
+   make
+   sudo make install
+   ```
+
+3. Get sources and build [ghdl-yosys-plugin](https://github.com/ghdl/ghdl-yosys-plugin)
+
+   ```bash
+   git clone https://github.com/ghdl/ghdl-yosys-plugin
+   cd ghdl-yosys-plugin
+
+   Make and copy generated library `ghdl.so` to `plugins`. Create this folder if necessary.
+
+   ```bash
+   make
+   sudo cp ghdl.so /usr/share/yosys/plugins/
+   ```
+
+4. In TerosHDL, select the schematic viewer backend in **Open Configuration Menu > Schematic viewer > General > GHDL** to `GHDL (module) + Yosys`.
+
 #### Tested on
 
 | **Version**                | **Result (yyyy-mm-dd)** | **Note**    |
 | :------------------------- | :---------------------: | :---------- |
+| Linux Mint 21.1 (Vera)     | OK (2024-02-27)         | Office      |
 | Windows 10                 | OK (2024-02-06)         | HomeOffice  |
 | Linux Mint 21.1 (Vera)     | OK (2023-02-22)         | Office      |
 | Windows 10                 | OK (2022-10-17)         | Office      |
