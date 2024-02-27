@@ -187,6 +187,7 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    ```bash
    git clone https://github.com/ghdl/ghdl
    cd ghdl
+   ```
 
    Install dependencies.
 
