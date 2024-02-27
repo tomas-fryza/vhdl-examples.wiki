@@ -4,6 +4,7 @@
 * [Configuration](#configuration)
 * [Ver2 Create a new project and simulate it](#ver2-create-a-new-project-and-simulate-it)
 * [Ver2 Implement design using Vivado](#ver2-implement-design-using-vivado)
+* [Schematic viewer on Linux](#schematic-viewer-on-linux)
 
 *__Note:__ The official install instructions for new version 5 are available on TerosHDL [web pages](https://terostechnology.github.io/terosHDLdoc/docs/getting_started/installation).*
 
@@ -145,7 +146,7 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
 
 5. Connect your FPGA board and run the implementation process by **Start** button at **TEROSHDL: PROJECT MANAGER** or by **Run** in **Run list** top-level file. Note that the whole process may take several minutes.
 
-# Ver5 Schematic Viewer on Linux
+# Schematic viewer on Linux
 
 1. Get sources and install [Yosys](https://github.com/YosysHQ/yosys).
 
