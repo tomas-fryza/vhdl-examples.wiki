@@ -155,7 +155,7 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    cd yosys
    ```
    
-   Select your compiler in Makefile
+   Select your compiler in Makefile.
 
    ```bash
    vim Makefile
