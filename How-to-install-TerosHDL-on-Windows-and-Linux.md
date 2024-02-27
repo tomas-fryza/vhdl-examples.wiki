@@ -173,14 +173,20 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    Install dependencies.
 
    ```bash
-   sudo apt install readline-devel yosys-dev
+   sudo apt install tcl-dev libreadline-dev
    ```
 
-   Make and install.
+   Compile and install.
 
    ```bash
    make
    sudo make install
+   ```
+
+   Get the installed version.
+
+   ```bash
+   yosys -V
    ```
 
 2. Get sources, build and install [GHDL](https://github.com/ghdl/ghdl). Note: GHDL must be built with at least version of 8 GNAT (gnat-8).
@@ -193,15 +199,21 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    Install dependencies.
 
    ```bash
-   sudo apt install gnat tcl-dev
+   sudo apt install gnat
    ```
 
-   Configure, make and install.
+   Configure, compile and install.
 
    ```bash
    ./configure
    make
    sudo make install
+   ```
+
+   Get the installed version.
+
+   ```bash
+   ghdl --version
    ```
 
 3. Get sources and build [ghdl-yosys-plugin](https://github.com/ghdl/ghdl-yosys-plugin)
@@ -211,11 +223,11 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    cd ghdl-yosys-plugin
    ```
 
-   Make and copy generated library `ghdl.so` to `plugins`. Create this folder if necessary.
+   Compile and copy generated library `ghdl.so` to `/usr/share/yosys/plugins` or `/usr/locall/share/yosys/plugins` directory. Create this folder if necessary.
 
    ```bash
    make
-   sudo cp ghdl.so /usr/share/yosys/plugins/
+   sudo cp ghdl.so YOUR-YOSYS-FOLDER/plugins/
    ```
 
 4. In TerosHDL, select the schematic viewer backend in **Open Configuration Menu > Schematic viewer > General > GHDL** to `GHDL (module) + Yosys`.
