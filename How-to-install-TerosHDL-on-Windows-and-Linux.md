@@ -208,6 +208,7 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    ```bash
    git clone https://github.com/ghdl/ghdl-yosys-plugin
    cd ghdl-yosys-plugin
+   ```
 
    Make and copy generated library `ghdl.so` to `plugins`. Create this folder if necessary.
 
