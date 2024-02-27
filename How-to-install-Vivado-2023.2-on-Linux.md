@@ -32,7 +32,7 @@
    ./FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin
    ~~~
 
-   * Use your Xilinx (AMD) `E-mail Address` and `Password` for user authentication (same as you used to download the installer).
+   * Use your AMD (Xilinx) `E-mail Address` and `Password` for user authentication (same as you used to download the installer).
    * Select **Download and Install Now**.
    * Select **Vivado** product to install.
    * Select **Vivado ML Standard** edition to install.
