@@ -87,8 +87,7 @@
 
 1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_VIVADO_LOCATION/2023.2/data/boards/board_files/`.
 
-   > You can find detailed instructions [here](https://reference.digilentinc.com/reference/software/vivado/board-files?redirect=1).
-   >
+   > **Note:** You can download the latest available boards also during the new-project-creating in Vivado by button **Refresh** on `Default Part` dialog.
 
 2. Install Linux cable driver. From Digilent Adept 2 software, [download latest Linux 64-bit deb](https://digilent.com/reference/software/adept/start) version of **Runtime** and **Utilities**.
 
