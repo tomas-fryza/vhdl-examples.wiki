@@ -153,12 +153,13 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    ```bash
    git clone https://github.com/YosysHQ/yosys
    cd yosys
-   
-   # Select your compiler in Makefile
-   vim Makefile
    ```
+   
+   Select your compiler in Makefile
 
-   ```Makefile
+   ```bash
+   vim Makefile
+
    # CONFIG := clang
    CONFIG := gcc
    # CONFIG := afl-gcc
