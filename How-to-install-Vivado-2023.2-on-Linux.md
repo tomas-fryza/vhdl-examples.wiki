@@ -1,3 +1,7 @@
+* [Installation](#installation)
+* [Nexys A7 board support](#nexys-a7-board-support)
+* [Un-install](#un-install)
+
 ### Installation
 
 1. Install dependencies.
