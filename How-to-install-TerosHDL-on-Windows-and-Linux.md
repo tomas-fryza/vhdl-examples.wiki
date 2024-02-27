@@ -230,7 +230,10 @@ Click on the TerosHDL icon in the left-hand margin, then on **Open Configuration
    sudo cp ghdl.so YOUR-YOSYS-FOLDER/plugins/
    ```
 
-4. In TerosHDL, select the schematic viewer backend in **Open Configuration Menu > Schematic viewer > General > GHDL** to `GHDL (module) + Yosys`.
+4. In TerosHDL, **Open Configuration Menu**:
+
+   * **Schematic viewer > General > GHDL**: `GHDL (module) + Yosys`
+   * To show design using logic primitives rather than RTL, set **Schematic viewer > General > Arguments passed to Yosys**: `synth`
 
 #### Tested on
 
