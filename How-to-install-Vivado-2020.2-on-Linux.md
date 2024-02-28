@@ -27,7 +27,7 @@
    cd Xilinx_Unified_2020.2_1118_1232/
    ./xsetup
    ~~~
->
+
 > 1. Download Xilinx Unified Installer 2020.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Lin64.bin) (BIN - 354.08 MB). You will need a free AMD (Xilinx) account to do so.
 >
 > 2. Go to your Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
@@ -46,7 +46,7 @@
 >    # Run the installer
 >    ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
 >    ~~~
-> 
+
    * Use your AMD (Xilinx) `E-mail Address` and `Password` for user authentication (same as you used to download the installer).
    * Select **Download and Install Now**.
    * Select **Vivado** product to install.
