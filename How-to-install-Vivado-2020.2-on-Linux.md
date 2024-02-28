@@ -72,7 +72,13 @@
    sudo apt-get install build-essential libncurses5
    ~~~
 
-5. Update `/home/your-login/.bashrc` file and add the following line at the end of the file.
+5. Open `.bashrc` file
+
+   ~~~bash
+   vim /home/your-login/.bashrc
+   ~~~
+
+   and add the following line at the end of the file.
 
    ~~~bash
    source /home/your-login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh
@@ -81,16 +87,20 @@
    Reload the shell script by
 
    ~~~bash
-   # Reload shell
    source ~/.bashrc
    ~~~
 
-6. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/vhdl-course/tree/master/lab1-gates) new project.
+6. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/vhdl-course/tree/master/lab1-gates#part1) new project.
 
    ~~~bash
-   # Run Vivado
    vivado
    ~~~
+
+   Optionally set main properties in menu **Tools > Settings...**
+
+   * **Project > Start in directory**: `Home directory`
+   * **Project > Target Language**: `VHDL`
+   * **Text Editor > Fonts and Colors > Name**: `Courier 10 Pitch`, **Size**: `14`
 
 ### Nexys A7 board support
 
@@ -113,30 +123,28 @@
    ~~~
 
    > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf).
-   >
 
-3. Add local user `student` (or other existing user you are using) to Linux group `dip`.
+3. Add local user `your-login` to Linux group `dip`.
 
    ```shell
-   sudo usermod -a -G dip student
+   sudo usermod -a -G dip your-login
    ```
 
-4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic).
+4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic#part4).
 
 ### Un-install
 
 1. Run the shell script in `/home/your-login/bin/Xilinx/.xinstall/Vivado_2020.2/` in un-installation mode.
 
    ~~~bash
-   # Run the script
    cd /home/your-login/bin/Xilinx/.xinstall/Vivado_2020.2/
+
    ./xsetup -Uninstall
    ~~~
 
    Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
 
    ~~~bash
-   # Remove unwanted libraries
    sudo apt-get autoremove
    ~~~
 
