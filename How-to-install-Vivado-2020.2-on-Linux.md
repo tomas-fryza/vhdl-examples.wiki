@@ -46,7 +46,7 @@
 >    # Run the installer
 >    ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
 >    ~~~
-
+> 
    * Use your AMD (Xilinx) `E-mail Address` and `Password` for user authentication (same as you used to download the installer).
    * Select **Download and Install Now**.
    * Select **Vivado** product to install.
