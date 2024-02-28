@@ -65,10 +65,10 @@
 4. Ubuntu 20.04 users can also install needed libraries:
 
    ~~~bash
-   # To run the tool
+   # For the tool
    sudo apt-get install libtinfo5
 
-   # To run the simulator
+   # For the simulation
    sudo apt-get install build-essential libncurses5
    ~~~
 
