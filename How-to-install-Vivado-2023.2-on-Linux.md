@@ -79,6 +79,8 @@
 
    * **Project > Start in directory**: `Home directory`
    * **Project > Target Language**: `VHDL`
+   * **Source File > File Saving**: `Automatically save files`
+   * **Text Editor > Code Completion**: `Display a list of choices on demand`
    * **Text Editor > Fonts and Colors > Name**: `Courier 10 Pitch`, **Size**: `14`
 
 ### Nexys A7 board support
