@@ -66,14 +66,12 @@
    Reload the shell script by
 
    ~~~bash
-   # Reload shell
    source ~/.bashrc
    ~~~
 
 6. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/vhdl-course/tree/master/lab1-gates#part1) new project.
 
    ~~~bash
-   # Run Vivado
    vivado
    ~~~
 
@@ -81,6 +79,8 @@
 
    * **Project > Start in directory**: `Home directory`
    * **Project > Target Language**: `VHDL`
+   * **Source File > File Saving**: `Automatically save files`
+   * **Text Editor > Code Completion**: `Display a list of choices on demand`
    * **Text Editor > Fonts and Colors > Name**: `Courier 10 Pitch`, **Size**: `14`
 
 ### Nexys A7 board support
@@ -93,19 +93,19 @@
 
    ~~~bash
    # Install both packages
-   sudo dpkg -i ./digilent.adept.runtime_2.26.1-amd64.deb
+   sudo dpkg -i ./digilent.adept.runtime_2.27.9-amd64.deb
    sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
+
    # If necessary, reboot Linux, or initialize the new udev rules file
    sudo udevadm control --reload-rules
    ~~~
 
    > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf).
-   >
 
-3. Add local user `student` (or other existing user you are using) to Linux group `dip`.
+3. Add local user `your-login` to Linux group `dip`.
 
    ```shell
-   sudo usermod -a -G dip student
+   sudo usermod -a -G dip your-login
    ```
 
 4. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic#part4).
@@ -115,15 +115,14 @@
 1. Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2023.2/` in un-installation mode.
 
    ~~~bash
-   # Run the script
    cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2023.2/
+
    ./xsetup -Uninstall
    ~~~
 
    Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
 
    ~~~bash
-   # Remove unwanted libraries
    sudo apt-get autoremove
    ~~~
 
@@ -133,6 +132,7 @@
 
 | **Version**                | **Result (yyyy-mm-dd)** | **Note** |
 | :------------------------- | :---------------------: | :------- |
+| Linux Mint 21.2 (Victoria) | OK (2024-02-27)         | Office   |
 | Linux Mint 21.2 (Victoria) | OK (2024-02-23)         | Laptop   |
 
 ~~~bash

@@ -1,8 +1,14 @@
+* [Installation](#installation)
+* [Nexys A7 board support](#nexys-a7-board-support)
+* [Un-install](#un-install)
+
+### Installation
+
 *__Important:__ In Jan-2024, the Self Extracting Web Installer 2020.2 can not be used ! It is obsolete:( The solution is to use the full installer and therefore the first three steps of the installation are as follows.*
 
 **Solution:**
 
-1. Download Vivado HLx 2020.2: [All OS installer Single-File](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232.tar.gz) (TAR/GZIP - 43.07 GB).
+1. Download Vivado HLx 2020.2: [All OS installer Single-File](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232.tar.gz) (TAR/GZIP - 43.07 GB). You will need a free AMD (Xilinx) account to do so.
 
 2. Check MD5 sum.
 
@@ -22,28 +28,26 @@
    ./xsetup
    ~~~
 
-### Installation
+> 1. Download Xilinx Unified Installer 2020.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Lin64.bin) (BIN - 354.08 MB). You will need a free AMD (Xilinx) account to do so.
+>
+> 2. Go to your Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
+>
+>    ~~~bash
+>    md5sum Xilinx_Unified_2020.2_1118_1232_Lin64.bin
+>    # Correct MD5 SUM Value is: 0c74a74cbef649dceea34774c5bca490
+>    ~~~
+> 
+> 3. Add execution permissions and run the installer.
+> 
+>    ~~~bash
+>    # Add execution permissions
+>    chmod +x ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
+> 
+>    # Run the installer
+>    ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
+>    ~~~
 
-1. Download Xilinx Unified Installer 2020.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Unified_2020.2_1118_1232_Lin64.bin) (BIN - 354.08 MB). You will need a free Xilinx (AMD) account to do so.
-
-2. Go to your Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
-
-   ~~~bash
-   md5sum Xilinx_Unified_2020.2_1118_1232_Lin64.bin
-   # Correct MD5 SUM Value is: 0c74a74cbef649dceea34774c5bca490
-   ~~~
-
-3. Add execution permissions and run the installer.
-
-   ~~~bash
-   # Add execution permissions
-   chmod +x ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
-
-   # Run the installer
-   ./Xilinx_Unified_2020.2_1118_1232_Lin64.bin
-   ~~~
-
-   * Use your Xilinx (AMD) `E-mail Address` and `Password` for user authentication (same as you used to download the installer).
+   * Use your AMD (Xilinx) `E-mail Address` and `Password` for user authentication (same as you used to download the installer).
    * Select **Download and Install Now**.
    * Select **Vivado** product to install.
    * Select **Vivado HL WebPACK** edition to install.
@@ -61,14 +65,20 @@
 4. Ubuntu 20.04 users can also install needed libraries:
 
    ~~~bash
-   # To run the tool
+   # For the tool
    sudo apt-get install libtinfo5
 
-   # To run the simulator
+   # For the simulation
    sudo apt-get install build-essential libncurses5
    ~~~
 
-5. Update `/home/your-login/.bashrc` file and add the following line at the end of the file.
+5. Open `.bashrc` file
+
+   ~~~bash
+   vim /home/your-login/.bashrc
+   ~~~
+
+   and add the following line at the end of the file.
 
    ~~~bash
    source /home/your-login/bin/Xilinx/Vivado/2020.2/.settings64-Vivado.sh
@@ -77,16 +87,20 @@
    Reload the shell script by
 
    ~~~bash
-   # Reload shell
    source ~/.bashrc
    ~~~
 
-6. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/vhdl-course/tree/master/lab1-gates) new project.
+6. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/vhdl-course/tree/master/lab1-gates#part1) new project.
 
    ~~~bash
-   # Run Vivado
    vivado
    ~~~
+
+   Optionally set main properties in menu **Tools > Settings...**
+
+   * **Project > Start in directory**: `Home directory`
+   * **Project > Target Language**: `VHDL`
+   * **Text Editor > Fonts and Colors > Name**: `Courier 10 Pitch`, **Size**: `14`
 
 ### Nexys A7 board support
 
@@ -109,30 +123,28 @@
    ~~~
 
    > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf).
-   >
 
-3. Add local user `student` (or other existing user you are using) to Linux group `dip`.
+3. Add local user `your-login` to Linux group `dip`.
 
    ```shell
-   sudo usermod -a -G dip student
+   sudo usermod -a -G dip your-login
    ```
 
-4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic).
+4. Run Vivado using terminal emulator (or Desktop shortcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic#part4).
 
 ### Un-install
 
 1. Run the shell script in `/home/your-login/bin/Xilinx/.xinstall/Vivado_2020.2/` in un-installation mode.
 
    ~~~bash
-   # Run the script
    cd /home/your-login/bin/Xilinx/.xinstall/Vivado_2020.2/
+
    ./xsetup -Uninstall
    ~~~
 
    Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
 
    ~~~bash
-   # Remove unwanted libraries
    sudo apt-get autoremove
    ~~~
 
