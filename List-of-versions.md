@@ -1,6 +1,10 @@
 All versions are available on official [download pages](https://www.xilinx.com/support/download.html).
 
 ### 2024.1
+* Windows
+   * [Web Installer - 215.97 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2024.1_0522_2023_Win64.exe)
+   * MD5 sum: `075106c94592da6806a37a662ea0af43`
+
 * Linux
    * [Web Installer - 291.7 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2024.1_0522_2023_Lin64.bin)
    * MD5 sum: `8b0e99a41b851b50592d5d6ef1b1263d`
