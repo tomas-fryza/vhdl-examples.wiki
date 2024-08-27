@@ -6,7 +6,7 @@ All versions are available on official [download pages](https://www.xilinx.com/s
    * MD5 sum: `8b0e99a41b851b50592d5d6ef1b1263d`
    * Download size: 13.64 GB
    * Disk space required: 58.63 GB
-   * Final disk usage: ?? GB
+   * Final disk usage: 33.19 GB
 
 ### 2023.2
 * Windows
