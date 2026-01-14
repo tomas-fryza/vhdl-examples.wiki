@@ -8,13 +8,13 @@
 
    ~~~bash
    # For correct installation
-   sudo apt-get install libncurses5-dev libncursesw5-dev
+   $ sudo apt-get install libncurses5-dev libncursesw5-dev
 
    # For the tool
-   sudo apt-get install libtinfo5
+   $ sudo apt-get install libtinfo5
 
    # For the simulation
-   sudo apt-get install build-essential libncurses5
+   $ sudo apt-get install build-essential libncurses5
    ~~~
 
 2. Download AMD Unified Installer for FPGA & Adaptive SoCs 2025.2: [Linux Self Extracting Web Installer](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_SDI_2025.2_1114_2157_Lin64.bin) (BIN - 346.7 MB). You will need a free AMD account to do so.
@@ -22,7 +22,7 @@
 3. Go to your Download folder and from right-click menu, select open terminal here. Check the MD5 sum to see if the installation file was downloaded correctly. If the checksum value is different, download the installation file again.
 
    ~~~bash
-   md5sum FPGAs_AdaptiveSoCs_Unified_SDI_2025.2_1114_2157_Lin64.bin
+   $ md5sum FPGAs_AdaptiveSoCs_Unified_SDI_2025.2_1114_2157_Lin64.bin
    # Correct MD5 SUM Value is: abe838aa2e2d3d9b10fea94165e9a303
    ~~~
 
@@ -30,10 +30,10 @@
 
    ~~~bash
    # Add execution permissions
-   chmod +x FPGAs_AdaptiveSoCs_Unified_SDI_2025.2_1114_2157_Lin64.bin
+   $ chmod +x FPGAs_AdaptiveSoCs_Unified_SDI_2025.2_1114_2157_Lin64.bin
 
    # Run the installer
-   ./FPGAs_AdaptiveSoCs_Unified_SDI_2025.2_1114_2157_Lin64.bin
+   $ ./FPGAs_AdaptiveSoCs_Unified_SDI_2025.2_1114_2157_Lin64.bin
    ~~~
 
    * Use your AMD `E-mail Address` and `Password` for user authentication (same as you used to download the installer).
@@ -53,26 +53,26 @@
 
 5. Open `.bashrc` file
 
-   ```bash
-   vim /home/your_login/.bashrc
-   ```
+   ~~~bash
+   $ vim /home/your_login/.bashrc
+   ~~~
 
    and add the following line at the end of the file.
 
    ~~~bash
-   source /home/your_login/bin/AMD/2025.2/Vivado/settings64.sh
+   $ source /home/your_login/bin/AMD/2025.2/Vivado/settings64.sh
    ~~~
 
    Reload the shell script by
 
    ~~~bash
-   source ~/.bashrc
+   $ source ~/.bashrc
    ~~~
 
 6. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [create and simulate](https://github.com/tomas-fryza/vhdl-course/tree/master/lab1-gates#part1) new project.
 
    ~~~bash
-   vivado
+   $ vivado
    ~~~
 
    Optionally set main properties in menu **Tools > Settings...**
@@ -93,20 +93,20 @@
 
    ~~~bash
    # Install both packages
-   sudo dpkg -i ./digilent.adept.runtime_2.27.9-amd64.deb
-   sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
+   $ sudo dpkg -i ./digilent.adept.runtime_2.27.9-amd64.deb
+   $ sudo dpkg -i ./digilent.adept.utilities_2.7.1-amd64.deb
 
    # If necessary, reboot Linux, or initialize the new udev rules file
-   sudo udevadm control --reload-rules
+   $ sudo udevadm control --reload-rules
    ~~~
 
    > You can find detailed and useful information [here](https://courses.e-ce.uth.gr/CE435/resources/VivadoTool_install_README.pdf).
 
 3. Add local user `your-login` to Linux group `dip`.
 
-   ```shell
-   sudo usermod -a -G dip your-login
-   ```
+   ~~~shell
+   $ sudo usermod -a -G dip your-login
+   ~~~
 
 4. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic#part4).
 
@@ -115,15 +115,15 @@
 1. Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2023.2/` in un-installation mode.
 
    ~~~bash
-   cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2023.2/
+   $ cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2023.2/
 
-   ./xsetup -Uninstall
+   $ ./xsetup -Uninstall
    ~~~
 
    Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
 
    ~~~bash
-   sudo apt-get autoremove
+   $ sudo apt-get autoremove
    ~~~
 
 2. Remove line `source /home/your_login/bin/Xilinx/Vivado/2023.2/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
@@ -137,8 +137,8 @@
 
 ~~~bash
 # FYI: How to check OS version in Linux
-cat /etc/os-release
+$ cat /etc/os-release
 
 # Or by Neofetch
-neofetch
+$ neofetch
 ~~~
