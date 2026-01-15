@@ -10,7 +10,7 @@
    # For correct installation
    $ sudo apt-get install libncurses5-dev libncursesw5-dev
 
-   # For the tool
+   # For the tool it self
    $ sudo apt-get install libtinfo5
 
    # For the simulation
@@ -45,25 +45,25 @@
       ![vivado_customize](Images/vivado_2025-2_customize.png)
 
    * Accept all license agreements.
-   * Select the installation directory, such as: `/home/your_login/bin/AMD` or `/opt/AMD` (Admin privileges needed).
+   * Select the installation directory, such as: `/home/<your_login>/bin/AMD` or `/opt/AMD` (Admin privileges needed).
 
       ![vivado_directory](Images/vivado_2025-2_directory.png)
 
    * Click **Next >** button to download and install the tool. The installation process will take tens of minutes to complete.
 
-5. Open `.bashrc` file
+5. Open `.bashrc` file in any editor, such as `vim`
 
-   ~~~bash
-   $ vim /home/your_login/.bashrc
-   ~~~
+   ```bash
+   $ vim ~/.bashrc
+   ```
 
    and add the following line at the end of the file.
 
    ~~~bash
-   $ source /home/your_login/bin/AMD/2025.2/Vivado/settings64.sh
+   source /home/<your_login>/bin/AMD/2025.2/Vivado/settings64.sh
    ~~~
 
-   Reload the shell script by
+   Save the file, exit the editor and reload the shell script by
 
    ~~~bash
    $ source ~/.bashrc
@@ -83,13 +83,26 @@
    * **Text Editor > Code Completion**: `Display a list of choices on demand`
    * **Text Editor > Fonts and Colors > Name**: `Courier 10 Pitch`, **Size**: `14`
 
+   > **Note:** If the simulation does not work, the location of `crti.o` is probably unknown. Search your system and add the location of 64 bit library to `$LIBRARY_PATH`:
+   >
+   > ~~~shell
+   > $ find /usr/ -name crti*
+   > /usr/lib/x86_64-linux-gnu/crti.o
+   >
+   > $ vim ~/.bashrc
+   > # If the $LIBRARY_PATH is empty, just add the following line
+   > export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+   >
+   > $ source ~/.bashrc
+   > ~~~
+
 ### Nexys A7 board support
 
 1. Add board definition files. [Download and extract Zip file](https://github.com/Digilent/vivado-boards/archive/master.zip) and copy content of `vivado-boards-master/new/board_files/` to your Vivado installation folder `YOUR_LOCATION/2025.2/Vivado/data/boards/board_files/`.
 
    > **Note:** You can also download the latest available version of your board during the new-project-creating in Vivado by button **Refresh** on `Default Part` dialog, followed by download icon in `Status` column.
 
-2. Install Linux cable driver. From Digilent Adept 2 software, [download latest Linux 64-bit deb](https://digilent.com/reference/software/adept/start) version of **Runtime** and **Utilities**.
+2. Install Linux cable driver. From Digilent Adept 2 software, [download latest Linux 64-bit deb](https://digilent.com/reference/software/adept/start) version of **Linux Runtime** and **Utilities**.
 
    ~~~bash
    # Install both packages
@@ -104,20 +117,19 @@
 
 3. Add local user `your-login` to Linux group `dip`.
 
-   ~~~shell
+   ```shell
    $ sudo usermod -a -G dip your-login
-   ~~~
+   ```
 
 4. Run Vivado using terminal emulator (or Desktop shorcut) and follow instructions to [program the Nexys A7 board](https://github.com/tomas-fryza/vhdl-course/tree/master/lab2-logic#part4).
 
 ### Un-install
 
-1. Run the shell script in `/home/your_login/bin/Xilinx/.xinstall/Vivado_2023.2/` in un-installation mode.
+1. Run the uninstall shell script.
 
    ~~~bash
-   $ cd /home/your_login/bin/Xilinx/.xinstall/Vivado_2023.2/
-
-   $ ./xsetup -Uninstall
+   $ cd /home/<your_login>/bin/AMD/.xinstall/2025.2/
+   $ ./xuninstall
    ~~~
 
    Follow the graphical un-installer. Once installation is completed remove unwanted libraries.
@@ -126,14 +138,13 @@
    $ sudo apt-get autoremove
    ~~~
 
-2. Remove line `source /home/your_login/bin/Xilinx/Vivado/2023.2/.settings64-Vivado.sh` from your `/home/your_login/.bashrc` file.
+2. Use editor and remove line `source /home/<your_login>/bin/AMD/2025.2/Vivado/settings64.sh` from your `~/.bashrc` file.
 
 #### Tested on
 
 | **Version**                | **Result (yyyy-mm-dd)** | **Note** |
 | :------------------------- | :---------------------: | :------- |
-| Linux Mint 21.2 (Victoria) | OK (2024-02-27)         | Office   |
-| Linux Mint 21.2 (Victoria) | OK (2024-02-23)         | Laptop   |
+| Linux Mint 21.3 (Virginia) | Ok (2026-01-15)         | Office   |
 
 ~~~bash
 # FYI: How to check OS version in Linux

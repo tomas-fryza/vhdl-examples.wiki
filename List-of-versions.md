@@ -1,5 +1,18 @@
 All versions are available on official [download pages](https://www.xilinx.com/support/download.html).
 
+### 2025.2
+* Windows
+   * [How to install](How-to-Install-Vivado-2025.2-on-Windows)
+   * Download size: 16.62 GB
+   * Disk space required: 60.67 GB
+   * Final disk usage: 44.05 GB
+
+* Linux
+   * [How to install](How-to-install-Vivado-2025.2-on-Linux)
+   * Download size: 17.08 GB
+   * Disk space required: 65.83 GB
+   * Final disk usage: 48.75 GB
+
 ### 2024.1
 * Windows
    * [Web Installer - 215.97 MB](https://www.xilinx.com/member/forms/download/xef.html?filename=FPGAs_AdaptiveSoCs_Unified_2024.1_0522_2023_Win64.exe)
